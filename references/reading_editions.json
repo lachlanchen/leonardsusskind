@@ -333,7 +333,8 @@
         "zh-Hant": "粒子物理學（二）：標準模型",
         "ko": "입자물리학 2: 표준모형",
         "vi": "Vật lý hạt 2: Mô hình Chuẩn",
-        "ru": "Физика элементарных частиц 2: стандартная модель"
+        "ru": "Физика элементарных частиц 2: стандартная модель",
+        "ar": "فيزياء الجسيمات 2: النموذج القياسي"
       },
       "bunkoId": "physics-particle-physics-2",
       "editions": {
@@ -375,6 +376,10 @@
         },
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/supplementary--particle_physics_2_standard_model--2010_winter/ru/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/supplementary--particle_physics_2_standard_model--2010_winter/ar/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
         }
       }
