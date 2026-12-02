@@ -933,7 +933,8 @@
         "zh-Hant": "宇宙學",
         "ko": "우주론",
         "vi": "Vũ trụ học",
-        "ru": "Космология"
+        "ru": "Космология",
+        "ar": "علم الكونيات"
       },
       "bunkoId": "physics-cosmology-legacy",
       "editions": {
@@ -975,6 +976,10 @@
         },
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--cosmology--2009_winter_legacy_cosmology/ru/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--cosmology--2009_winter_legacy_cosmology/ar/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
         }
       }
