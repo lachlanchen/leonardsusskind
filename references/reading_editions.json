@@ -454,7 +454,8 @@
         "zh-Hant": "弦理論專題",
         "ko": "끈 이론의 주요 주제",
         "vi": "Các chủ đề trong lý thuyết dây",
-        "ru": "Темы теории струн"
+        "ru": "Темы теории струн",
+        "ar": "موضوعات في نظرية الأوتار"
       },
       "bunkoId": "physics-cosmology-and-black-holes",
       "editions": {
@@ -496,6 +497,10 @@
         },
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/supplementary--cosmology_and_black_holes--2011_winter_topics_in_string_theory/ru/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/supplementary--cosmology_and_black_holes--2011_winter_topics_in_string_theory/ar/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
         }
       }

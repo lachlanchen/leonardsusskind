@@ -1,0 +1,59 @@
+{
+  "layout_profile": "a5-1.2-dimensions-v2",
+  "paper_mm": [
+    177.6,
+    252
+  ],
+  "pages": 224,
+  "outline_entries": 135,
+  "target_characters": 91223,
+  "image_placements": 82,
+  "overflows": [],
+  "errors": [],
+  "status": "validated",
+  "title": "موضوعات في نظرية الأوتار",
+  "pdf_sha256": "d5556343fffcb4cc8ab8b031c7ca5c0f064f18f3fc5f4950e5946599e777b9be",
+  "semantic_review": "sampled, not exhaustive",
+  "sample_pairs": 26,
+  "review_model": "gpt-6-luna",
+  "review_adjudications": [],
+  "translation_results": {
+    "course.tex": "fcee9415c5fd27db162345031ab7a81c4dcd0d2e4d3307fee79e38df60d4962b",
+    "chapters/lecture_01/content.tex": "75a9552811560890b46b16820ced064420bac774f5a1d9cb269c5bb766ec2249",
+    "chapters/lecture_02/content.tex": "3eae6923e3c859f683bcdf1ec04207f9bfa8a48ec41320a0b7ba8a137f484589",
+    "chapters/lecture_03/content.tex": "b4c460f237e2999e4b9b50bd5ce4b5e5df50a636ad488c702620ca057777a89b",
+    "chapters/lecture_04/content.tex": "232e54386d49b111a809852ea8ae28f56f19afe1d63a45c8d5a033c1219410bd",
+    "chapters/lecture_05/content.tex": "4dd7b8978cd6ebe8c207fec3c1920ef84d65202dc891f2aaf8d8c0e40df8f402",
+    "chapters/lecture_06/content.tex": "1475b3a023d7c1c16e6e2d8f421949e9266db8e1441cd7079a8a61bd4fdb92d0",
+    "chapters/lecture_07/content.tex": "b3e6f142728f059ef1b141ff43e0899c09675a233bb69ca8b5bd63b7e449107b",
+    "chapters/lecture_08/content.tex": "839bf5c1617c814ea3c23c0dc43964060d4ca88b4a83946b8a3d95fc1df917fa",
+    "chapters/lecture_09/content.tex": "bc8dec513956683418477601ae7fe2c1a7fdd3a6ae973cf2bdf29c720a0cc145"
+  },
+  "source_files": {
+    "course.tex": "5813fa3876488c0990af4bf15a855abc4eb833dd1e1b4a173b02a8742570c935",
+    "common_preamble.tex": "0387bc086d996b84dfd6d74a7d18b55fb756b03aff19f43f899e7448b3a0963c",
+    "chapters/lecture_01/content.tex": "567923e017f5afbf8d6b82d2b0341bbeabbe06ae28165837759d891dfd670e56",
+    "chapters/lecture_02/content.tex": "df3935948d623649fa1bd4adf69a53f8defeec0fc0c65f1c370452d8403326bf",
+    "chapters/lecture_03/content.tex": "7eeac70ea5e86a155890a459eafd007f8d02b28f119664d2df6502ebc7f4e969",
+    "chapters/lecture_04/content.tex": "280798e99eea6e71529164540437c8fdbe22e752c03c6c39baaa153278b0060c",
+    "chapters/lecture_05/content.tex": "8fce7d01e02b32819996400e347bbc0c596655cc9a35f92f7fdd056a3b17b5fb",
+    "chapters/lecture_06/content.tex": "2ebe6be0dd8eed3ab446d3a7baebea39f33a6b1d97e5026135fdea0e9a0854aa",
+    "chapters/lecture_07/content.tex": "ad35584cafd776fe8bbde8625c31a325f7465d5507753dfefc7f06356991b9c3",
+    "chapters/lecture_08/content.tex": "28c531b7e4cf9483f0bb78491ff0f2a11411be6fee0d4aa70f68b44e949b04a6",
+    "chapters/lecture_09/content.tex": "1c889082ea6d02f33411d3bbdfd9b39ce29e5910b3708a80799a0c4e9a38bae7"
+  },
+  "translated_tex": {
+    "cover.tex": "7f506d883a86ef1505002a456a01e1c367f97db3c3059054f4180fe0d7ad7396",
+    "common_preamble.tex": "bd1edde9e6a8ffdc9bfa19687e1290bdc10c648c73029403addea1fc0b0ffd65",
+    "course.tex": "f26fe3e6973eb378986f6919b9a0c6a6a777c943470c7436cea7f0701fd7a7af",
+    "chapters/lecture_07/content.tex": "e94ee00b0e47329d34e5ad048e74d2a5f40ff252b48dfb961d6ef5960434815e",
+    "chapters/lecture_02/content.tex": "e49c5ace46012dcfed06cdfbbcbfc12eec773799afebbe77d6ccc3b2c6734aba",
+    "chapters/lecture_09/content.tex": "37db82eacf4fc83516f3cf4d0c29f1473676f2576a4a69bf6969a16afa616d6e",
+    "chapters/lecture_01/content.tex": "5163c27fc4fb1a95357c7d82583327b035770437c7feea89ebfcbcaa41576e00",
+    "chapters/lecture_03/content.tex": "a65d48bdc641e0238f26d4b93fa4470ca3197499dfc520897c3e3ea34e186606",
+    "chapters/lecture_08/content.tex": "e8663d17d949ee554bb93ca4626fef3dd601a60c8dc141bc2254f4037c546f22",
+    "chapters/lecture_05/content.tex": "f0b01b4d38d3ef64db10ddb2eec807e30c1fa9c773b177ae51746db90b0222bf",
+    "chapters/lecture_04/content.tex": "62547d4b412c45db52d6ec0de9837d2673511ab9fc127e14ec7372809e05a4e3",
+    "chapters/lecture_06/content.tex": "b2e9a15f780e1d7a3caec50f663119ea0d01594b14dfe68a50441aab014eae35"
+  }
+}
