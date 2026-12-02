@@ -517,7 +517,8 @@
         "zh-Hant": "弦理論與 M 理論",
         "ko": "끈 이론과 M이론",
         "vi": "Lý thuyết dây và M-lý thuyết",
-        "ru": "Теория струн и М-теория"
+        "ru": "Теория струн и М-теория",
+        "ar": "نظرية الأوتار ونظرية M"
       },
       "bunkoId": "physics-string-theory-and-m-theory",
       "editions": {
@@ -559,6 +560,10 @@
         },
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/supplementary--string_theory--2010_fall_string_theory_and_m_theory/ru/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/supplementary--string_theory--2010_fall_string_theory_and_m_theory/ar/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
         }
       }

@@ -1,0 +1,804 @@
+\chapter{من كمّيات الأوتار المفتوحة إلى التاكيونات والجاذبية}
+
+\lectureoverview{نكمّم الآن الأنماط العادية التي وجدناها في المحاضرة السابقة، ونسأل عن حالات الجسيمات التي تنتج منها. كل نمط مستعرض مذبذب توافقي، لكن تطبيعه غير مألوف بعض الشيء: إذ يرفع إثارة النمط \(n\) طاقة الجبهة الضوئية، ومن ثم مستوى مربع الكتلة، بمقدار \(n\) وحدة. وتتحول الحالة الأولى المثارة للوتر المفتوح تمامًا كما يتحول استقطابا متجه عديم الكتلة. لذلك يقتضي الاتساق النسبي أن يكون مربع كتلة الحالة الأرضية سالبًا. تلك الحالة هي تاكيون الوتر البوزوني؛ ودلالتها الحقيقية هي وجود فراغ غير مستقر، لا جسيم عملي أسرع من الضوء. وأخيرًا، ما إن تتفاعل الأوتار حتى يصبح وجود الأوتار المغلقة حتميًا، لأن الأوتار تنضم وتنشطر؛ وستكون إثارة الوتر المغلق الأدنى هي الغرافيتون.}
+
+\section{المذبذب الكامن في كل نمط من أنماط الوتر}
+
+لإحداثي مستعرض واحد \(X\)، تكون طاقة النمط العادي غير الصفري ذي الرتبة \(n\) واللاغرانجيان كما يلي:
+
+\begin{align}
+  E_n
+  &=
+  \frac14\dot X_n^{\,2}
+  +\frac{n^2}{4}X_n^2,
+  \label{eq:l03-mode-energy}\\
+  L_n
+  &=
+  \frac14\dot X_n^{\,2}
+  -\frac{n^2}{4}X_n^2.
+  \label{eq:l03-mode-lagrangian}
+\end{align}
+
+عوامل \(1/4\) ليست خطأً. فهي تسجل التطبيع المختار عند اختزال فعل الوتر إلى أنماط فورييه مستقلة. لذا فإن الخطوة الأولى في بناء الهاملتوني هي حساب الزخم المقترن،
+
+\begin{equation}
+  p_n=\frac{\partial L_n}{\partial\dot X_n}
+     =\frac12\dot X_n,
+  \qquad
+  \dot X_n=2p_n.
+  \label{eq:l03-canonical-momentum}
+\end{equation}
+
+يعطي تحويل ليجاندر
+
+\begin{equation}
+  H_n=p_n\dot X_n-L_n
+     =p_n^2+\frac{n^2}{4}X_n^2.
+  \label{eq:l03-mode-hamiltonian}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_03_figure_01.png}
+  \caption{طاقة النمط ولاغرانجيانه وزخمه المقترن وهاملتونيه، بالتطبيع الموروث من الوتر المفتوح.}
+  \lectureframe{00:05:40}
+  \label{fig:l03-mode-hamiltonian-board}
+\end{figure}
+
+لتحليل \(H_n\) إلى عوامل، نجمع \(X_n\) و\(p_n\) على النحو الآتي:
+
+\begin{equation}
+  \frac{nX_n}{2}\pm i p_n.
+\end{equation}
+
+في الميكانيكا الكلاسيكية يتبادل العاملان، أما في ميكانيكا الكم
+
+\begin{equation}
+  [X_n,p_m]=i\delta_{nm}
+  \label{eq:l03-canonical-commutator}
+\end{equation}
+
+بوحدات يكون فيها \(\hbar=1\). ولا تُلغى الحدود المتقاطعة من دون أثر. ولأي نمط ثابت،
+
+\begin{align}
+  \left[\frac{nX_n}{2}+ip_n,
+        \frac{nX_n}{2}-ip_n\right]
+  &=n,
+  \label{eq:l03-unscaled-commutator}\\
+  \left(\frac{nX_n}{2}-ip_n\right)
+  \left(\frac{nX_n}{2}+ip_n\right)
+  &=H_n-\frac n2.
+  \label{eq:l03-factorized-hamiltonian}
+\end{align}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_03_figure_02.png}
+  \caption{حساب السبورة الذي يولّد فيه المبدّل القانوني العامل \(n\).}
+  \lectureframe{00:10:30}
+  \label{fig:l03-commutator-board}
+\end{figure}
+
+يبيّن العامل \(n\) كيفية تطبيع مؤثري السُّلَّم:
+
+\begin{align}
+  a_n
+  &\equiv
+  \frac{\sqrt n}{2}X_n+\frac{i}{\sqrt n}p_n,
+  \label{eq:l03-annihilator}\\
+  a_n^\dagger
+  &\equiv
+  \frac{\sqrt n}{2}X_n-\frac{i}{\sqrt n}p_n.
+  \label{eq:l03-creator}
+\end{align}
+
+وهما يحققان
+
+\begin{equation}
+  [a_n,a_m^\dagger]=\delta_{nm},
+  \qquad
+  H_n=n\left(a_n^\dagger a_n+\frac12\right).
+  \label{eq:l03-oscillator-algebra}
+\end{equation}
+
+وهكذا، يضيف \(a_n^\dagger\) كمًّا واحدًا إلى المذبذب ذي الرتبة \(n\)، لكن طاقة هذا الكم في النمط تساوي \(n\) وحدة. ولا يتلاشى التباعد المألوف للمذبذب؛ فتردده هو \(\omega_n=n\).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_03_figure_03.png}
+  \caption{مؤثرا الإفناء والإنشاء المطبعان لمذبذب الوتر ذي الرتبة \(n\).}
+  \lectureframe{00:12:00}
+  \label{fig:l03-ladder-board}
+\end{figure}
+
+\subsection{سُلَّمان مستعرضان}
+
+في أربعة أبعاد للزمكان، يكون للوتر ذي الزخم الكبير جدًا على امتداد المحور \(z\) إحداثيان مستعرضان، هما \(X\) و\(Y\). لذلك نحتاج إلى سُلَّمين مستقلين من المذبذبات. لنجعل \(a_n,a_n^\dagger\) يؤثر في أنماط \(X\)، و\(b_n,b_n^\dagger\) في أنماط \(Y\). وبحل \eqref{eq:l03-annihilator}--\eqref{eq:l03-creator} لإيجاد الإحداثيات، نحصل على
+
+\begin{equation}
+  X_n=\frac{a_n+a_n^\dagger}{\sqrt n},
+  \qquad
+  Y_n=\frac{b_n+b_n^\dagger}{\sqrt n}.
+  \label{eq:l03-mode-coordinates}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_03_figure_04.png}
+  \caption{حل معادلة نمط لإيجاد إحداثيه بدلالة مؤثري الإنشاء والإفناء.}
+  \lectureframe{00:17:05}
+  \label{fig:l03-coordinate-operator-board}
+\end{figure}
+
+وُسِّعت إحداثيات الوتر المفتوح باستخدام أنماط نيومان،
+
+\begin{align}
+  X(\sigma,\tau)
+  &=X_{\rm cm}(\tau)
+    +\sum_{n=1}^{\infty}X_n(\tau)\cos(n\sigma),
+  \label{eq:l03-X-fourier}\\
+  Y(\sigma,\tau)
+  &=Y_{\rm cm}(\tau)
+    +\sum_{n=1}^{\infty}Y_n(\tau)\cos(n\sigma).
+  \label{eq:l03-Y-fourier}
+\end{align}
+
+تظهر دوال جيب التمام لأن ميول الطرفين تنعدم. وبالتعويض عن \eqref{eq:l03-mode-coordinates}، يتحول الوتر نفسه إلى مؤثر:
+
+\begin{align}
+  X(\sigma,\tau)
+  &=X_{\rm cm}(\tau)
+    +\sum_{n=1}^{\infty}
+      \frac{a_n(\tau)+a_n^\dagger(\tau)}{\sqrt n}
+      \cos(n\sigma),
+  \label{eq:l03-X-operator}\\
+  Y(\sigma,\tau)
+  &=Y_{\rm cm}(\tau)
+    +\sum_{n=1}^{\infty}
+      \frac{b_n(\tau)+b_n^\dagger(\tau)}{\sqrt n}
+      \cos(n\sigma).
+  \label{eq:l03-Y-operator}
+\end{align}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_05.png}
+    \par\smallskip\footnotesize (أ) توسعات أنماط الإحداثيات.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_06.png}
+    \par\smallskip\footnotesize (ب) التعويض بمؤثري السُّلَّم في إحداثيات الوتر.
+  \end{minipage}
+  \caption{يتكون شكل الوتر المفتوح الكمومي من مجموع مؤثرات مذبذباته المستعرضة.}
+  \lectureframe{00:20:35 and 00:21:05}
+  \label{fig:l03-string-coordinate-board}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل \(X_n\) أيضًا دالة في
+\(\sigma\)؟\lecturetimestamp{00:21:48}}
+\lecturerresponse{لا. اعتماد \(\sigma\) على الإحداثي مكاني بالكامل موجود في
+\(\cos(n\sigma)\). أما المعامل \(X_n\) فهو سعة ذلك النمط المكاني المتغيرة مع الزمن، ولذلك فإن \(X_n=X_n(\tau)\).}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{لماذا تبدو إشارتا المؤثرين المسمّيين بالرافع والخافض معكوستين؟\lecturetimestamp{00:23:13}}
+\lecturerresponse{الإشارة الظاهرة في \(ip_n\) ليست قاعدة للتسمية. احسب المبدّل مع الهاملتوني. المؤثر الذي يحقق \([H_n,a_n^\dagger]=n a_n^\dagger\) يرفع الطاقة، والذي يحقق \([H_n,a_n]=-n a_n\) يخفضها.}
+\end{classroomqa}
+
+السُّلَّمان المستعرضان تصوير تعليمي في أربعة أبعاد. أما الوتر البوزوني المكمّم على نحو متسق، فله ستة وعشرون بُعدًا للزمكان، ومن ثم أربعة وعشرون عائلة من المذبذبات المستعرضة بدلًا من اثنتين. ولا يتغير المنطق الآتي: يجب أن يساوي عدد حالات المستوى الأول عدد الاستقطابات الفيزيائية لمتجه عديم الكتلة في البعد نفسه.
+
+\section{اللف المغزلي للجسيمات الضخمة والهيليسيّة للجسيمات عديمة الكتلة}
+
+قبل إسناد اللف المغزلي إلى حالات الوتر، نحتاج إلى تمييز واضح. فللجسيم ذي اللف المغزلي \(J\) والكتلة حالات لف مغزلي عددها \(2J+1\)،
+
+\begin{equation}
+  m_J=-J,-J+1,\ldots,J-1,J.
+  \label{eq:l03-massive-spin-multiplet}
+\end{equation}
+
+فمثلًا، لجسيم ذي لف مغزلي واحد وكتلة ثلاثة استقطابات، ولجسيم ذي لف مغزلي اثنين وكتلة خمسة. ويمكننا فهم السبب بالانتقال إلى إطار السكون. ففيه تتاح كل دورانات الفضاء. أدر محور اللف المغزلي، ثم أجرِ تحويل لورنتز إلى الإطار الأصلي؛ وستظل جميع المركبات \(2J+1\) تنتمي إلى الجسيم النسبي نفسه.
+
+ليس للجسيم عديم الكتلة إطار سكون. والوسم الثابت للفه المغزلي هو الهيليسيّة، أي الزخم الزاوي على امتداد اتجاه حركته. للفوتون الهيليسيّتان \(h=+1\) و\(h=-1\) فقط؛ وللغرافيتون الهيليسيّتان \(h=+2\) و\(h=-2\) فقط. أما الجسيم القياسي فله حالة \(h=0\) واحدة. تستخدم المحاضرة تناظر الانعكاس لاقتران الهيليسيّتين. وفي نظرية كيرالية قد لا يحمل تمثيل واحد غير قابل للاختزال لجسيم عديم الكتلة إلا هيليسيّة واحدة؛ ومن ثم فإن الاقتران بيان إضافي عن التناظر، وليس نتيجة لمجرد انعدام الكتلة.\editorialnote{يتيح التصنيف الحديث للزمرة الصغيرة تمثيلات عديمة الكتلة ذات هيليسيّة واحدة. ويؤمّن التناظر المكاني أو محتوى الحقل المناسب المكتمل وفق تناظر CPT الهيليسيّة المقابلة في المثالين المألوفين للفوتون والغرافيتون.}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.45\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_07.png}
+    \par\smallskip\footnotesize (أ) عدّ حالات اللف المغزلي الذي بدأ على السبورة.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.5\textwidth}
+    \centering
+    \begin{adjustbox}{max width=\linewidth}
+    \begin{tabular}{@{}ccc@{}}
+      \toprule
+      اللف المغزلي &حالات الجسيمات الضخمة &هيليسيّات الجسيمات عديمة الكتلة \\
+      \midrule
+      \(0\) & \(1\) & \(0\) \\
+      \(1\) & \(3\) & \(+1,-1\) \\
+      \(2\) & \(5\) & \(+2,-2\) \\
+      \bottomrule
+    \end{tabular}
+    \end{adjustbox}
+  \end{minipage}
+  \caption{تزيل الكتلة إطار السكون، ومعه إسقاطات اللف المغزلي الوسيطة.}
+  \lectureframe{00:27:40}
+  \label{fig:l03-spin-count}
+\end{figure}
+
+\subsection{استقطاب الفوتون الخطي والدائري}
+
+لنأخذ فوتونًا يتحرك على امتداد \(z\). استقطاباه الخطيان المستعرضان هما \(\ket{x}\) و\(\ket{y}\). وهما ليسا حالتي هيليسيّة محددتين. أما الحالتان الدائريتان فهما
+
+\begin{align}
+  \ket{R}
+  &=\frac{1}{\sqrt2}\left(\ket{x}+i\ket{y}\right),
+  \label{eq:l03-right-circular}\\
+  \ket{L}
+  &=\frac{1}{\sqrt2}\left(\ket{x}-i\ket{y}\right),
+  \label{eq:l03-left-circular}
+\end{align}
+
+وهيليسيّتاهما \(+1\) و\(-1\)، بحسب الاصطلاح المتبع في تسمية الاستقطاب الأيمن والأيسر. والفوتون المستقطب خطيًا هو تراكب لهاتين النتيجتين. وقد تنعدم قيمة الهيليسيّة المتوسطة له، لكن قياس الهيليسيّة لا يكشف أبدًا عن فوتون ذي لف مغزلي صفري. وبالمثل،
+
+\begin{equation}
+  \frac{1}{\sqrt2}\left(\ket{x}+\ket{y}\right)
+\end{equation}
+
+ليس إلا استقطابًا خطيًا بزاوية خمس وأربعين درجة.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_08.png}
+    \par\smallskip\footnotesize (أ) حالات الاستقطاب الدائري على السبورة.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \begin{adjustbox}{max width=\linewidth}
+    \begin{tikzpicture}[>=Latex,scale=0.9]
+      \draw[->,thick] (0,0) -- (3.4,0) node[right] {\(z\)};
+      \draw[->,blue!70!black,thick] (0,0) -- (0,2.0)
+        node[above] {\(x\)};
+      \draw[->,orange!85!black,thick] (0,0) -- (-1.4,-1.2)
+        node[below left] {\(y\)};
+      \draw[red!70!black,thick,->]
+        plot[domain=0:320,samples=80]
+        ({1.0*cos(\x)},{0.58*sin(\x)+0.4});
+      \node[red!70!black] at (1.55,1.25) {circular};
+    \end{tikzpicture}
+    \end{adjustbox}
+  \end{minipage}
+  \caption{يوفر الاستقطاب الخطي أساسًا مستعرضًا؛ أما التراكيب الدائرية فتقطّر الهيليسيّة.}
+  \lectureframe{00:37:45}
+  \label{fig:l03-polarization}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل يشبه هذا انفصال حالات اللف المغزلي في تجربة شتيرن--غيرلاخ؟\lecturetimestamp{00:37:40}}
+\lecturerresponse{الفكرة نفسها من حيث التراكب الكمومي، لكن التعبير المباشر في حالة الفوتون هو الاستقطاب. ويميّز قياس الاستقطاب الدائري بين الهيليسيّتين؛ ولا يوجد في الحزمة فوتون ذو لف مغزلي صفري واستقطاب طولي.}
+\end{classroomqa}
+
+يتكرر النمط نفسه للغرافيتون ذي اللف المغزلي اثنين. ولغرض تتبع اللف المغزلي، يمكن أن نكتب تخطيطيًا
+
+\begin{equation}
+  \ket{+2}\sim\ket{+1}\otimes\ket{+1},
+  \qquad
+  \ket{-2}\sim\ket{-1}\otimes\ket{-1}.
+  \label{eq:l03-graviton-helicity}
+\end{equation}
+
+لا يعني هذا أن الغرافيتون مكوّن حرفيًا من فوتونين. بل يعني أن جمع هيليسيّتين متماثلتين يعطي الهيليسيّة الصحيحة للّف المغزلي اثنين.
+
+\begin{classroomqa}
+\audiencequestion{هل يمتد تشبيه الفوتونين إلى أعداد كمومية أخرى؟\lecturetimestamp{00:41:05}}
+\lecturerresponse{ليس بوصفه نموذجًا للمكوّنات. توجد صيغ قوية تبدو فيها سعات الجاذبية كأنها جداءات، أو ``مربعات''، لسعات نظريات المعيار، لكن الغرافيتون يظل جسيمًا قائمًا بذاته. وأوثق ما يكون هذا التشبيه هنا هو في وصف الهليسيّة.\editorialnote{تجعل علاقات كاواي--ليويلين--تاي والنسخة المزدوجة صياغةَ العبارة المتعلقة بالسعات دقيقةً في نظريات مناسبة؛ لكنها لا تحوّل الغرافيتون إلى حالة مقيدة من فوتونين.}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{يمكن أن يكون للفوتون أي زخم، أفلا يعني ذلك أن طيفه متصل بدلًا من الطيف المنفصل المطلوب للجسيم؟\lecturetimestamp{00:42:17}}
+\lecturerresponse{المتغير المتصل هو زخم مركز الكتلة. ثبّت ذلك الزخم وافحص الكتلة الثابتة الداخلية. يُعرَّف الجسيم بمستوى كتلة منفصل؛ ثم إن تغيير زخمه الكلي يعطي علاقة التشتت المتصلة المعتادة.}
+\end{classroomqa}
+
+\section{أدنى مستويات الوتر المفتوح}
+
+يمكننا الآن العودة إلى الوتر. في وصف الزخم الكبير، تتناسب طاقة الجبهة الضوئية الداخلية المحدودة مع مربع الكتلة الثابتة. وبإهمال مقياس الوتر العام، نكتب الطيف كما يلي:
+
+\begin{equation}
+  \begin{aligned}
+    M^2
+    &=m_0^2
+      +\sum_{n=1}^{\infty}n
+       \left(N_n^{(a)}+N_n^{(b)}\right),\\
+    N_n^{(a)}&=a_n^\dagger a_n,
+    \qquad
+    N_n^{(b)}=b_n^\dagger b_n.
+  \end{aligned}
+  \label{eq:l03-open-spectrum}
+\end{equation}
+
+تحقق الحالة الأرضية للمذبذب
+
+\begin{equation}
+  a_n\ket{0}=0,
+  \qquad
+  b_n\ket{0}=0,
+  \qquad n=1,2,\ldots .
+  \label{eq:l03-ground-annihilation}
+\end{equation}
+
+ليست هذه حالة خلو الوتر أو غيابه، بل هي أقل الأوتار الكمومية إثارةً، وما تزال إحداثياتها تتقلب. لنجعل مربع كتلتها \(m_0^2\)، من دون أن نحدده بعد.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_03_figure_09.png}
+  \caption{الحالة الأرضية للوتر المفتوح وشروط الإفناء التي تعرّفها.}
+  \lectureframe{00:45:20}
+  \label{fig:l03-ground-state-board}
+\end{figure}
+
+تستخدم الإثارات الأقل كلفة مؤثرات الإنشاء \(n=1\):
+
+\begin{equation}
+  a_1^\dagger\ket{0},
+  \qquad
+  b_1^\dagger\ket{0},
+  \qquad
+  M^2=m_0^2+1.
+  \label{eq:l03-first-level}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_03_figure_10.png}
+  \caption{إحدى حالتي المستوى الأول المتساويتين في الطاقة، مع كتابة الزيادة في مربع الكتلة على السبورة.}
+  \lectureframe{00:49:25}
+  \label{fig:l03-first-level-board}
+\end{figure}
+
+إن ``الواحد'' في المعادلة {eq:l03-first-level} لا يعني جولًا واحدًا، ولا إلكترون فولت واحدًا، ولا كتلة بلانك واحدة. لقد أهملنا مقياس الأوتار ذي الأبعاد. وهو يعني الآن خطوة واحدة على سلّم مربع كتلة المهتز؛ وسنعيد الوحدات المحذوفة في المحاضرة التالية.
+
+وأي تركيب خطي من الحالتين المتساويتين في الطاقة هو أيضًا حالة في هذا المستوى. وعلى وجه الخصوص،
+
+\begin{equation}
+  \frac{1}{\sqrt2}
+  \left(a_1^\dagger\pm i b_1^\dagger\right)\ket{0}
+  \label{eq:l03-string-circular-states}
+\end{equation}
+
+هو النظير الوتري للاستقطاب الدائري. وتحت دوران في المستوى \(x\)-\(y\)، يتحول \(a_1^\dagger\) و\(b_1^\dagger\) كمركبتي متجه مستعرض. لذلك فإن التراكيب في \eqref{eq:l03-string-circular-states} لها الهيليسيّتان \(+1\) و\(-1\).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_03_figure_11.png}
+  \caption{شروط الحالة الأرضية، وإثارتي المستوى الأول، وتركيباهما الدائريان، كما جُمعت على السبورة.}
+  \lectureframe{00:56:00}
+  \label{fig:l03-level-structure-board}
+\end{figure}
+
+لا توجد حالة ثالثة متساوية في الطاقة يمكن أن تمثل استقطابًا طوليًا. فلو كانت لهاتين الحالتين كتلة غير صفرية، لاحتاج جسيم نسبي ذو لف مغزلي واحد إلى ثلاثة استقطابات. وبما أن عددها اثنان بالضبط، فلا بد أن تكون الحالة عديمة الكتلة. ومن ثم
+
+\begin{equation}
+  m_0^2+1=0,
+  \qquad
+  m_0^2=-1.
+  \label{eq:l03-intercept-condition}
+\end{equation}
+
+يشبه المستوى الأول الفوتون: فهو حالة متجه معياري عديم الكتلة. وليس بالضرورة أن يكون فوتون الكهرومغناطيسية؛ إذ تتوقف هويته المعيارية النهائية على نموذج الوتر. أما الحالة الأرضية دونه فمربع كتلتها سالب. وهي تاكيون الوتر البوزوني المفتوح.\editorialnote{في الوتر البوزوني الحرج الكامل، يرتبط ثابت التقويم الناتج عن الترتيب العادي وجبر لورنتز بـ\(D=26\). إن حساب المحاضرة ذي الاتجاهين المستعرضين هو الصورة الظلية رباعية الأبعاد لحجة عدّ الحالات نفسها: فحالات مذبذبات المستوى الأول \(D-2\) تطابق الاستقطابات الفيزيائية \(D-2\) لمتجه عديم الكتلة.}
+
+\begin{classroomqa}
+\audiencequestion{لماذا نهتم بأن \(m_0^2\) سالب؟\lecturetimestamp{00:56:35}}
+\lecturerresponse{لأن مربع الكتلة هو انحناء كمون الحقل التربيعي حول الحالة التي سمّيناها الفراغ. والانحناء السالب يعني أن هذا التشكيل ليس حالة أرضية مستقرة. والحساب التالي يجعل هذا البيان دقيقًا.}
+\end{classroomqa}
+
+\section{ما الذي يعنيه التاكيون حقًا}
+
+تدعو تسمية ``تاكيون'' إلى تصور أول مضلل. لنبدأ بعلاقة التشتت النسبية حيث \(c=1\)،
+
+\begin{equation}
+  E(p)=\sqrt{p^2+m^2}.
+  \label{eq:l03-relativistic-dispersion}
+\end{equation}
+
+تكون سرعة المجموعة لحزمة موجية
+
+\begin{equation}
+  v_g=\frac{dE}{dp}.
+  \label{eq:l03-group-velocity}
+\end{equation}
+
+وهذا يعيد إنتاج الحالات المألوفة:
+
+\begin{align}
+  E_{\rm nr}(p)&=\frac{p^2}{2m},
+  &v_g&=\frac{p}{m},
+  \label{eq:l03-nr-group-velocity}\\
+  E_\gamma(p)&=|p|,
+  &|v_g|&=1,
+  \label{eq:l03-photon-group-velocity}\\
+  E_m(p)&=\sqrt{p^2+m^2},
+  &|v_g|&=\frac{|p|}{\sqrt{p^2+m^2}}<1.
+  \label{eq:l03-massive-group-velocity}
+\end{align}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_12.png}
+    \par\smallskip\footnotesize (أ) سرعة المجموعة في الحالة غير النسبية.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_13.png}
+    \par\smallskip\footnotesize (ب) علاقة التشتت النسبية ومشتقتها.
+  \end{minipage}
+  \caption{استخلاص سرعة الانتشار من ميل \(E(p)\).}
+  \lectureframe{01:01:50 and 01:03:15}
+  \label{fig:l03-group-velocity-board}
+\end{figure}
+
+إذا كان \(m^2=-\mu^2\)، صار التعبير الشكلي
+
+\begin{equation}
+  E(p)=\sqrt{p^2-\mu^2},
+  \qquad
+  v_g=\frac{p}{\sqrt{p^2-\mu^2}},
+  \label{eq:l03-formal-tachyon-dispersion}
+\end{equation}
+
+حيث تكون \(|v_g|>1\) متى كان الجذر التربيعي حقيقيًا. لكن هذا ليس التفسير الفيزيائي الصحيح للحالة الأرضية للوتر البوزوني. وتظهر المشكلة بالفعل عند الزخم المنخفض، حيث يكون التردد تخيليًا.
+
+\subsection{الانحناء السالب لكمون الحقل}
+
+لننظر إلى حقل قياسي حقيقي في بُعد مكاني واحد،
+
+\begin{equation}
+  \left(\partial_t^2-\partial_x^2+m^2\right)\phi=0.
+  \label{eq:l03-klein-gordon}
+\end{equation}
+
+لموجة مستوية \(\phi\propto e^{-i\omega t+ikx}\)،
+
+\begin{equation}
+  \omega^2=k^2+m^2.
+  \label{eq:l03-kg-dispersion}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_03_figure_14.png}
+  \caption{معادلة كلاين--غوردون المستخدمة لكشف عدم الاستقرار الناجم عن مربع الكتلة السالب.}
+  \lectureframe{01:06:40}
+  \label{fig:l03-klein-gordon-board}
+\end{figure}
+
+الطاقة التربيعية المحفوظة هي
+
+\begin{equation}
+  \mathcal E
+  =\frac12\int dx\,
+  \left[
+    \dot\phi^{\,2}
+    +(\partial_x\phi)^2
+    +m^2\phi^2
+  \right].
+  \label{eq:l03-field-energy}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_03_figure_15.png}
+  \caption{طاقة الحقل القياسي، حيث يحدد حد الكتلة الانحناء الموضعي للكمون.}
+  \lectureframe{01:08:10}
+  \label{fig:l03-field-energy-board}
+\end{figure}
+
+عندما يكون \(m^2>0\)، يكون الكمون الموضعي \(V(\phi)=\tfrac12m^2\phi^2\) على شكل وعاء. ويقع التشكيل \(\phi=0\) في قاعه. أما عندما يكون \(m^2=-\mu^2\)، فالنقطة نفسها هي قمة وعاء مقلوب. وتصبح المعادلة \eqref{eq:l03-kg-dispersion}
+
+\begin{equation}
+  \omega^2=k^2-\mu^2.
+  \label{eq:l03-tachyonic-modes}
+\end{equation}
+
+لأنماط تحقق \(k^2<\mu^2\)
+
+\begin{equation}
+  \omega=\pm i\sqrt{\mu^2-k^2},
+  \qquad
+  \phi_k(t)\propto
+  e^{\pm\sqrt{\mu^2-k^2}\,t}.
+  \label{eq:l03-growing-mode}
+\end{equation}
+
+ينمو أحد الفرعين نموًا أسيًا. لذلك يكون الفراغ المزعوم غير مستقر: إذ يدفع اضطراب طويل الموجة، مهما صغر، الحقل بعيدًا عن \(\phi=0\). وهذا هو معنى وجود تاكيون في الطيف.
+
+\subsection{سلسلة النواس المقلوب}
+
+تُظهر صفّة من النواسات المقترنة هذا التمييز بوضوح. اجعل كل نواس قائمًا إلى أعلى. يوجد هذا التشكيل المنتظم، لكنه متوازن عند قيمة عظمى للطاقة الكامنة. حرّك نواسًا قليلًا فيسقط ويؤثر في جيرانه. وتنتشر عبر السلسلة جبهة من النواسات الساقطة بسرعة الإشارة المحدودة التي تحددها الاقترانات.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_16.png}
+    \par\smallskip\footnotesize (أ) نموذج النواسات القائمة المقترنة على السبورة.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \begin{adjustbox}{max width=\linewidth}
+    \begin{tikzpicture}[>=Latex,scale=0.78]
+      \draw[thick] (-0.3,0) -- (6.3,0);
+      \foreach \x/\a in {0/0,1/0,2/8,3/28,4/55,5/72,6/78}{
+        \fill (\x,0) circle (0.06);
+        \draw[thick] (\x,0) -- ++({90-\a}:1.25);
+        \fill[blue!65!black]
+          ($(\x,0)+({90-\a}:1.25)$) circle (0.11);
+      }
+      \draw[red!70!black,->,thick] (1.7,-0.45) -- (4.6,-0.45)
+        node[midway,below] {falling front};
+    \end{tikzpicture}
+    \end{adjustbox}
+  \end{minipage}
+  \caption{ينتشر عدم الاستقرار سببيًا في النظام، حتى وإن احتوى طيفه الخطي على مربع كتلة سالب.}
+  \lectureframe{01:10:40}
+  \label{fig:l03-pendulum-instability}
+\end{figure}
+
+لا تسمح هذه الآلية بأي إشارة مضبوطة تتجاوز الجبهة السببية. فالنمط التاكيوني يكشف عن نقطة توسع غير ملائمة، لا عن رسول فائق للضوء ومستقر.\editorialnote{في معادلة حقل نسبية موضعية، تظل سرعة جبهة الانتشار هي السرعة السببية. ولا تحول سرعة المجموعة الشكلية للفرع الحقيقي عند قيم \(k\) العالية الفراغ غير المستقر إلى قناة اتصال أسرع من الضوء.}
+
+\begin{classroomqa}
+\audiencequestion{هل الحالة عديمة الكتلة التي وجدناها للتو هي الغرافيتون الذي تتنبأ به نظرية الأوتار؟\lecturetimestamp{01:14:27}}
+\lecturerresponse{لا. إنها حالة وتر مفتوح ذات لف مغزلي واحد واستقطابين، لذا فهي شبيهة بالبوزون المعياري. أما الغرافيتون فهو إثارة لوتر مغلق ذات لف مغزلي اثنين.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يجوز رياضيًا وجود كمون مقلوب، وإلى أين ينتهي النظام بعد سقوطه؟\lecturetimestamp{01:15:17}}
+\lecturerresponse{إنه تقريب موضعي مشروع تمامًا، لكنه لا يملك بمفرده حالة أرضية، لأن الطاقة غير محدودة من الأسفل. وقد ينحني كمون أكمل إلى أعلى من جديد ويكون له حد أدنى أدنى. عندئذ يتدحرج النظام أو يتكاثف نحو ذلك التشكيل المستقر.}
+\end{classroomqa}
+
+يعاني الوتر البوزوني العادي هذا العيب تحديدًا. وتظل حالات المذبذبات الأعلى جزءًا من الطيف، لكنها إثارات لخلفية غير مستقرة. أما نظريات الأوتار الفائقة المتسقة فتزيل تاكيون الوتر المفتوح في قطاعاتها المستقرة، مع الإبقاء على إثارات الأوتار عديمة الكتلة والضخمة.
+
+\begin{classroomqa}
+\audiencequestion{هل تطابق الخصائص الأخرى لحالة الوتر المفتوح خصائص الفوتون بقدر ما يطابقها استقطاباها؟\lecturetimestamp{01:17:07}}
+\lecturerresponse{تتصرف الحالة كبوزون معياري عديم الكتلة. وتتوقف تعيينات شحنتها التفصيلية وقواعد إشعاعها وهويتها على نموذج الوتر؛ لذا ينبغي وصفها بأنها شبيهة بالفوتون بدلًا من تحديدها مباشرةً على أنها فوتون كهرومغناطيسي. وستُبحث خصائص التفاعل هذه لاحقًا.}
+\end{classroomqa}
+
+\section{كيف تتفاعل الأوتار}
+
+لا يمثل الطيف الحر إلا نصف النظرية. فالأوتار تنضم وتنشطر أيضًا. ومن المفيد أن نتذكر أولًا أن الوتر الحر المثار يمكن أن يحمل زخمًا زاويًا. يدور الوتر المستقيم حول مركز كتلته، وتزداد طاقته وزخمه الزاوي معًا على المسار الوتري المألوف.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.72\textwidth]{lecture_03_figure_17.png}
+  \caption{رسم تخطيطي لوتر مفتوح دوار حول مركز كتلته.}
+  \lectureframe{01:19:30}
+  \label{fig:l03-rotating-string-board}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل يمكن لوتر حر أن يدور حول طرف ثابت واحد، متقلبًا من طرف إلى طرف؟\lecturetimestamp{01:20:02}}
+\lecturerresponse{لا، ما لم يكن مثبتًا. يدور النظام الحر المعزول حول مركز كتلته. وإذا ثُبّت أحد الطرفين بجسم آخر أو بغشاء، أمكن للنظام المركب أن يدور حول مركز مختلف، تمامًا كما يدور إلكترون ونواة حول مركز كتلتهما المشترك، مع أن النواة الأثقل بكثير تبدو شبه ثابتة.}
+\end{classroomqa}
+
+\subsection{رأس تفاعل الوتر المفتوح}
+
+في الأوتار المفتوحة، يحدث التفاعل الأولي عندما يلتقي طرفان عند النقطة نفسها في الزمكان. توجد سعة \(g_s\) لانضمامهما وتكوّن وتر واحد. وبعكس التاريخ نحصل على سعة لانشطار وتر واحد إلى وترين. وبصورة تخطيطية،
+
+\begin{equation}
+  \text{open}+\text{open}
+  \quad\rightleftarrows\quad
+  \text{open}.
+  \label{eq:l03-open-joining}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_18.png}
+    \par\smallskip\footnotesize (أ) تاريخ الانضمام على السبورة.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \begin{tikzpicture}[>=Latex,scale=0.9]
+      \draw[->] (0,-2.1) -- (0,2.2) node[above] {time};
+      \draw[blue!70!black,thick] (-2,-1.6) .. controls (-1.3,-0.9)
+        and (-0.7,-0.35) .. (0,0);
+      \draw[blue!70!black,thick] (2,-1.6) .. controls (1.3,-0.9)
+        and (0.7,-0.35) .. (0,0);
+      \draw[orange!85!black,thick] (0,0) .. controls (0.25,0.7)
+        and (-0.15,1.25) .. (0.15,1.9);
+      \fill[red!70!black] (0,0) circle (0.09);
+      \node[right] at (0.12,0) {\(g_s\)};
+    \end{tikzpicture}
+  \end{minipage}
+  \caption{انضمام الطرفين هو النظير الوتري لرأس تفاعل جسيمي موضعي؛ ويعطي انعكاس الزمن عملية الانشطار.}
+  \lectureframe{01:24:05}
+  \label{fig:l03-open-vertex}
+\end{figure}
+
+الاقتران سعة. وفي عملية أولية محددة، يبدأ احتمال العملية المقابل عند رتبة \(|g_s|^2\)، مع إضافة عوامل فضاء الطور والتطبيع في الحساب الكامل. لذلك فإن وصف \(g_s\) بأنه ``احتمال'' اختصار غير رسمي؛ والتمييز بين السعة والاحتمال يمنع ظهور تربيع لا مسوّغ له.
+
+لا يعتمد التفاعل على ما إذا كان الوتر الخارجي يهتز أو يدور أو يكون في حالة مذبذب أخرى. فهذه الحالات تغيّر عنصر المصفوفة التفصيلي، لكن قاعدة الانضمام الموضعية نفسها هي المستخدمة.
+
+\subsection{يمكن للوتر المفتوح أن يغلق على نفسه}
+
+لنفترض أن طرفي وتر مفتوح واحد التقيا. لا يمكن لقاعدة الانضمام أن تعرف أنهما ينتميان إلى الوتر نفسه. فيمكنهما الاندماج وتكوين حلقة مغلقة:
+
+\begin{equation}
+  \text{open}\longrightarrow\text{closed}.
+  \label{eq:l03-self-closing}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_19.png}
+    \par\smallskip\footnotesize (أ) يجمع الوتر المفتوح طرفيه.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \begin{tikzpicture}[>=Latex,scale=0.92]
+      \draw[blue!70!black,thick]
+        (-2,0) .. controls (-1.2,1.5) and (1.2,1.5) .. (2,0);
+      \fill[red!70!black] (-2,0) circle (0.08);
+      \fill[red!70!black] (2,0) circle (0.08);
+      \draw[->,thick] (-0.45,-0.45) -- (0.45,-0.45);
+      \draw[orange!85!black,thick] (0,-1.55) ellipse (1.15 and 0.58);
+      \node at (0,-2.25) {closed string};
+    \end{tikzpicture}
+  \end{minipage}
+  \caption{تولّد الأوتار المفتوحة المتفاعلة أوتارًا مغلقة حتمًا.}
+  \lectureframe{01:27:20}
+  \label{fig:l03-open-becomes-closed}
+\end{figure}
+
+ليس هذا تحسينًا اختياريًا. فلا بد أن تتضمن أي نظرية للأوتار المفتوحة المتفاعلة حالات أوتار مغلقة. وتتيح العملية العكسية لوتر مغلق أن ينفتح إلى وتر مفتوح عند وجود الأطراف المسموح بها والشروط الحدية اللازمة.
+
+\begin{classroomqa}
+\audiencequestion{عندما تندمج الأوتار أو تنشطر، هل تتغير طاقة مذبذباتها، وهل تحدد النظرية كيفية ذلك؟\lecturetimestamp{01:28:05}}
+\lecturerresponse{نعم. تُحفَظ الطاقة والزخم للعملية كاملة، في حين يمكن إعادة توزيع الإثارة بين الأوتار الناتجة. ويحدد رأس التفاعل والدوال الموجية للحالات الخارجية سعة الانتقال.}
+\end{classroomqa}
+
+\subsection{يمكن للأوتار المغلقة أن تتفاعل من دون أن تنفتح}
+
+الاستلزام أحادي الاتجاه. فالأوتار المفتوحة المتفاعلة تتطلب وجود أوتار مغلقة، لكن يمكن لنظرية أن تبدأ بأوتار مغلقة فقط. وقد تتلامس حلقتان مغلقتان وتُعاد وصْلُهما لتصبحا حلقة مغلقة واحدة؛ أما التاريخ العكسي فيشطر حلقة إلى حلقتين. ولا يلزم ظهور أي طرف مفتوح.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_20.png}
+    \par\smallskip\footnotesize (أ) اندماج الأوتار المغلقة على السبورة.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \begin{tikzpicture}[>=Latex,scale=0.88]
+      \draw[blue!70!black,thick] (-1.35,0) circle (0.75);
+      \draw[blue!70!black,thick] (1.35,0) circle (0.75);
+      \draw[->,thick] (-0.35,-1.15) -- (0.35,-1.15);
+      \draw[orange!85!black,thick] (0,-2.3) ellipse (1.35 and 0.68);
+      \node at (0,1.2) {closed \(+\) closed};
+      \node at (0,-3.25) {closed};
+    \end{tikzpicture}
+  \end{minipage}
+  \caption{للأوتار المغلقة تفاعلها الخاص بالانضمام والانشطار، ولا يلزم أن تمر بحالة وتر مفتوح.}
+  \lectureframe{01:29:05}
+  \label{fig:l03-closed-fusion}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{إذا بدأت نظرية بالأوتار المغلقة، فهل يجب أن تتضمن أوتارًا مفتوحة أيضًا؟\lecturetimestamp{01:28:35}}
+\lecturerresponse{لا. تستطيع الأوتار المغلقة أن تتفاعل بإعادة الوصل مع بقائها مغلقة طوال العملية. أما الأوتار المفتوحة فتتطلب بيانات حدية إضافية، مثل أطراف مسموح بها أو أغشية.}
+\end{classroomqa}
+
+\section{لماذا لا يمكن تجنب الجاذبية}
+
+يشبه حساب مذبذبات الوتر المغلق نظيره للوتر المفتوح، لكن فيه إثارات مستقلة متحركة إلى اليسار وأخرى متحركة إلى اليمين. ويحتوي أدنى مستوى غير تافه تتطابق فيه الإثارتان على حالة عديمة الكتلة ذات لف مغزلي اثنين. وتحمل هذه الحالة هيليسيّتي الغرافيتون. ولذلك تحتوي كل نظرية متسقة للأوتار المغلقة المتفاعلة على الجاذبية.
+
+\begin{classroomqa}
+\audiencequestion{لماذا يجب أن تكون إثارة الوتر المغلق الأدنى غرافيتونًا، مثلما كانت حالة الوتر المفتوح شبيهة بالفوتون؟
+\lecturetimestamp{01:30:59}}
+\lecturerresponse{الجواب هو النوع نفسه من عدّ الحالات، لكن مع متجهات مذبذبات متحركة إلى اليسار وأخرى متحركة إلى اليمين. ويحتوي جداؤهما التنسوري على استقطاب متناظر عديم الكتلة وعديم الأثر، ذي لف مغزلي اثنين. وسيُستخرج طيف الوتر المغلق صراحةً في المرة القادمة؛ أما المقصود هنا فهو حتمية وجود تلك الحالة.}
+\end{classroomqa}
+
+قد تتفاعل الأوتار المفتوحة والمغلقة بعضها مع بعض أيضًا. فقد تلتقي حلقة مغلقة بوتر مفتوح وتُمتص فيه، تاركةً وترًا مفتوحًا أكبر أو مختلف الإثارة. وبالعكس، يمكن لوتر مفتوح أن يشع حلقة مغلقة. وعلى مستوى الجسيمات، تمثل هذه العملية انبعاث غرافيتون أو امتصاصه بواسطة المادة.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_21.png}
+    \par\smallskip\footnotesize (أ) إعادة الوصل الموضعية لمقاطع الأوتار.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_03_figure_22.png}
+    \par\smallskip\footnotesize (ب) اتصال حلقة مغلقة بوتر مفتوح.
+  \end{minipage}
+  \caption{الرسوم على السبورة التي توضح التفاعلات المختلطة بين الأوتار المفتوحة--والمغلقة، والإمكان العام لتبادل الغرافيتون.}
+  \lectureframe{01:33:10 and 01:34:35}
+  \label{fig:l03-mixed-interactions-board}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[>=Latex,scale=0.88]
+    \draw[blue!70!black,thick]
+      (-3,-0.5) .. controls (-1.7,-0.1) and (-0.8,0.2) .. (0,0);
+    \draw[blue!70!black,thick]
+      (0,0) .. controls (0.9,0.3) and (2.0,0.1) .. (3,0.55);
+    \draw[orange!85!black,thick] (-0.8,1.55) ellipse (0.75 and 0.45);
+    \draw[->,red!70!black,thick] (-0.45,1.15) -- (-0.05,0.35);
+    \node[blue!70!black] at (-2.2,-0.95) {open string};
+    \node[orange!85!black] at (-0.8,2.25) {closed string};
+    \node at (1.75,-0.5) {excited open string};
+  \end{tikzpicture}
+  \caption{رسم تخطيطي واضح لامتصاص وتر مفتوح لوتر مغلق، من دون تصوير الزمكان.}
+  \label{fig:l03-mixed-interaction-redraw}
+\end{figure}
+
+يمكن للغرافيتون أن يقترن بكل حالة وترية، لأن كل وتر يحمل طاقة وزخمًا، ولأن قواعد الانضمام تسمح بتبادل الأوتار المغلقة. وهذا هو منشأ عمومية الجاذبية في نظرية الأوتار.
+
+\begin{classroomqa}
+\audiencequestion{هل يمكن لوتر مغلق أن يصبح وترًا مفتوحًا، أو أن ينضم إلى وتر مفتوح من دون خرق قاعدة الأطراف؟\lecturetimestamp{01:31:20}}
+\lecturerresponse{في نظرية تحتوي القطاعين، يستطيع وتر مغلق أن يتصل بوتر مفتوح ويغيّر حالته. أما إمكان انفتاح وتر مغلق بمفرده فيتوقف على ما إذا كانت النظرية توفر أطرافًا مسموحًا بها. وتظل قاعدة إعادة الوصل الموضعية كما هي.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يمكن للحلقات المغلقة أن تظل متشابكة أو معقودة إلى الأبد؟\lecturetimestamp{01:35:10}}
+\lecturerresponse{عند اقتران ضعيف، تكون الأوتار شفافة في الغالب: إذ يمكنها أن تمر بعضها عبر بعض ما لم تؤثر سعة إعادة الاتصال الصغيرة. لذلك قد يستمر تشابك أو عقدة لبعض الوقت، لكن الطوبولوجيا يمكن أن تتغير عند حدوث تفاعل وتري مسموح به.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يتوقف احتمال التفاعل على حالة الوتر أو سرعته؟\lecturetimestamp{01:36:09}}
+\lecturerresponse{الاقتران المحلي هو المعلمة نفسها، لكن احتمال الانتقال الكلي يعتمد أيضًا على الدوال الموجية وعلى مدة بقاء الأجزاء المعنية متلامسة. ويتيح اللقاء السريع عمومًا زمنًا أقل للتفاعل من اللقاء البطيء.}
+\end{classroomqa}
+
+\section{المقياس والاقتران اللذان ما زالا غائبين}
+
+أُرجئ عمدًا توضيح أمرين متعلقين بتتبّع الأبعاد. أولًا، إن \(X\) طول، بينما \(a_n\) بلا أبعاد، لذا لا بد أن يتضمن التناسب في \eqref{eq:l03-mode-coordinates} مقياسًا طوليًا. ثانيًا، لا يمكن لرفع مستوى المهتز أن يضيف حرفيًا عددًا بلا أبعاد إلى مربع كتلة فيزيائي. ويعطي إدخال طول الوتر من جديد \(\ell_s\)، أو ما يكافئه ميل رِجّه \(\alpha'\sim\ell_s^2\)، الأبعاد الناقصة:
+
+\begin{equation}
+  M^2\sim\frac{1}{\alpha'}(N-a).
+  \label{eq:l03-dimensional-spectrum}
+\end{equation}
+
+سيُحدَّد الاصطلاح الدقيق والتطبيع في المحاضرة التالية.
+
+\begin{classroomqa}
+\audiencequestion{ما الذي يحدد وحدة طول الوتر والكتلة التي يضيفها مؤثر إنشاء واحد؟\lecturetimestamp{01:37:03}}
+\lecturerresponse{لقد أُهملت ثابتة ذات أبعاد. إنها مقياس الأوتار، ويُكتب عادةً \(\ell_s\) أو \(\alpha'\). مؤثرات المهتز بلا أبعاد؛ وتحول قوى ذلك المقياس عددَ المستوى إلى طول وشدّ ومربع كتلة فيزيائية.}
+\end{classroomqa}
+
+المعلمة الثانية هي اقتران الأوتار \(g_s\). وفي أبسط عرض، هو عدد كوني واحد يتحكم في الانضمام والانشطار. أما في النماذج الأغنى، فقد تحمل النهايات تسميات مختلفة، وقد تلتقي الأوتار عند وصلات. ويُعدّ التشكيل على هيئة Y النظير الوتري لالتقاء ثلاثة أنابيب تدفق؛ ففي الصورة الهادرونية القديمة يرتبط بباريون مكوّن من ثلاثة كواركات، بينما يشبه مقطع مفتوح واحد ميزونًا من كوارك--ومضاد كوارك.
+
+\begin{classroomqa}
+\audiencequestion{هل يمكن أن تختلف احتمالات الانضمام باختلاف نهايات الأوتار؟\lecturetimestamp{01:39:31}}
+\lecturerresponse{يستخدم أبسط نموذج اقترانًا واحدًا. أما النظريات الأكثر تعقيدًا فتُسند شحنات أو تسميات حدية إلى النهايات، ثم تحدد قواعد الاختيار أيّ الانضمامات مسموح بها. ويُرجأ التفصيل في هذا البناء، لكن فكرة الانضمام المحلي الكوني تظل قائمة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يمكن للوتر أن ينشطر على امتداده أو أن يشكّل وصلة على هيئة Y؟\lecturetimestamp{01:40:01}}
+\lecturerresponse{تسمح بعض أنظمة الأوتار بوجود الوصلات. وهي ليست عملية الانشطار العادية لوتر ذي نهايتين المرسومة للتو، لكنها تحدث عندما تكون شحنات الأوتار في النظرية متوافقة. ويقدّم تشبيه أنابيب تدفق الميزونات--والباريونات صورة مفيدة لهذا التمييز.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يؤدي تغيير عدد أبعاد الزمكان إلى تغيير اقتران التفاعل؟\lecturetimestamp{01:42:25}}
+\lecturerresponse{تغيّر الأبعاد الطيف وحيّز الطور والاقترانات الفعالة الناتجة بعد الضغط. ويظل اقتران الأوتار الأساسي هو الذي ينظّم التوسع الاضطرابي، لكن صورته في الأبعاد الأقل تعتمد على هندسة الأبعاد الإضافية وحجمها.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل الجاذبية هي ما يجعل الوتر الحر يتحرك من الأساس؟\lecturetimestamp{01:43:17}}
+\lecturerresponse{لا حاجة إلى قوة لاستمرار الحركة. فالموضع والسرعة الابتدائيان يحددان حلًا حرًا، ويواصل الجسم حركته بفعل القصور الذاتي. أما الجاذبية أو أي قوة أخرى فتغيّر تلك الحركة. والسؤال عمّا سبّب الشروط الابتدائية سؤال منفصل، وليس جزءًا من معادلة الحركة المحلية.}
+\end{classroomqa}
+
+توصلنا إذن إلى ثلاث نتائج مترابطة. فتكميم الوتر المفتوح ينتج متجهًا عديم الكتلة عند أول مستوى مثار؛ والحالة الأرضية البوزونية التي تسبقه غير مستقرة؛ كما أن التفاعلات تُدخل الأوتار المغلقة حتمًا، ويحتوي طيفها على الجاذبية. والمهمة التالية هي إعادة المقياس الناقص وإجراء تكميم الوتر المغلق صراحةً.

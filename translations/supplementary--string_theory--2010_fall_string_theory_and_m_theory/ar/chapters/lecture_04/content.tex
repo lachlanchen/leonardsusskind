@@ -1,0 +1,599 @@
+\chapter{الأوتار المغلقة، ومطابقة المستويات، والثنائية}
+
+\lectureoverview{يتيح الوتر المغلق موجات مستقلة في اتجاهيه الذاتيَّين. ويبدو للوهلة الأولى أن تكميم هذه الموجات يضاعف فوتون الوتر المفتوح، لكن ثبات النظرية تحت إزاحة مبدأ إحداثي الوتر يزيل الحالات ذات الاتجاه الواحد. ويحتوي أول مستوى باقٍ على جسيم عديم الكتلة ذي لفّ مغزلي اثنين. ثم تفتح الفكرة نفسها، أي تغيير الوصف، سؤالًا أوسع: عندما تتغير ثوابت الاقتران، ماذا يعني أن يكون أي جسم أساسيًا؟}
+
+\section{مولِّد نحتفظ به إلى حين الحاجة}
+
+قبل رسم وتر مغلق، لنتذكر حقيقة من الميكانيكا الكانونية. لنفترض أن
+\begin{equation}
+  L=L(q_i,\dot q_i),
+\end{equation}
+وعرّف الزخم المقترن بـ\(q_i\) كما يلي:
+\begin{equation}
+  p_i=\frac{\partial L}{\partial\dot q_i}.
+\end{equation}
+يمكن كتابة تحويل متصل متناهي الصغر على الصورة
+\begin{equation}
+  \delta q_i=\epsilon f_i(q),
+  \label{eq:l04-infinitesimal-transformation}
+\end{equation}
+حيث إن \(\epsilon\) وسيط صغير. وإذا كان هذا التحويل تناظرًا، فإن مبرهنة نويثر تعطي شحنة محفوظة. وقسمة إزاحة الإحداثي على الوسيط المشترك تعطينا المولِّد
+\begin{equation}
+  Q=\sum_i p_i f_i(q)
+   =\frac{1}{\epsilon}\sum_i p_i\,\delta q_i.
+  \label{eq:l04-noether-charge}
+\end{equation}
+في ميكانيكا الكم، يكون \(Q\) المؤثر الذي يولِّد التحويل الصغير المناظر.
+
+من الأمثلة المألوفة دوران في المستوى \(xy\). وباختيار أحد الاتجاهين،
+\begin{equation}
+  \delta x=\epsilon y,
+  \qquad
+  \delta y=-\epsilon x,
+\end{equation}
+ويصبح \eqref{eq:l04-noether-charge} الزخم الزاوي، مع مراعاة اختيار إشارة الزخم نفسه. ولا تهمنا خصوصية هذا المثال؛ المهم هو النمط: يعطي انكماش الزخم مع الإزاحة المتناهية الصغر المولِّد.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_04_figure_01.png}
+  \caption{الزخم الكانوني ومولِّد نويثر اللذان سنحتفظ بهما لإزاحة إحداثي الوتر المغلق لاحقًا.}
+  \lectureframe{00:05:00}
+  \label{fig:l04-noether-board}
+\end{figure}
+
+سنصادف بعد قليل تناظرًا لا يكون إحداثيه نقطةً في الفضاء العادي، بل ترقيم النقاط على امتداد وتر. ونضع المعادلة \eqref{eq:l04-noether-charge} في متناولنا لهذا الغرض.
+
+\section{إحداثي حول حلقة}
+
+ليس للوتر المغلق نهايتان. اختر وسيطًا
+\begin{equation}
+  0\leq \sigma<2\pi
+\end{equation}
+ولنضع، مؤقتًا، علامة عند نقطة واحدة هي \(\sigma=0\). تقع النقطة المقابلة لها في منتصف الحلقة عند \(\sigma=\pi\)، وتقع نقطتا ربع الدورة وثلاثة أرباعها عند \(\pi/2\) و\(3\pi/2\). تحدد العلامة اصطلاحًا للإحداثيات، لكنها لا تمثل بعدُ خاصيةً فيزيائية.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.58\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_04_figure_02.png}
+    \par\smallskip\footnotesize (أ) الحلقة المعلَّمة على السبورة.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.37\textwidth}
+    \centering
+    \begin{adjustbox}{max width=\linewidth}
+    \begin{tikzpicture}[scale=0.82]
+      \draw[thick]
+        (0.1,1.1)
+        .. controls (1.0,1.55) and (2.4,1.45) .. (2.9,0.4)
+        .. controls (3.25,-0.45) and (2.45,-1.35) .. (1.55,-1.05)
+        .. controls (0.65,-1.45) and (-0.35,-1.0) .. (-0.35,-0.05)
+        .. controls (-0.35,0.55) and (-0.05,0.9) .. (0.1,1.1);
+      \fill (0.1,1.1) circle (1.8pt);
+      \node[above] at (0.1,1.12) {\(\sigma=0\)};
+      \draw[->,thick] (2.55,0.95) arc[start angle=42,end angle=-25,radius=0.62];
+      \node[right] at (3.05,0.55) {increasing \(\sigma\)};
+    \end{tikzpicture}
+    \end{adjustbox}
+    \par\smallskip\footnotesize (ب) الاتجاه الذاتي.
+  \end{minipage}
+  \caption{توضع علامة عند نقطة لتحديد المبدأ، ويحدد سهم الاتجاه الذي يزداد فيه \(\sigma\).}
+  \lectureframe{00:06:48}
+  \label{fig:l04-closed-string-origin}
+\end{figure}
+
+الاتجاه على امتداد الحلقة هو اتجاه \emph{ذاتي}. ويجب عدم الخلط بينه وبين الحركة مع عقارب الساعة أو عكسها في المستوى \(xy\). تخيل شريطًا مطاطيًا معلَّمًا، رفعناه عن اللوح وقلبناه ثم أعدناه إليه. ينعكس عندئذ اتجاهه الظاهري مع عقارب الساعة، بينما لا يتغير تسلسل علاماته الذاتية. يظل تزايد \(\sigma\) تزايدًا في \(\sigma\).
+
+يضبط هذا التمييز معنى الموجات المتجهة إلى اليمين وإلى اليسار. في هذا الفصل، تعني الاضطرابات المتجهة إلى اليمين أنها تنتقل نحو تزايد \(\sigma\)، وتعني المتجهة إلى اليسار أنها تنتقل نحو تناقص \(\sigma\). ولا يخبرنا أي من الاسمين بالاتجاه الذي يبدو أن الاضطراب يتحرك فيه داخل الغرفة.
+
+كان للاتجاه دور ملموس في الصورة الهادرونية الأصلية للوتر. فعندما ينكسر أنبوب تدفق موجَّه، يتكون كوارك عند إحدى نهايتيه وضديد كوارك عند الأخرى؛ ويميّز السهم الذاتي بين النهايتين. ويمكن أيضًا إنشاء نظريات أوتار غير موجَّهة، لكننا سنحتفظ في مناقشتنا الحالية بالسهم وبالاتجاهين على امتداده.
+
+\section{الدورية والموجات المنتقلة}
+
+لتكن \(X(\sigma,\tau)\) و\(Y(\sigma,\tau)\) إحداثيين مستعرضين للوتر، وليرمز \(\tau\) إلى الزمن. وتُعامل الإحداثيات المستعرضة الإضافية، إن وُجدت، بالطريقة نفسها تمامًا. وبما أن \(\sigma=0\) و\(\sigma=2\pi\) تسميان النقطة نفسها، فإن
+\begin{equation}
+  X(\sigma+2\pi,\tau)=X(\sigma,\tau),
+  \qquad
+  Y(\sigma+2\pi,\tau)=Y(\sigma,\tau).
+  \label{eq:l04-periodicity}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_04_figure_03.png}
+  \caption{شروط حدية دورية للإحداثيين المستعرضين.}
+  \lectureframe{00:12:40}
+  \label{fig:l04-periodicity-board}
+\end{figure}
+
+لذلك يمكن لتموّج موضعي أن يدور إلى ما لا نهاية. فعندما يبلغ \(2\pi\)، يظهر من جديد عند \(0\). وهذا يختلف عن الوتر المفتوح، حيث تبلغ الموجة المنتقلة إحدى النهايتين فترتد؛ فيتحول ما كان متجهًا إلى اليسار إلى موجة متجهة إلى اليمين، والعكس صحيح. والموجات الواقفة طبيعية في الوتر المفتوح، بينما يتيح الوتر المغلق عائلتين مستقلتين من الموجات المنتقلة.
+
+\subsection{أنماط فورييه المركبة}
+
+الأساس الملائم لدالة دورية هو
+\begin{equation}
+  e^{in\sigma}=\cos(n\sigma)+i\sin(n\sigma),
+  \qquad n\in\mathbb Z.
+\end{equation}
+ويفرض شرط الدورية أن يكون العدد صحيحًا:
+\(e^{in(\sigma+2\pi)}=e^{in\sigma}\). فلو استُبدل \(n\) بعدد نصف صحيح، مثلًا، لتغيرت الدالة بعد دورة واحدة.
+
+إذا أهملنا الاعتماد على الزمن مؤقتًا، كان التوسع المكتوب على السبورة
+\begin{align}
+  X(\sigma)
+  &=
+  X_0+
+  \sum_{n>0}X_n e^{in\sigma}
+  +\sum_{n>0}X_{-n}e^{-in\sigma},
+  \label{eq:l04-fourier-x}\\
+  Y(\sigma)
+  &=
+  Y_0+
+  \sum_{n>0}Y_n e^{in\sigma}
+  +\sum_{n>0}Y_{-n}e^{-in\sigma}.
+  \label{eq:l04-fourier-y}
+\end{align}
+وعلى المستوى الكلاسيكي، تكون معاملات الفهارس السالبة مرافقات مركبة لمعاملات الفهارس الموجبة، لأن \(X\) و\(Y\) حقيقيان. ويحدد نمطا الصفر \(X_0\) و\(Y_0\) موضع مركز الكتلة؛ فهما إحداثيا موضع، لا تذبذبان داخليان.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_04_figure_04.png}
+  \caption{حدا الفهارس الموجبة والسالبة في توسع فورييه الدوري، يتبعهما نمط الصفر.}
+  \lectureframe{00:20:00}
+  \label{fig:l04-fourier-board}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{إذا كانت هذه موجات متحركة، فأين إحداثي الزمن؟\lecturetimestamp{00:19:05}}
+\lecturerresponse{لم يُحذف إلا من تدوين السبورة. يتضمن طور الحل المنتقل كلا من \(\sigma\) و\(\tau\). وبحسب الاصطلاح المستخدم أدناه، يكون لأحد الفرعين
+\(e^{-in(\tau-\sigma)}\) وللآخر
+\(e^{-in(\tau+\sigma)}\).}
+\end{classroomqa}
+
+إذن فالذي يحدد الانتشار هو الطور الكامل، لا إشارة \(n\) في عامل فورييه مكاني بحت بمفرده. يمكننا أن نكتب
+\begin{equation}
+  X(\sigma,\tau)=X_R(\tau-\sigma)+X_L(\tau+\sigma),
+  \label{eq:l04-chiral-solution}
+\end{equation}
+وبالمثل لـ\(Y\). ويُعد اختيار تسمية أحد الفرعين \(R\) بدلًا من \(L\) اصطلاحًا؛ أما الحقيقة الثابتة فهي وجود اتجاهين متعاكسين على دائرة \(\sigma\).\editorialnote{\(e^{in\sigma}\) عند لحظة واحدة لا يحدد بمفرده موجة متحركة. ولا يتحدد الانتشار إلا بعد تحديد طور الزمن.}
+
+\section{الطاقة في الاتجاهين}
+
+الديناميكيات المحلية هي نفسها كما في الوتر المفتوح. وفي التطبيع المبسط المستخدم هنا،
+\begin{equation}
+  L\propto
+  \int_0^{2\pi}d\sigma\,
+  \left[
+    \dot X^2-X'^2+\dot Y^2-Y'^2
+  \right],
+  \label{eq:l04-string-lagrangian}
+\end{equation}
+حيث ترمز النقطة إلى \(\partial_\tau\) والشرطة إلى \(\partial_\sigma\). وتظهر في الطاقة إشارة جمع بين الحدين الحركي والمروني:
+\begin{equation}
+  E\propto
+  \int_0^{2\pi}d\sigma\,
+  \left[
+    \dot X^2+X'^2+\dot Y^2+Y'^2
+  \right].
+  \label{eq:l04-string-energy}
+\end{equation}
+ولكل من الإحداثيين المستعرضين،
+\begin{equation}
+  \dot X^2+X'^2
+  =
+  \frac12(\dot X+X')^2+
+  \frac12(\dot X-X')^2.
+  \label{eq:l04-energy-square-completion}
+\end{equation}
+فتُلغى الحدود المتقاطعة، وتتبقى بالضبط الطاقتان الحركية وتلك المرتبطة بتدرج الإزاحة.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_04_figure_05.png}
+  \caption{إعادة تنظيم الطاقة الكلية إلى قطاعي الموجات المنتقلة.}
+  \lectureframe{00:25:10}
+  \label{fig:l04-energy-board}
+\end{figure}
+
+بالنسبة إلى \(X_R(\tau-\sigma)\)، لدينا \(\dot X_R=-X_R'\)؛ وبالنسبة إلى \(X_L(\tau+\sigma)\)، لدينا \(\dot X_L=X_L'\). لذلك يفصل المربعان في \eqref{eq:l04-energy-square-completion} العائلتين الكيراليتين. وإذا أخذنا كل الإحداثيات المستعرضة في الحسبان، عرّفنا
+\begin{align}
+  E_L&\propto
+  \frac12\int_0^{2\pi}d\sigma
+  \sum_I(\dot X^I+X^{I\prime})^2,\\
+  E_R&\propto
+  \frac12\int_0^{2\pi}d\sigma
+  \sum_I(\dot X^I-X^{I\prime})^2.
+  \label{eq:l04-left-right-energies}
+\end{align}
+وعندئذٍ \(E=E_L+E_R\). ولأن المعادلات خطية في هذه المرحلة، تمر موجات القطاعين إحداها عبر الأخرى من دون تشتت.
+
+\subsection{ضعف عدد المذبذبات}
+
+يحوّل التعويض بمتسلسلة فورييه في
+\eqref{eq:l04-string-lagrangian} كلَّ معامل نمط غير صفري إلى مذبذب توافقي. ويتناسب تردده مع \(|n|\): فكلما قصر الطول الموجي، ارتفع التردد، ومن ثم زادت طاقة الإثارة. وعلى خلاف الوتر المفتوح، يوجد لكل تردد موجب نسختان تنتشران بصورة مستقلة.
+
+تسمي السبورة مؤثرات الخلق المستقطبة وفق \(X\) بـ\(a_n^+\) و\(a_{-n}^+\)، والمستقطبة وفق \(Y\) بـ\(b_n^+\) و\(b_{-n}^+\). وللفصل بوضوح أكبر بين الخلق والانتشار، سنكتب
+\begin{equation}
+  a_n^\dagger,\quad b_n^\dagger,
+  \qquad
+  \widetilde a_n^\dagger,\quad\widetilde b_n^\dagger,
+  \qquad n>0.
+  \label{eq:l04-oscillator-notation}
+\end{equation}
+تُنشئ المؤثرات غير المزينة بالتلدة والمزينة بها اتجاهين متعاكسين على ورقة العالم؛ ويرمز \(a\) و\(b\) إلى استقطابي الاتجاهين المستعرضين.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.65\textwidth]{lecture_04_figure_06.png}
+  \caption{تدوين السبورة لمؤثرات الخلق المضاعفة المستقطبة وفق \(X\) و\(Y\).}
+  \lectureframe{00:29:10}
+  \label{fig:l04-oscillators-board}
+\end{figure}
+
+إذا كانت \(N_n^{(a)},N_n^{(b)}\) ونظائرها المزينة بالتلدة أعداد إشغال، فإن مستويي المذبذبات المحمولين في الاتجاهين يُكتبان تخطيطيًا كما يلي:
+\begin{equation}
+  \begin{aligned}
+    N&=\sum_{n>0}n\bigl(N_n^{(a)}+N_n^{(b)}+\cdots\bigr),\\
+    \widetilde N&=\sum_{n>0}n
+      \bigl(\widetilde N_n^{(a)}+\widetilde N_n^{(b)}+\cdots\bigr).
+  \end{aligned}
+  \label{eq:l04-level-operators}
+\end{equation}
+والنقاط تعني وجود اتجاهات مستعرضة إضافية.
+
+\section{تخمين للطيف لا يصمد}
+
+لنتذكر المستوى الأول للوتر المفتوح. فالتأثير في الحالة الأرضية بأحد المؤثرين \(a_1^\dagger\) أو \(b_1^\dagger\) يعطي استقطابين خطيين. أما تركيباهما الدائريان،
+\begin{equation}
+  c_\pm^\dagger
+  =
+  \frac{1}{\sqrt2}
+  \left(a_1^\dagger\pm i b_1^\dagger\right),
+  \label{eq:l04-open-circular}
+\end{equation}
+فيحملان لفًّا مغزليًا \(h=\pm1\). وغياب حالة مرافقة ذات لفّ مغزلي صفري هو سمة متجه عديم الكتلة في هذا الوصف الرباعي الأبعاد المبسط.
+
+لنفترض أن مربع كتلة الحالة الأرضية للوتر المغلق هو \(m_0^2\). وأول تخمين ساذج هو التأثير مرة واحدة بأي من المؤثرات التالية:
+\begin{equation}
+  a_1^\dagger,\quad b_1^\dagger,\quad
+  \widetilde a_1^\dagger,\quad\widetilde b_1^\dagger.
+  \label{eq:l04-naive-one-sided}
+\end{equation}
+يشبه هذا نسختين من فوتون الوتر المفتوح، واحدة لكل اتجاه انتشار. لكن عند الطاقة التالية لا تنتظم القائمة غير المقيدة في مضاعفات دورانية معقولة. ولا يصلح الأمر بمزيد من المعالجة الحسابية المعقدة؛ فالمقدمة القائلة إن كل حد أحادي للمذبذبات حالة فيزيائية مقدمة خاطئة.
+
+\subsection{مطابقة المستويات، بدايةً كقاعدة}
+
+شرط الوتر المغلق الفيزيائي هو
+\begin{equation}
+  N=\widetilde N,
+  \qquad\text{equivalently}\qquad E_L=E_R.
+  \label{eq:l04-level-matching}
+\end{equation}
+فلنأخذ هذا الآن كمسلمة؛ ولن نشتق أصله إلا بعد أن نرى ما يحققه.
+
+لكل حالة في \eqref{eq:l04-naive-one-sided} وحدة طاقة في قطاع، ولا طاقة في الآخر، ولذلك تُستبعد جميعها. أما أولى الحالات الباقية فتحمل مذبذبًا واحدًا من كل عائلة:
+\begin{align}
+  a_1^\dagger\widetilde a_1^\dagger\ket{0},
+  &\qquad
+  b_1^\dagger\widetilde b_1^\dagger\ket{0},
+  \label{eq:l04-four-matched-a}\\
+  a_1^\dagger\widetilde b_1^\dagger\ket{0},
+  &\qquad
+  b_1^\dagger\widetilde a_1^\dagger\ket{0}.
+  \label{eq:l04-four-matched-b}
+\end{align}
+وتبلغ طاقة مذبذباتها الكلية اثنتين، موزعتين بالتساوي بين الاتجاهين. وللمؤثر الخالق الواحد \(n=2\) طاقة المذبذبات الكلية نفسها، لكنه لا يحقق \eqref{eq:l04-level-matching}؛ إذ يضيف وحدتين إلى جانب واحد فقط.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.70\textwidth]{lecture_04_figure_07.png}
+  \caption{حالات المستوى الأول الأربع التي تبقى بعد مطابقة المستويات. وتستخدم السبورة المؤشرين السفليين \(1\) و\(-1\) حيث تستخدم \eqref{eq:l04-four-matched-a}--\eqref{eq:l04-four-matched-b} المؤثرات غير المزينة بالتلدة والمزينة بها.}
+  \lectureframe{00:41:05}
+  \label{fig:l04-level-matched-board}
+\end{figure}
+
+\section{غرافيتون في أول مستوى متطابق}
+
+لنعبّر عن كلتا العائلتين الكيراليتين في أساس دائري:
+\begin{equation}
+  c_\pm^\dagger
+  =\frac{a_1^\dagger\pm i b_1^\dagger}{\sqrt2},
+  \qquad
+  \widetilde c_\pm^\dagger
+  =\frac{\widetilde a_1^\dagger\pm i\widetilde b_1^\dagger}{\sqrt2}.
+  \label{eq:l04-closed-circular}
+\end{equation}
+يسهم كل عامل بهليسيّة \(+1\) أو \(-1\) في الفضاء العرضي العادي. ولذلك تعطي جداءات هذه العوامل
+\begin{center}\begin{tabular}{c c}\toprule
+  الحالة&الهليسيّة\\  \midrule
+  \(c_+^\dagger\widetilde c_+^\dagger\ket0\)&\(+2\)\\  \(c_-^\dagger\widetilde c_-^\dagger\ket0\)&\(-2\)\\  \(c_+^\dagger\widetilde c_-^\dagger\ket0\)&\(0\)\\  \(c_-^\dagger\widetilde c_+^\dagger\ket0\)&\(0\)\\  \bottomrule
+\end{tabular}\end{center}
+
+\begin{classroomqa}
+\audiencequestion{ألا ينبغي أن يأتي عامل الاستقطاب الدائري الثاني من قطاع الانتشار المعاكس؟\lecturetimestamp{00:43:20}}
+\lecturerresponse{نعم. وقد صُحح التعبير الأول المكتوب على السبورة لهذا السبب تحديدًا. يجب أن تقرن الحالة الفيزيائية هنا مذبذبًا متجهًا إلى اليمين بمذبذب متجه إلى اليسار؛ وإلا لم تكن مطابقة للمستويات. ويشير اللفان المغزليان إلى الاستقطاب في الفضاء المستعرض، بينما يشير العاملان إلى اتجاهين متعاكسين على ورقة العالم.}
+\end{classroomqa}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_04_figure_08.png}
+  \caption{حواصل الضرب الأربعة في الأساس الدائري بعد تصحيح ما على السبورة، ولفوفها المغزلية \(+2,-2,0,0\).}
+  \lectureframe{00:46:10}
+  \label{fig:l04-helicity-board}
+\end{figure}
+
+للجسيم ذي اللف المغزلي اثنين والكتلة غير الصفرية خمسة إسقاطات للّف المغزلي،
+\begin{equation}
+  m=2,1,0,-1,-2.
+\end{equation}
+ولا يحتوي المستوى المتطابق على حالات مرافقة ذات \(m=\pm1\). لذلك لا يمكن أن يكون مضاعفًا لجسيم ذي لف مغزلي اثنين وكتلة غير صفرية. أما الجسيم عديم الكتلة ذي اللف المغزلي اثنين، فليس له سوى اللفينين المغزليين \(+2\) و\(-2\). وحالتا حاصل الضرب ذواتا اللف المغزلي المتماثل هما هاتان الحالتان بالضبط: استقطابا الغرافيتون.
+
+تبقى تركيبتان ذواتا لف مغزلي صفري. وبلغة المحاضرة، إحداهما الديلاطون والأخرى الأكسيون. ويُدقّق الوصف التغايري للوتر البوزوني المغلق العام هذه العبارة:
+\begin{equation}
+  \begin{aligned}
+    \alpha_{-1}^{I}\widetilde\alpha_{-1}^{J}\ket{0;k}
+    &\longrightarrow
+    \underbrace{h_{IJ}}_{\text{symmetric traceless}}
+    \oplus
+    \underbrace{B_{IJ}}_{\text{antisymmetric}}\\
+    &\hspace{2.5em}\oplus
+    \underbrace{\Phi}_{\text{trace}}.
+  \end{aligned}
+  \label{eq:l04-massless-tensor-decomposition}
+\end{equation}
+وهذه هي الغرافيتون وموتر ثنائي مضاد التناظر والديلاطون. وفي أربعة أبعاد، يمكن إجراء ازدواجية على الموتر الثنائي لنحصل على كمية قياسية زائفة شبيهة بالأكسيون، وهو الوصف المستخدم في المحاضرة.\editorialnote{أما الحالة الثانية ذات اللف المغزلي الصفري، فهي في الأساس حقل الموتر المضاد للتناظر \(B_{\mu\nu}\) في طيف الوتر المغلق العام. وتسميته أكسيونًا هي الوصف المزدوج في أربعة أبعاد.}
+
+في هذا المستوى الشكلي، الحقول الثلاثة عديمة الكتلة. وقد يغير التنضيد على فضاء مدمج، والإسقاطات، وديناميكيات الخلفية، أي درجات الحرية القياسية أو ثنائية الشكل تبقى خفيفة. أما الغرافيتون فمختلف: فمتى وُجد قطاع متفاعل متسق للوتر المغلق، لا مفر من وجود حالة عديمة الكتلة ذات لف مغزلي اثنين. ولهذا تنبثق الجاذبية من الأوتار المغلقة بدلًا من إضافتها كمكوّن مستقل.
+
+\section{لماذا يجب أن تتطابق المستويات}
+
+نعود الآن إلى العلامة عند \(\sigma=0\). أهي خرزة مادية مثبتة بالحلقة، أم مجرد مبدأ لإحداثياتنا؟ في الوتر المغلق العادي غير المعلَّم، ينبغي ألا تتميز أي نقطة عن غيرها. ويجب ألا تتغير الحالة الكمومية عندما تُزاح جميع العلامات معًا.
+
+\subsection{الصيغة المتقطعة}
+
+قسّم الحلقة، لأغراض التنظيم، إلى \(M\) نقطة مرتبة ذات إحداثيات مستعرضة \((X_i,Y_i)\). وأهمل مؤقتًا \(Y_i\). تكون دالة موجة فضاء التشكيلات
+\begin{equation}
+  \Psi(X_1,X_2,\ldots,X_M).
+\end{equation}
+ويؤدي تغيير النقطة التي تُسمى الأولى إلى تبديل دوري:
+\begin{align}
+  \Psi(X_1,X_2,\ldots,X_M)
+  &=
+  \Psi(X_2,\ldots,X_M,X_1)\nonumber\\
+  &=
+  \Psi(X_3,\ldots,X_M,X_1,X_2).
+  \label{eq:l04-cyclic-wavefunction}
+\end{align}
+هذا لا يعني الثبات تحت تبديل اعتباطي. فإدراج \(X_3\) بين \(X_1\) و\(X_2\)، مثلًا، يغيّر بنية التجاور ويعادل عمليًا تمزيق الوتر المتقطع وإعادة وصله. وحده تغيير الترقيم الدوري المشترك
+\begin{equation}
+  X_i\longrightarrow X_{i+1}\qquad(\text{mod }M)
+  \label{eq:l04-discrete-shift}
+\end{equation}
+يعبّر عن غياب مبدأ مفضّل.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_04_figure_09.png}
+  \caption{هويات دالة الموجة الدورية لوتر مغلق متقطع.}
+  \lectureframe{00:56:20}
+  \label{fig:l04-cyclic-board}
+\end{figure}
+
+\subsection{صيغة المتصل}
+
+في حد المتصل \(M\to\infty\)، تصبح الحالة هي دالة الموجة على الفضاء التكويني
+\begin{equation*}
+  \Psi[X(\sigma),Y(\sigma)].
+\end{equation*}
+ويصبح تغيير الترقيم الدوري
+\begin{equation}
+  \sigma\longrightarrow\sigma+\epsilon.
+\end{equation}
+أما شرط الثبات فهو
+\begin{equation}
+  \Psi[X(\sigma+\epsilon),Y(\sigma+\epsilon)]
+  =
+  \Psi[X(\sigma),Y(\sigma)].
+  \label{eq:l04-wavefunctional-invariance}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.72\textwidth]{lecture_04_figure_10.png}
+  \caption{الإزاحة المتقطعة وصيغتها المتصلة بدلالة دالة الموجة.}
+  \lectureframe{00:58:40}
+  \label{fig:l04-wavefunctional-board}
+\end{figure}
+
+إلى الرتبة الأولى،
+\begin{equation}
+  \delta X(\sigma)=\epsilon X'(\sigma),
+  \qquad
+  \delta Y(\sigma)=\epsilon Y'(\sigma),
+  \label{eq:l04-profile-shift}
+\end{equation}
+مع إهمال الإشارة الكلية التي تميّز الإزاحة الفاعلة للهيئة عن الإزاحة السلبية للإحداثي. ويكون تغير دالة الموجة الوظيفية المناظر
+\begin{equation}
+  \delta\Psi
+  =
+  \epsilon\int_0^{2\pi}d\sigma
+  \left[
+    \frac{\delta\Psi}{\delta X(\sigma)}X'(\sigma)
+    +
+    \frac{\delta\Psi}{\delta Y(\sigma)}Y'(\sigma)
+  \right].
+  \label{eq:l04-functional-variation}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.72\textwidth]{lecture_04_figure_11.png}
+  \caption{توسع دالة الموجة الوظيفية المزاحة إلى الرتبة الأولى.}
+  \lectureframe{01:01:31}
+  \label{fig:l04-functional-expansion-board}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{ألا يمثل شرط الرتبة الأولى معادلة مستقلة لكل قيمة من \(\sigma\)؟\lecturetimestamp{01:01:30}}
+\lecturerresponse{لا. يزيح التحويل كل نقاط الوتر معًا. لذا يجب جمع التغير عند نقطة واحدة مع التغيرات عند جميع النقاط الأخرى، ولهذا تحتوي عبارة المتصل على تكامل على \(\sigma\).}
+\end{classroomqa}
+
+في تمثيل الإحداثيات،
+\begin{equation}
+  P_X(\sigma)=-i\frac{\delta}{\delta X(\sigma)},
+  \qquad
+  P_Y(\sigma)=-i\frac{\delta}{\delta Y(\sigma)}
+  \label{eq:l04-functional-momenta}
+\end{equation}
+مع \(\hbar=1\). ولذلك فإن المعادلة \eqref{eq:l04-functional-variation} يولّدها
+\begin{equation}
+  G_\sigma=
+  \int_0^{2\pi}d\sigma\,
+  \left[
+    P_X(\sigma)X'(\sigma)+P_Y(\sigma)Y'(\sigma)
+  \right].
+  \label{eq:l04-sigma-generator}
+\end{equation}
+وهذا هو نمط نويثر نفسه تمامًا، \eqref{eq:l04-noether-charge}: الزخم الكانوني مضروبًا في إزاحة الإحداثي، ومجموعًا على جميع درجات الحرية. وتحقق حالة الوتر المغلق غير المعلَّم
+\begin{equation}
+  G_\sigma\ket{\mathrm{phys}}=0.
+  \label{eq:l04-physical-generator-condition}
+\end{equation}
+
+وفق تطبيع \eqref{eq:l04-string-lagrangian}،
+\(P_I\propto\dot X^I\)، لذا يصبح الشرط نفسه
+\begin{equation}
+  \int_0^{2\pi}d\sigma
+  \sum_I\dot X^I X^{I\prime}=0.
+  \label{eq:l04-momentum-constraint}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.75\textwidth]{lecture_04_figure_12.png}
+  \caption{المولِّد المتكامل بعد تحديد مشتقة دالة الموجة الوظيفية بالزخم.}
+  \lectureframe{01:05:10}
+  \label{fig:l04-generator-board}
+\end{figure}
+
+\subsection{المولِّد هو فرق الطاقة}
+
+مجموع العبارتين في \eqref{eq:l04-left-right-energies} هو الطاقة الكلية، أما الفرق بينهما فهو
+\begin{align}
+  E_L-E_R
+  &\propto
+  \frac12\int_0^{2\pi}d\sigma\sum_I
+  \left[
+    (\dot X^I+X^{I\prime})^2\right.\nonumber\\[-0.25em]
+  &\hspace{7em}\left.
+    -(\dot X^I-X^{I\prime})^2
+  \right]\\
+  &=
+  2\int_0^{2\pi}d\sigma\sum_I
+  \dot X^I X^{I\prime}.
+  \label{eq:l04-energy-difference}
+\end{align}
+والتكامل هو المولِّد الذي يجب أن يؤثر على الحالة الفيزيائية فيعدمها. لذلك
+\begin{equation}
+  E_L-E_R=0,
+  \qquad\text{or}\qquad
+  N-\widetilde N=0.
+\end{equation}
+ومطابقة المستويات تعني أن مبدأ الإحداثي \(\sigma\) غير قابل للرصد.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_04_figure_13.png}
+  \caption{مجموع الطاقة وفرقها معروضين معًا عند ختام اشتقاق مطابقة المستويات.}
+  \lectureframe{01:06:40}
+  \label{fig:l04-energy-difference-board}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{لماذا تبدو الصيغ المعروضة وكأنها تضع العامل النصف في موضعين مختلفين؟\lecturetimestamp{01:06:28}}
+\lecturerresponse{المستخدم هنا هو البنية النسبية وحدها. وإذا أعدنا تطبيعًا كليًا واحدًا متسقًا، ظهر عامل النصف في متطابقة إكمال المربع \eqref{eq:l04-energy-square-completion}. ويعطي المجموع الطاقة الكلية، بينما يظل الفرق متناسبًا مع \(\int d\sigma\,\dot X X'\). ولا يعتمد انعدام هذا الفرق، ومن ثم مطابقة المستويات، على هذا الاصطلاح المشترك.}
+\end{classroomqa}
+
+يزيل هذا القيد جزءًا كبيرًا من طيف المذبذبات الساذج، ويزيل تحديدًا الحالات التي أخفقت في تكوين مضاعفات جسيمية معقولة. لكنه لا يزيل فوتون الوتر المفتوح، لأن الوتر المفتوح لا يملك قطاعين مستقلين يدوران حول الحلقة ويخضعان لشرط الحلقة المغلقة هذا. أما في الوتر المغلق، فيبقي القيد الغرافيتون والديلاطون والحالة ذات الموتر المضاد للتناظر أو الشبيهة بالأكسيون، والمستويات الأعلى المتطابقة.
+\editorialnote{في تكميم الأوتار تغايريًا، مطابقة المستويات هي شرط النمط الصفري \(L_0-\widetilde L_0=0\)، وهو أحد شروط منظومة القيود على ورقة العالم. ويعزل الاشتقاق هنا أصلها الحدسي بوصفها ثباتًا تحت الانتقالات حول الوتر المغلق.}
+
+\section{معنيان لليمين واليسار}
+
+لدينا الآن استعمالان غير مترابطين لوصف الاتجاه:
+\begin{enumerate}
+  \item \(X_R(\tau-\sigma)\) و\(X_L(\tau+\sigma)\) يصفان الانتشار في اتجاهين متعاكسين على الدائرة الذاتية \(\sigma\).
+  \item \(c_+^\dagger\) و\(c_-^\dagger\) يصفان الاستقطاب الدائري في المستوى المستعرض الفيزيائي \(xy\).
+\end{enumerate}
+تحتوي حالة الغرافيتون المتطابقة مع المستويات على مذبذب واحد من كل اتجاه على ورقة العالم. ومع ذلك، يمكن أن يكون للمذبذبين اللف المغزلي نفسه في زمكاننا، فينتج \(h=+2\) أو \(h=-2\). والخلط بين هذين المعنيين لليمين واليسار يجعل الطيف يبدو متناقضًا، مع أنه ليس كذلك.
+
+\section{ما معنى أن يكون الشيء أساسيًا؟}
+
+بعد تكميم الأوتار المفتوحة والمغلقة على هذا المستوى الأولي، يبقى سؤال طبيعي: هل الأوتار هي المكوّنات النهائية، أم يمكن أن تكون هي نفسها مكوّنة من شيء آخر؟
+
+\begin{classroomqa}
+\audiencequestion{هل ثمة دليل أو سبب يدعونا إلى اعتبار الأوتار أجسامًا أساسية ليس تحتها شيء أصغر؟\lecturetimestamp{01:10:44}}
+\lecturerresponse{لا توجد إجابة مفيدة مستقلة عن المعاملات. فقد تصبح درجات الحرية التي تبدو أولية في نظام ما ثقيلة وممتدة، وتبدو مؤلفة من مكونات، في نظام آخر. والأفضل أن نفهم كلمة «أساسي» على أنها تشير إلى المتغيرات التي توفر وصفًا مفيدًا عند قيمة الاقتران المعنية.}
+\end{classroomqa}
+
+تعطي الشحنات الكهربائية والمغناطيسية أوضح نموذج لهذه الإجابة. لنفترض أن نظرية ما تتضمن شحنة كهربائية \(e\) وشحنة مغناطيسية \(g\). ويتطلب كون خيط ديراك المرتبط بأحادي القطب غير قابل للرصد أن يتحقق
+\begin{equation}
+  eg=2\pi n,
+  \qquad n\in\mathbb Z.
+  \label{eq:l04-dirac-quantization}
+\end{equation}
+وبالنسبة إلى الشحنات الدنيا، يكون \(n=1\). وعندئذ يكتسب جسيم مشحون يدور حول خيط ديراك طورًا مقداره \(e^{ieg}=1\)، فلا يمكن كشف الخيط المساعد.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.58\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_04_figure_14.png}
+    \par\smallskip\footnotesize (أ) تكميم ديراك على السبورة.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.36\textwidth}
+    \centering
+    \begin{adjustbox}{max width=\linewidth}
+    \begin{tikzpicture}[scale=0.85]
+      \fill (0,0) circle (2.5pt);
+      \node[above left] at (0,0) {monopole \(g\)};
+      \draw[thick] (0,0) -- (3.0,0);
+      \node[below] at (1.5,0) {Dirac string};
+      \draw[->,thick] (1.5,0.15) arc[start angle=205,end angle=-145,
+        x radius=0.8,y radius=0.55];
+      \node[right] at (2.15,0.8) {charge \(e\)};
+    \end{tikzpicture}
+    \end{adjustbox}
+    \par\smallskip\footnotesize (ب) تجربة الطور حول الخيط.
+  \end{minipage}
+  \caption{ترتبط الشحنتان الكهربائية والمغناطيسية عكسيًا بشرط ديراك.}
+  \lectureframe{01:13:20}
+  \label{fig:l04-dirac-board}
+\end{figure}
+
+إذا كانت \(e\) صغيرة، أفادنا استخدام نظرية الاضطراب العادية بمتغيرات كهربائية. وتتعرض مخططات فاينمان ذات الرؤوس الكهربائية الإضافية لكبت متزايد. لكن \eqref{eq:l04-dirac-quantization} يجعل \(g\) كبيرة، فلا يكون التوسع المخططي بدلالة الرؤوس المغناطيسية مفيدًا. وبدلالة ثوابتي الاقتران المعتادتين عديمتي الأبعاد،
+\begin{equation}
+  \alpha_e=\frac{e^2}{4\pi},
+  \qquad
+  \alpha_m=\frac{g^2}{4\pi},
+  \qquad
+  \alpha_e\alpha_m=\frac{n^2}{4}.
+  \label{eq:l04-dual-couplings}
+\end{equation}
+الاقتران الكهربائي الضعيف يعني اقترانًا مغناطيسيًا قويًا، والعكس صحيح.
+
+يبدو أحادي القطب قوي الاقتران معقدًا أيضًا في الوصف الكهربائي. فطاقة حقله كبيرة؛ وتحيط به سحابة كثيفة من تقلبات الحقل المعياري وأزواج افتراضية مشحونة مغناطيسيًا. وهو يتصرف كجسم ثقيل وممتد، فلا يصلح نقطة انطلاق لمتسلسلة اضطراب كهربائية. وهذا لا يثبت أنه أقل أساسية، بل يعني أنه المتغير الأولي غير المناسب لذلك النظام.
+
+والآن، تخيل أن \(e\) يزداد باستمرار. يفرض شرط التكميم أن يتناقص \(g\). وفي جوار منطقة التناظر الذاتي المزدوج لا يكون أي من الوصفين ضعيف الاقتران بوجه خاص، وبعدها قد تصبح المتغيرات المغناطيسية أبسط وأخف، فيما تصبح الأجسام الكهربائية مكسوّة بتأثيرات قوية. وهكذا يتغير تحديد الشحنة التي ينبغي تسميتها أولية، من دون أن يتغير المحتوى الفيزيائي للنظرية.
+
+\subsection{سؤال فيغنر}
+
+برز هذا الالتباس ذات مرة في نقاش حول ما إذا كان بوزون هيغز أساسيًا أم مؤلفًا من مكونات. وسأل أوجين فيغنر مرارًا عن معنى كلمة «مؤلف من مكونات». وكان أحد الفروق المقترحة هو الاضمحلال: فلعل الجسم الأساسي لا يضمحل، بينما يضمحل الجسم المؤلف من مكونات. لكن ذرة الهيدروجين في حالتها الأرضية لا تضمحل، ومع ذلك فهي مؤلفة بوضوح من مكونات؛ وقد يكون البروتون مستقرًا بينما يضمحل النيوترون، لكن ذلك لا يجعل أحدهما أوليًا والآخر مؤلفًا من مكونات بالمعنى المقصود. وكل تعريف بسيط كان يفضي إلى مثال مضاد آخر.
+
+اختتم جيراردوس 'ت هوفت النقاش بمعيار إجرائي: يكون الجسم أساسيًا عندما يكون من المفيد التفكير فيه على أنه أساسي. وليس هذا تهربًا من السؤال؛ فهو يقر بأن وصف المتغيرات بأنها أولية يحدد المتغيرات التي تكون الديناميكيات بسيطة بدلالتها، وأن بساطة الوصف قد تعتمد على الاقتران والبيئة.
+
+\section{نحو نظرية M}
+
+تجسد نظرية الأوتار هذا التبادل في الأدوار على نحو واضح بوجه خاص. ففي أحد أنظمة المعاملات، تكون الأوتار خفيفة ويمكن معالجتها اضطرابيًا، بينما تبدو أغشية D كأجسام ثقيلة سوليتونية مركبة من درجات حرية الوتر. ومع تغير المعاملات، قد تصبح أغشية D أجسامًا أولية أخف، ويمكن إعادة تفسير التشكيلات التي وُصفت بأنها أوتار في النظام الأول بدلالتها. فقد يصبح ما بدا أساسيًا مركبًا، وما بدا مركبًا أساسيًا.
+
+توحي الصورة الاختزالية القديمة بهبوط أحادي الاتجاه من الأشياء الكبيرة إلى مكوّنات أصغر، وصولًا إلى طبقة قاع وحيدة. أما الثنائية فتشير إلى صورة أقل خطية: إذ يمكن للأوصاف أن تتحول بعضها إلى بعض مع تغير ثوابت الاقتران، من دون أن تتميز مجموعة واحدة من المتغيرات في جميع الأنظمة. ومن هذه الزاوية سنتناول الموضوع التالي، نظرية M.
+
+لا تزال هنا مسألتا سبب كون الأبعاد الحرجة ستةً وعشرين للوتر البوزوني وعشرةً للوتر الفائق مفتوحتين. وبدلًا من حسم كل مسألة تقنية قبل الانتقال، سنغيّر الآن وجهة النظر ونسأل كيف يمكن لنظرية M أن تنتج نظرية الأوتار في حد مناسب.

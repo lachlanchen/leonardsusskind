@@ -1,0 +1,980 @@
+\chapter{من شروط الحدود إلى طيف الأوتار المفتوحة}
+
+\lectureoverview{هدفنا تكميم وتر مفتوح وتحديد ما إذا كانت حالاته تستحق أن تُسمّى جسيمات. المسار بسيط، لكنه يتطلب دقة. نبدأ بتهيئة حساب التفاضل والتكامل وتحليل فورييه للدوال على \(0\leq\sigma\leq\pi\). ثم نستبدل معيار النقطية بمعيار طيفي لسلوك الجسيم، ونستعرض الوصف ذي الزخم اللانهائي الذي تصبح فيه الديناميات المستعرضة غير نسبية، ونبني الوتر من سلسلة من الكتل الخفيفة والنوابض الصلبة. الوتر المستمر نظام موجي ذو نهايات حرة. وتنفصل أنماط نيومان فيه إلى مذبذبات توافقية تردداتها \(1,2,3,\ldots\)؛ لذلك ينتج عن التكميم طيف متقطع ذو فجوة. وأخيرًا، تجبرنا تفاعلات الأوتار على تجاوز الأوتار المفتوحة: إذ يمكن لوتر مفتوح أن يصل بين طرفيه ويتحول إلى وتر مغلق.}
+
+\section{حساب التفاضل والتكامل على فترة الوتر المفتوح}
+
+سنحوّل مرارًا المجاميع المتقطعة إلى تكاملات، وفروق النقاط المتجاورة إلى مشتقات. من الأفضل تثبيت هذه الحقائق قبل أن تقطع تسلسل الحديث عن الفيزياء.
+
+لتكن \(x(\sigma)\) دالة على
+
+\begin{equation}
+  0\leq \sigma\leq \pi .
+\end{equation}
+
+تستبق هذه الرموز نظرية الأوتار: إذ ترمز \(\sigma\) إلى الموضع على طول الوتر، بينما ستصبح \(x\) أحد إحداثييه المستعرضين. نقسم الفترة إلى \(N\) أجزاء،
+
+\begin{equation}
+  \Delta\sigma=\frac{\pi}{N},
+  \qquad
+  \sigma_i=i\,\Delta\sigma,
+  \qquad
+  x_i=x(\sigma_i).
+  \label{eq:l02-lattice}
+\end{equation}
+
+لدالة حدية ملساء،
+
+\begin{equation}
+  \Delta x_i\equiv x_i-x_{i-1}
+  =
+  \frac{\partial x}{\partial\sigma}\,\Delta\sigma
+  +O\!\left((\Delta\sigma)^2\right),
+  \label{eq:l02-difference}
+\end{equation}
+
+ويصبح مجموع ريمان
+
+\begin{equation}
+  \sum_i x_i\,\Delta\sigma
+  \longrightarrow
+  \int_0^\pi x(\sigma)\,d\sigma .
+  \label{eq:l02-riemann}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_02_figure_01.png}
+  \caption{قواعد الفروق المنتهية ومجاميع ريمان التي سنحتفظ بها على اللوح عند أخذ الحد المستمر لاحقًا.}
+  \lectureframe{00:04:20}
+  \label{fig:l02-calculus-board}
+\end{figure}
+
+هذه تعريفات مألوفة من حساب التفاضل والتكامل. وتكمن أهميتها هنا في التحجيم: فـ\(\Delta x_i\) تتضمن عاملًا واحدًا من \(\Delta\sigma\)، بينما يتضمن المجموع عاملًا عكسيًا واحدًا حين يتحول إلى تكامل.
+
+\subsection{شرطا ديريشليه ونيومان عند النهايتين}
+
+يبدأ تحليل فورييه على فترة محدودة باختيار شرط عند النهايتين. وسنعود مرارًا إلى خيارين.
+
+\begin{align}
+  \text{Dirichlet:}\qquad
+  &x(0)=x(\pi)=0,
+  \label{eq:l02-dirichlet}\\
+  \text{Neumann:}\qquad
+  &\left.\partial_\sigma x\right|_{\sigma=0}
+   =
+   \left.\partial_\sigma x\right|_{\sigma=\pi}
+   =0.
+  \label{eq:l02-neumann}
+\end{align}
+
+يعطي وتر الكمان المثبّت عند طرفيه صورة ديريشليه: إذ ينعدم إزاحته عند الحدين. أما دالة نيومان فلا يلزم أن تنعدم هناك؛ بل يساوي ميلها صفرًا عند كل حد. ويظهر الشكلان المميزان معًا على اللوح.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_02.png}
+    \par\smallskip\footnotesize (أ) أشكال الإزاحة عند النهايتين المثبتة والمسطحة.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_03.png}
+    \par\smallskip\footnotesize (ب) حلقات خفيفة تنزلق على قضبان رأسية.
+  \end{minipage}
+  \caption{شروط الحدود بوصفها أشكالًا وآليات ميكانيكية. يتيح تركيب الحلقة المنزلقة حركة مستعرضة واضحة لا لبس فيها للنهاية الحرة.}
+  \lectureframe{00:08:50 and 00:12:15}
+  \label{fig:l02-boundaries-board}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{adjustbox}{max width=\linewidth}
+  \begin{tikzpicture}[>=Latex,thick,scale=0.92]
+    \begin{scope}
+      \draw[->] (0,0) -- (4.4,0) node[right] {\(\sigma\)};
+      \draw[->] (0,-1.25) -- (0,1.35) node[above] {\(x\)};
+      \draw[blue!70!black]
+        (0,0) .. controls (0.8,1.1) and (1.4,1.0) .. (2.0,0)
+        .. controls (2.7,-1.0) and (3.4,-0.8) .. (4.1,0);
+      \fill (0,0) circle (0.06);
+      \fill (4.1,0) circle (0.06);
+      \node at (2.05,-1.65) {Dirichlet: \(x=0\)};
+    \end{scope}
+    \begin{scope}[xshift=5.8cm]
+      \draw[->] (0,0) -- (4.4,0) node[right] {\(\sigma\)};
+      \draw[->] (0,-1.25) -- (0,1.35) node[above] {\(x\)};
+      \draw[orange!85!black]
+        (0,0.65) .. controls (0.8,0.65) and (1.1,-0.9) .. (2.0,-0.9)
+        .. controls (2.9,-0.9) and (3.2,0.55) .. (4.1,0.55);
+      \draw[orange!85!black] (0,0.65) -- (0.45,0.65);
+      \draw[orange!85!black] (3.65,0.55) -- (4.1,0.55);
+      \node at (2.05,-1.65) {Neumann: \(\partial_\sigma x=0\)};
+    \end{scope}
+  \end{tikzpicture}
+  \end{adjustbox}
+  \caption{تُثبَّت قيمة الدالة في شرط ديريشليه، ويُثبَّت الميل في شرط نيومان.}
+  \label{fig:l02-boundaries-redraw}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل يقدّم أنبوب أرغن مفتوح أو مغلق مثالًا واضحًا على أحد هذين الشرطين الحدّيين؟\lecturetimestamp{00:09:19}}
+\lecturerresponse{يمكن ذلك، لكن ينبغي أولًا تحديد المتغير الصوتي الذي نحلّله. يحقق اضطراب الضغط والإزاحة الطولية شرطين مثاليين متكاملين عند نهاية مفتوحة. وبدلًا من حسم هذا السؤال الجانبي على اللوح، لنستخدم نموذج الحلقة المنزلقة: إذ يمكن للحلقات شبه عديمة الكتلة أن تتحرك رأسيًا على القضبان، فتكون نهايتا الوتر حرتين ويكون تصور نيومان مباشرًا.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يمكن للمنحنى أن يرتفع رأسيًا وأن يتضمن قفزة حادة؟\lecturetimestamp{00:09:53}}
+\lecturerresponse{يسمح تحليل فورييه بوجود قفزات معزولة في دالة متصلة على أجزاء. أما الوتر الفيزيائي فله قيود أشد. فالانقطاع يفصل النقاط المتجاورة ويجعل المشتقة المكانية \(\partial_\sigma x\) مفردة في طاقة المتصل التي سنشتقها أدناه. لذلك سنقتصر على الأشكال المتصلة والقابلة للاشتقاق.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{لماذا ينبغي لنهاية الأنبوب المفتوحة، أو لأي نهاية حرة، أن تحقق شرطًا حدّيًا أصلًا؟\lecturetimestamp{00:11:14}}
+\lecturerresponse{يتوقف المثال الصوتي على اختيار المجال، وقد تُرك بلا حسم في النقاش. أما المثال الميكانيكي فلا يترك مجالًا للشك. فالحلقة الخفيفة جدًا حرة في الانزلاق، لكنها تظل متصلة بالجزء الأخير من الوتر. سنشتق شرطها من قانون نيوتن بدلًا من افتراضه: فمحدودية تسارع النهاية تقتضي انعدام الميل.}
+\end{classroomqa}
+
+\subsection{قواعد فورييه}
+
+ما إن نحدد صنف الشروط عند النهايتين، حتى تتحدد قاعدة فورييه الموافقة. على \(0\leq\sigma\leq\pi\)،
+
+\begin{align}
+  x_D(\sigma)
+  &=
+  \sum_{n=1}^{\infty}x_n\sin(n\sigma),
+  \label{eq:l02-dirichlet-series}\\
+  x_N(\sigma)
+  &=
+  \sum_{n=0}^{\infty}x_n\cos(n\sigma).
+  \label{eq:l02-neumann-series}
+\end{align}
+
+تنعدم كل دالة جيب في \eqref{eq:l02-dirichlet-series} عند النهايتين. ويكون مشتق كل دالة جيب تمام في \eqref{eq:l02-neumann-series} صفرًا عند النهايتين. ويختلف الحد الأدنى للمجموعتين لسبب وجيه: فـ\(\sin(0\sigma)=0\) لا يسهم بشيء، بينما \(\cos(0\sigma)=1\) هو النمط الثابت، أو الصفري. وهو يسجل القيمة المتوسطة لدالة نيومان.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_04.png}
+    \par\smallskip\footnotesize (أ) توسعتا الجيب وجيب التمام.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_05.png}
+    \par\smallskip\footnotesize (ب) التعامد والنمط الثابت الاستثنائي.
+  \end{minipage}
+  \caption{حقائق فورييه التي سنستخدمها لاحقًا لجعل أنماط الوتر مستقلة بعضها عن بعض.}
+  \lectureframe{00:16:15 and 00:20:30}
+  \label{fig:l02-fourier-board}
+\end{figure}
+
+يحوّل الاشتقاق إحدى الفئتين إلى الأخرى:
+
+\begin{equation}
+  \begin{aligned}
+    \partial_\sigma\sin(n\sigma)&=n\cos(n\sigma),\\
+    \partial_\sigma\cos(n\sigma)&=-n\sin(n\sigma).
+  \end{aligned}
+  \label{eq:l02-basis-derivatives}
+\end{equation}
+
+وهكذا يكون مشتق متسلسلة ديريشليه ذا سلوك نيومان، ومشتق متسلسلة نيومان ذا سلوك ديريشليه. ويزيل التعامد بعد ذلك الحدود المتقاطعة بين الأنماط المختلفة:
+
+\begin{align}
+  \int_0^\pi\cos(n\sigma)\cos(m\sigma)\,d\sigma
+  &=
+  \frac{\pi}{2}\delta_{nm},
+  && n,m\geq1,
+  \label{eq:l02-cos-orthogonality}\\
+  \int_0^\pi\sin(n\sigma)\sin(m\sigma)\,d\sigma
+  &=
+  \frac{\pi}{2}\delta_{nm},
+  && n,m\geq1,
+  \label{eq:l02-sin-orthogonality}\\
+  \int_0^\pi 1\,d\sigma&=\pi .
+  \label{eq:l02-zero-norm}
+\end{align}
+
+السطر الأخير هو معيار جيب التمام الاستثنائي عند \(n=m=0\). فالنمط الثابت لا يُطبَّع مثل التوافقية غير الصفرية، وهذا العامل البالغ اثنين هو ما سيميز نمط مركز كتلة الوتر عن أنماطه الداخلية.
+
+\subsection{صيغة مذبذب واحدة يجدر تذكرها}
+
+بعد إعادة تحجيم إحداثي بحيث تصبح كتلته الميكانيكية واحدًا، يكون لمذبذب قانون هوك
+
+\begin{align}
+  E_{\mathrm{osc}}
+  &=
+  \frac12\dot q^{\,2}
+  +\frac12\omega^2q^2,
+  \label{eq:l02-oscillator-energy}\\
+  L_{\mathrm{osc}}
+  &=
+  \frac12\dot q^{\,2}
+  -\frac12\omega^2q^2.
+  \label{eq:l02-oscillator-lagrangian}
+\end{align}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{lecture_02_figure_06.png}
+  \caption{طاقة المذبذب، مكتوبة بحيث يحدد معامل \(q^2\) على الفور \(\omega^2\).}
+  \lectureframe{00:24:00}
+  \label{fig:l02-oscillator-board}
+\end{figure}
+
+كلاسيكيًا، \(\omega=\sqrt{\kappa/m}\)؛ وقد جعلت إعادة تحجيم الإحداثي \(m=1\). أما ميكانيكيًا الكموميًا،
+
+\begin{equation}
+  E_Q=\hbar\omega\left(Q+\frac12\right),
+  \qquad Q=0,1,2,\ldots .
+  \label{eq:l02-oscillator-spectrum}
+\end{equation}
+
+يمكننا طرح حد الحالة الأرضية المشترك عند حساب فروق المستويات، والقول إن كل كمّ يكلف طاقة \(\hbar\omega\). وسيجري حساب الوتر ذلك أولًا، مؤجلًا الطاقة الكلية لنقطة الصفر.
+
+\begin{classroomqa}
+\audiencequestion{كيف نستخرج تردد المذبذب من صيغة الطاقة؟\lecturetimestamp{00:23:21}}
+\lecturerresponse{قبل إعادة التحجيم، يكون التردد \(\omega=\sqrt{\kappa/m}\). ومع كتلة وحدية، يكون حد طاقة الوضع \(\frac12\omega^2q^2\)، لذا فإن معامله التربيعي هو مربع التردد.}
+\end{classroomqa}
+
+\section{ما الذي يجعل النظام المركب جسيمًا؟}
+
+الوتر ممتد، وسنمثلّه بعدد كبير من الأجزاء المتصلة. فبأي معنى يمكن مع ذلك أن تكون إحدى حالاته الكمومية جسيمًا؟ لا يمكن أن تكون النقطية هي المعيار الحاسم. فالبروتونات والنيوترونات مركبة. وتحيط بالحقول الكمومية إلكترونات وفوتونات، رغم أننا لم نرصد لها بنية داخلية. والصورة المناسبة لإثارة كمومية ليست نقطة هندسية كلاسيكية لا شيء حولها.
+
+ولا تكفي الكتلة وموضع مركز الكتلة أيضًا. فصندوق غاز مغلق لهما. وكذلك فنجان قهوة. ومع ذلك لا نسمي أيًا منهما جسيمًا عادةً. كما أن عدم القابلية للتجزئة لا يصلح معيارًا، لأن البروتون قابل للتجزئة، واللف المغزلي لا يميز الجسيمات المجهرية عن الأجسام العيانية.
+
+المعيار المفيد هو العزل الطيفي. ضع طاقة السكون على محور رأسي، واسأل عن مقدار الطاقة اللازمة للوصول إلى حالة داخلية أخرى. لا يملك الإلكترون برجًا من إثارات الإلكترون المتاحة تجريبيًا فوقه مباشرة. وللبروتون حالات رنين، لكن الوصول إلى أولها يكلف بضع مئات من ميغا إلكترون فولت، أي جزءًا معتبرًا من كتلة البروتون. وهذه الحالات متباعدة بما يكفي لتحديد كل منها على حدة.
+
+أما فنجان القهوة فعلى النقيض من ذلك. إذ يمكن إضافة مقدار ضئيل اعتباطيًا من الطاقة إلى نمط صوتي ذي طول موجي كبير، أو إزاحة جزيء، أو توليد فونون. فهناك عدد هائل من الحالات متراصة ضمن مجال ضيق جدًا. وهي تشكل متصلًا على المقاييس المختبرية. وهذا هو الفرق العملي بين الجسيم و\emph{مزيج}.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.58\textwidth]{lecture_02_figure_07.png}
+  \caption{محور الطاقة الرأسي على اللوح أثناء مقارنة مستوى جسيم معزول بإثارات المادة العادية المتراصة.}
+  \lectureframe{00:31:10}
+  \label{fig:l02-spectrum-board}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{adjustbox}{max width=\linewidth}
+  \begin{tikzpicture}[>=Latex,thick]
+    \begin{scope}
+      \draw[->] (0,0) -- (0,4.8) node[above] {energy};
+      \draw[blue!70!black,line width=1.2pt] (-1.0,0.65) -- (1.0,0.65);
+      \draw[blue!70!black,line width=1.2pt] (-1.0,3.65) -- (1.0,3.65);
+      \node[right] at (1.05,0.65) {ground state};
+      \node[right] at (1.05,3.65) {first internal excitation};
+      \draw[<->] (0.65,0.75) -- (0.65,3.55)
+        node[midway,right] {large gap};
+      \node at (0,-0.55) {particle-like};
+    \end{scope}
+    \begin{scope}[xshift=7.0cm]
+      \draw[->] (0,0) -- (0,4.8) node[above] {energy};
+      \foreach \y in {0.55,0.69,0.82,0.94,1.05,1.15,1.24,1.32,1.39,1.45,
+        1.51,1.57,1.63,1.70,1.78,1.87,1.97,2.09,2.22,2.36,2.51,2.67,2.84,
+        3.02,3.21,3.41,3.62,3.84,4.07}
+        \draw[orange!85!black] (-0.95,\y) -- (0.95,\y);
+      \node[right] at (1.05,2.25) {dense phonon and internal states};
+      \node at (0,-0.55) {macroscopic matter};
+    \end{scope}
+  \end{tikzpicture}
+  \end{adjustbox}
+  \caption{العزل الطيفي، لا النقطية الحرفية، هو المعيار الإجرائي للجسيم المستخدم في المحاضرة.}
+  \label{fig:l02-particle-redraw}
+\end{figure}
+
+يحوّل هذا المعيار السؤال الفلسفي إلى حساب. نكمّم الوتر، ونجد مستويات طاقته الداخلية، ثم نفحص تباعدها. فإذا وقعت أول حالة مثارة للوتر قرب مقياس بلانك، وكانت الحالة الأرضية المرصودة خفيفة، تجاوزت الفجوة طاقات المسرّعات الحالية بأكثر من عشرين رتبة مقدار. عندئذ يتصرف الوتر بوصفه جسيمًا أوليًا في كامل المجال المتاح للرصد.
+
+\begin{classroomqa}
+\audiencequestion{هل يتوقف سلوك الجسيم على مقياس الرصد فحسب؟ فإذا كبّرنا الصورة بما يكفي، فهل تتوقف المستويات عن كونها منفصلة؟\lecturetimestamp{00:33:33}}
+\lecturerresponse{قد يكشف التكبير أن للجسم مكونات كثيرة، لكنه لا يمحو الطيف. والمقارنة المهمة هي بين دقة الطاقة في التجربة والفجوة إلى أول إثارة داخلية. ويمكن لجسم مركب أن يظل شبيهًا بالجسيم حين تكون تلك الفجوة هائلة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{لماذا لا يُعد وتر الكمان العادي جسيمًا؟\lecturetimestamp{00:34:37}}
+\lecturerresponse{يحمل الكمّ الاهتزازي الواحد طاقة ضئيلة إلى حد لا يقاس مقارنة بطاقة سكون الوتر العياني. لذلك تتسع فترة نسبية ضيقة جدًا لعدد كبير من الحالات الكمومية. فهو يقع في الجانب ذي المستويات المتراصة من المقارنة الطيفية، لا في جانب المستويات المعزولة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل الفوتونات والإلكترونات جسيمات نقطية إذا كانت الحقول الكمومية محاطة بتقلبات افتراضية؟\lecturetimestamp{00:35:40}}
+\lecturerresponse{إن الكلمة الكلاسيكية \emph{نقطة} تحمل هنا أكثر مما ينبغي. فالإلكترون والفوتون الفيزيائيان إثارتان مكسوتان في الحقل، ومع ذلك لم تكشف التجارب عن بنية مكوّنة داخلية أو عامل شكل محدود لأي منهما. وما يهم في حجتنا الحالية هو أنه لا يملك أي منهما برجًا كثيفًا من الحالات الداخلية شبه المنحلّة.\editorialnote{تربط المحاضرة العزم المغناطيسي الشاذ للإلكترون بضبابية كمومية قابلة للقياس. وبمصطلحات حديثة، فإن العزم الشاذ أثر لكسوة إشعاعية، لا دليل على نصف قطر محدود للإلكترون جرى حسمه تجريبيًا. ويُقصد بالنقطي اصطلاحًا أنه لم تُرصد بنية داخلية أو عامل شكل حتى المقياس الذي اختُبر.}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يتوقف حجم الفوتون على تردده؟\lecturetimestamp{00:36:49}}
+\lecturerresponse{يتوقف طوله الموجي عليه بالتأكيد. وهذا يختلف عن الحجم الذاتي لمكوّناته. فتغيير التردد يغير الحزمة الموجية والطول الموجي، لا نصف قطر داخليًا للفوتون جرى رصده.}
+\end{classroomqa}
+
+\section{ميكانيكا مستعرضة دقيقة عند زخم كبير}
+
+نعود الآن إلى الصعوبة النسبية. لا يمكن معالجة عصا تدور بسرعة معالجة غير نسبية بمجرد جعل مركز كتلتها ساكنًا. فما زالت نهايتاها تتحركان إحداهما بالنسبة إلى الأخرى بسرعات نسبية. ويفشل التقريب غير النسبي بسبب الحركة النسبية الداخلية.
+
+لكن ثمة حدًا مختلفًا. اختر محور \(z\)، وادفع النظام بأكمله بتحويل لورنتز إلى زخم طولي موجب كبير جدًا \(P_z\). وأبق زخمه المستعرض
+
+\begin{equation}
+  p_\perp^2=p_x^2+p_y^2
+\end{equation}
+
+محدودًا. عندئذ يقبل الإسقاط المستعرض صيغة هاملتونية غير نسبية تمامًا في الحد \(P_z\to\infty\)، حتى لو كانت الحركة الداخلية قبل التعزيز نسبية.
+
+\begin{classroomqa}
+\audiencequestion{هل يعني الزخم اللانهائي أن النظام ذي الكتلة يبلغ سرعة الضوء فعلًا؟\lecturetimestamp{00:40:43}}
+\lecturerresponse{لا يصل أي تعزيز منتهٍ إلى تلك السرعة. بل نبني كميات ذات حدود حسنة التعريف حين يصبح \(P_z\) كبيرًا اعتباطيًا. وتسمّي العبارة إجراءً حدّيًا، لا حالة فيزيائية منتهية تحقق \(v=c\).}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{أي محور ينبغي اختياره، وماذا لو دار الجسم حول ذلك المحور أو عبره؟\lecturetimestamp{00:41:14}}
+\lecturerresponse{يمكن اختيار أي محور وتعزيز النظام كله في اتجاهه. وما يبقى بوصفه ميكانيكا صريحة هو الإسقاط على المستوى العمودي عليه. وقد تبدو العصا الدوارة منكمشة أو تجتاح ذلك المستوى، لكن إسقاطها المستعرض يأخذ الصيغة غير النسبية.}
+\end{classroomqa}
+
+للأوتار خاصية إضافية تجعل هذا التمثيل قويًا على نحو استثنائي. ففي مقياس العيار الجبهي الصفري، لا تكون الإحداثيات الطولية الداخلية أنماطًا متذبذبة مستقلة. إذ تحددها القيود انطلاقًا من الحركة المستعرضة. ولذلك تكفي معرفة الوتر المستعرض لإعادة بناء درجات الحرية الفيزيائية.
+
+\begin{classroomqa}
+\audiencequestion{هل يعني غياب إحداثي طولي مستقل أن الوتر محصور فحسب في شطيرة رقيقة؟\lecturetimestamp{00:42:26}}
+\lecturerresponse{يؤدي انكماش لورنتز بالفعل إلى جعل امتداده الطولي صغيرًا في الإطار المعزَّز، لكن العبارة أقوى من ذلك. فأي حركة طولية متبقية تقيدها الحركة المستعرضة، ولا يمكن تحديدها بصورة مستقلة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل لهذا الاختزال إلى بيانات مستعرضة صلة بالمبدأ الهولوغرافي؟\lecturetimestamp{00:43:12}}
+\lecturerresponse{إنه وثيق الصلة بمسار التفكير الذي قاد إلى الأفكار الهولوغرافية، لكن تتبع هذه الصلة سيبعدنا عن الحساب الحالي. وهنا لا يخدم هذا الاختزال إلا تبرير العمل بالوتر المستعرض.}
+\end{classroomqa}
+
+\subsection{طرح أثر التعزيز وإعادة تحجيم الزمن}
+
+لتكن \(M\) الكتلة الثابتة للنظام كاملًا، بما في ذلك كتل مكوناته وطاقته الحركية وطاقة ربطه. بوحدات \(c=1\)،
+
+\begin{equation}
+  E=\sqrt{P_z^2+p_\perp^2+M^2}.
+  \label{eq:l02-relativistic-energy}
+\end{equation}
+
+حين تكون \(P_z\) أكبر بكثير من \(p_\perp\) و\(M\)،
+
+\begin{equation}
+  E
+  =
+  P_z+\frac{p_\perp^2+M^2}{2P_z}
+  +O(P_z^{-3}).
+  \label{eq:l02-large-pz}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_02_figure_08.png}
+  \caption{توسع \(P_z\) المكتمل عند القيم الكبيرة، مع الإبقاء على الزخم المستعرض والكتلة الثابتة.}
+  \lectureframe{00:47:30}
+  \label{fig:l02-large-pz-board}
+\end{figure}
+
+الحد الرائد كبير، لكنه لا يحمل معلومات عن الحالة الداخلية. ففي عملية تحفظ \(P_z\)، مثل انتقال ذرة معززة بين مستويات داخلية من دون تغير زخمها الطولي الكلي، يُلغى ذلك الحد من كل فرق في الطاقة. لذلك ندرس
+
+\begin{equation}
+  E-P_z=\frac{p_\perp^2+M^2}{2P_z}+O(P_z^{-3}).
+  \label{eq:l02-residual-energy}
+\end{equation}
+
+للمقام معنى فيزيائي. فبما أن الهاملتوني يولّد التطور الزمني، تعني الطاقة المتبقية الصغيرة أن التطور الداخلي يبدو بطيئًا في زمن المختبر. وهذا هو تمدد الزمن. وللاحتفاظ بالحركة الداخلية، نُدخل وسيط تطور معاد تحجيمه \(\tau\)، أو نضرب الهاملتوني المتبقي، بصورة مكافئة، في \(P_z\):
+
+\begin{equation}
+  H_\perp
+  \equiv
+  \lim_{P_z\to\infty}P_z(E-P_z)
+  =
+  \frac12p_\perp^2+\frac12M^2.
+  \label{eq:l02-transverse-hamiltonian}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_09.png}
+    \par\smallskip\footnotesize (أ) \(H=i\partial_t\) والتطور الداخلي المتباطئ.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_10.png}
+    \par\smallskip\footnotesize (ب) الهاملتوني المستعرض المنتهي بعد إعادة تحجيم الزمن.
+  \end{minipage}
+  \caption{من الطاقة المتبقية المتمددة زمنيًا إلى هاملتوني مستوٍ ثنائي الأبعاد ومنتهٍ.}
+  \lectureframe{00:49:20 and 00:52:40}
+  \label{fig:l02-lightfront-board}
+\end{figure}
+
+هذه بالضبط صيغة جسيم كتلته واحد يتحرك في بُعدين: طاقة حركية \(p_\perp^2/2\) مضافًا إليها طاقة داخلية \(M^2/2\). والميزة غير المألوفة هي التربيع. ففي هذا الوصف، تتناسب الكمية التي تقوم مقام طاقة السكون أو الربط مع مربع الكتلة الثابتة.\editorialnote{\(P^\pm=(E\pm P_z)/\sqrt2\)، تكون علاقة الكتلة على الغلاف الفيزيائي الدقيقة \(2P^+P^-=p_\perp^2+M^2\). والمعادلة \eqref{eq:l02-transverse-hamiltonian} هي تطبيع المحاضرة لهذه العلاقة الثابتة نفسها عند القيم الكبيرة لـ\(P_z\)}
+
+\begin{classroomqa}
+\audiencequestion{ماذا حدث للزخم الطولي للأجزاء الفردية في النظام المركب؟\lecturetimestamp{00:51:30}}
+\lecturerresponse{في جسم مركب عام، ينبغي الاحتفاظ بحصص الزخم الطولي الكلي \(P_z\) التي تحملها مكوناته. تستخدم الصيغة أعلاه زخم مركز الكتلة الكلي. وتتميز نظرية الأوتار بأن قيودها تحدد الحركة الطولية النسبية انطلاقًا من درجات الحرية المستعرضة، فلا حاجة إلى إضافة مذبذب طولي مستقل.}
+\end{classroomqa}
+
+\section{وتر مفتوح متقطع}
+
+لا يتحرك الوتر المعزَّز الآن صراحةً إلا في المستوى المستعرض. سمِّ إحداثييه \(X\) و\(Y\)، وقربه أولًا بسلسلة من \(N\) نقطة كتلية تصل بينها \(N-1\) نوايا. إذا كانت \(\mu\) الكتلة النظيرة لكل نقطة و\(k\) ثابت النابض بين كل نقطتين متجاورتين، فالطاقة هي
+
+\begin{equation}
+  E_N
+  =
+  \sum_i
+  \left[
+    \frac{\mu}{2}
+    \left(\dot X_i^2+\dot Y_i^2\right)
+    +
+    \frac{k}{2}
+    \left((\Delta X_i)^2+(\Delta Y_i)^2\right)
+  \right].
+  \label{eq:l02-discrete-energy}
+\end{equation}
+
+لكل حد من نوع \(X\) حد مماثل من نوع \(Y\)، لأن للمستوى المستعرض اتجاهين. ويدل المؤشر \(i\) على نقطة على امتداد السلسلة؛ وليس إحداثيًا مكانيًا.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_11.png}
+    \par\smallskip\footnotesize (أ) سلسلة الخرز وطاقتها المتقطعة.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_12.png}
+    \par\smallskip\footnotesize (ب) تحجيم \(N\) الكبير لكل من \(\mu\) و\(k\).
+  \end{minipage}
+  \caption{المنظِّم المتقطع للوتر المفتوح قبل أخذ الحد المستمر.}
+  \lectureframe{00:57:42 and 01:02:40}
+  \label{fig:l02-chain-board}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{adjustbox}{max width=\linewidth}
+  \begin{tikzpicture}[>=Latex,thick]
+    \foreach \i in {0,...,8} {
+      \coordinate (p\i) at ({1.05*\i},{0.30*sin(55*\i)});
+      \filldraw[white] (p\i) circle (0.10);
+      \draw (p\i) circle (0.10);
+    }
+    \foreach \i in {0,...,7} {
+      \pgfmathtruncatemacro{\j}{\i+1}
+      \draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}]
+        (p\i) -- (p\j);
+    }
+    \node[above=0.35cm of p0] {\(i=0\)};
+    \node[above=0.35cm of p8] {\(i=N-1\)};
+    \draw[<->] (0,-1.15) -- (8.4,-1.15)
+      node[midway,below] {\(0\leq\sigma\leq\pi\)};
+    \node at (4.2,1.25)
+      {\(\mu=1/N,\quad k=N/\pi^2,\quad\Delta\sigma=\pi/N\)};
+  \end{tikzpicture}
+  \end{adjustbox}
+  \caption{صورة واضحة للمنظِّم. تصبح النقاط أخف وزنًا والنوابض المجهرية أصلب مع تنقيح السلسلة.}
+  \label{fig:l02-chain-redraw}
+\end{figure}
+
+يحدد الوسيط \(\sigma\) الموضع على امتداد السلسلة. واختيار \(0\leq\sigma\leq\pi\) اصطلاح، لا قياس لطول فيزيائي. وهو يذكرنا بأن للوتر نهايتين. أما الوتر المغلق فسنصفه لاحقًا بدلالة دورية على \(0\leq\sigma<2\pi\).
+
+ينبغي للحد المستمر أن يُبقي الميكانيكا الجماعية منتهية. فلو ثبتت كتلة كل خرزة لتباعدت الكتلة النظيرة الكلية، لذا نختار
+
+\begin{equation}
+  \mu=\frac{1}{N}.
+  \label{eq:l02-mu-scaling}
+\end{equation}
+
+عندئذ \(N\mu=1\). وهذه ليست كتلة السكون النسبية \(M\)؛ بل هي معامل القصور الذاتي في النموذج النظير المستعرض.
+
+تصبح النوابض الموصولة على التوالي ألين كلما زاد عددها. وللحفاظ على صلابة كلية منتهية، ينبغي أن يزداد صلابة كل نابض مجهري:
+
+\begin{equation}
+  k=\frac{N}{\pi^2}
+  =\frac{1}{\pi\,\Delta\sigma}.
+  \label{eq:l02-k-scaling}
+\end{equation}
+
+المهم فقط هو \(k\propto N\). أما العامل \(\pi^2\) فاختير للتطبيع وإزالة العوامل الزائدة من \(\pi\) في صيغ المتصل.
+
+\begin{classroomqa}
+\audiencequestion{هل تمثل \(\mu\) كتلة السكون الفيزيائية لكل نقطة من الوتر؟\lecturetimestamp{01:10:34}}
+\lecturerresponse{لا. إنها الكتلة النظيرة غير النسبية التي تظهر في السلسلة المستعرضة. وتسميتها \(M\) ستخلط بينها وبين كتلة السكون الثابتة لحالة الوتر النسبية بأكملها. ودورها الحالي الوحيد هو إنتاج القصور الذاتي الصحيح في الحد المستمر.}
+\end{classroomqa}
+
+\section{النظام الموجي المستمر}
+
+طبّق القواعد التي أعددناها في البداية. بما أن
+\(1/N=\Delta\sigma/\pi\)،
+
+\begin{align}
+  \sum_i\frac{\mu}{2}\dot X_i^2
+  &=
+  \frac{1}{2\pi}
+  \sum_i\dot X_i^2\,\Delta\sigma
+  \longrightarrow
+  \frac{1}{2\pi}
+  \int_0^\pi
+  \left(\partial_\tau X\right)^2d\sigma ,
+  \label{eq:l02-kinetic-limit}\\
+  \sum_i\frac{k}{2}(\Delta X_i)^2
+  &\longrightarrow
+  \frac{1}{2\pi}
+  \int_0^\pi
+  \left(\partial_\sigma X\right)^2d\sigma .
+  \label{eq:l02-potential-limit}
+\end{align}
+
+للسطر الثاني، استخدم
+\(\Delta X_i=\partial_\sigma X\,\Delta\sigma\) مع
+\(k=1/(\pi\Delta\sigma)\). وينطبق الحساب نفسه على \(Y\).
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_13.png}
+    \par\smallskip\footnotesize (أ) الاستعاضة عن المجموع بتكامل وعن الفرق بمشتقة.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_14.png}
+    \par\smallskip\footnotesize (ب) الطاقة المستمرة بعد إتمامها.
+  \end{minipage}
+  \caption{تحول السلسلة المتقطعة إلى مجال على الفترة \(\sigma\).}
+  \lectureframe{01:05:40 and 01:07:00}
+  \label{fig:l02-continuum-board}
+\end{figure}
+
+الطاقة واللاغرانجيان الناتجان هما
+
+\begin{align}
+  E
+  &=
+  \frac{1}{2\pi}
+  \int_0^\pi d\sigma\,
+  \left[
+    (\partial_\tau X)^2+(\partial_\tau Y)^2\right.\notag\\[-0.25em]
+  &\hspace{6.5em}\left.
+    +(\partial_\sigma X)^2+(\partial_\sigma Y)^2
+  \right],
+  \label{eq:l02-continuum-energy}\\
+  L
+  &=
+  \frac{1}{2\pi}
+  \int_0^\pi d\sigma\,
+  \left[
+    (\partial_\tau X)^2+(\partial_\tau Y)^2\right.\notag\\[-0.25em]
+  &\hspace{6.5em}\left.
+    -(\partial_\sigma X)^2-(\partial_\sigma Y)^2
+  \right].
+  \label{eq:l02-continuum-lagrangian}
+\end{align}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_02_figure_15.png}
+  \caption{لاغرانجيان المتصل، بحدين للحركة والتمدد ذوي إشارتين متعاكستين.}
+  \lectureframe{01:08:48}
+  \label{fig:l02-lagrangian-board}
+\end{figure}
+
+إذا أعدنا تسمية \(\sigma\) ليصبح إحداثيًا مكانيًا عاديًا، و\(X\) ليصبح مجالًا \(\phi\)، فهذان هما طاقة ولاغرانجيان مجال موجي أحادي البعد. ويعطي تغيير \eqref{eq:l02-continuum-lagrangian}
+
+\begin{equation}
+  \left(\partial_\tau^2-\partial_\sigma^2\right)X=0,
+  \qquad
+  \left(\partial_\tau^2-\partial_\sigma^2\right)Y=0.
+  \label{eq:l02-wave-equation}
+\end{equation}
+
+لا يتطلب أي جزء من الحجة الحالية حل هذه المعادلات مباشرة. والصورة المفيدة ببساطة هي أن الموجات تنتقل يمينًا ويسارًا على طول الوتر وتنعكس عند النهايتين. ويعكس انعكاس ديريشليه إشارة الإزاحة، بينما يحافظ انعكاس نيومان عليها.
+
+\begin{classroomqa}
+\audiencequestion{ما متغير الزمن \(\tau\) تحديدًا؟\lecturetimestamp{01:08:54}}
+\lecturerresponse{إنه الزمن المعاد تحجيمه المستخدم لتتبع الحركة الداخلية في وصف \(P_z\) الكبير. وتسير ساعة معززة مع النظام ببطء بالنسبة إلى زمن المختبر؛ ويزيل \(\tau\) ذلك التمدد كي تحتفظ الاهتزازات الداخلية بمعدل منتهٍ. ويمكن التعامل معه ببساطة على أنه زمن في هذه الميكانيكا المستعرضة.\editorialnote{تسمي المحاضرة \(\tau\)، على نحو غير رسمي، زمنًا خاصًا. أما بالنسبة إلى وتر ممتد، فوسيط التطور الدقيق في الجبهة الضوئية هو زمن معاد تحجيمه ومثبت العيار، لا زمنًا خاصًا ثابتًا واحدًا تشترك فيه كل نقطة. ولا تتغير حجة تمدد الزمن المقصودة.}}
+\end{classroomqa}
+
+حين يكون مركز الكتلة ساكنًا في المستوى المستعرض، يكون الجزء الداخلي من \eqref{eq:l02-continuum-energy}، وفق تطبيع \eqref{eq:l02-transverse-hamiltonian}، متناسبًا مع \(M^2\). ولهذا يكشف تكميم هذا النظام الموجي الذي يبدو عاديًا طيف الكتلة النسبي.
+
+\begin{classroomqa}
+\audiencequestion{هل للكمية \(P_z(E-P_z)\) اسم؟\lecturetimestamp{01:11:00}}
+\lecturerresponse{تُسمى عادةً طاقة المخروط الضوئي أو طاقة الجبهة الضوئية. وتصف عبارة «الجبهة الضوئية» على نحو أفضل المستوى العديم؛ أما المصطلح التقليدي فليس مهمًا للحساب.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل تشير كلمة «مخروط» إلى مخروط الضوء المعتاد في الزمكان، وهل أدخل ديراك هذا المصطلح؟\lecturetimestamp{01:11:17}}
+\lecturerresponse{يمكن رسم إنشاء الإحداثيات العديمة بمحاور زاويتها 45 درجة، لكن سطح التطور هنا جبهة ضوئية لا المخروط المتمدد بأكمله. وقد طوّر ديراك صيغًا ذات صلة للديناميكيات النسبية؛ أما مسألة التسمية التاريخية فبقيت مفتوحة ولا تؤثر في المعادلات.}
+\end{classroomqa}
+
+\section{لماذا تحقق النهاية الحرة شرط نيومان}
+
+يمكننا الآن اشتقاق شرط النهاية بدل افتراضه. ويصح استخدام قانون نيوتن لأن ميكانيكا المستعرضات المعززة تأخذ الصيغة غير النسبية تمامًا. تسحب النوابض كتلة داخلية من الجانبين، أما النقطة الأخيرة فلا يسحبها إلا النابض الذي يصلها بجارتها.
+
+\begin{classroomqa}
+\audiencequestion{لماذا يجوز لنا استخدام قانون نيوتن عند مناقشة وتر نسبي؟\lecturetimestamp{01:14:52}}
+\lecturerresponse{لا نطبق الميكانيكا النيوتنية على الحركة الكاملة في الزمكان قبل التعزيز. بل نطبقها على المتغيرات المستعرضة في وصف الزخم اللانهائي، حيث يأخذ الهاملتوني الصيغة غير النسبية تمامًا.}
+\end{classroomqa}
+
+عند النهاية اليمنى، يعطي قانون هوك، مع إهمال اتجاه القوة،
+
+\begin{equation}
+  F_{\mathrm{end}}
+  =
+  -k\,\Delta X
+  =
+  -\frac{1}{\pi\Delta\sigma}
+   \left(\partial_\sigma X\,\Delta\sigma\right)
+  =
+  -\frac{1}{\pi}\partial_\sigma X .
+  \label{eq:l02-endpoint-force}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_16.png}
+    \par\smallskip\footnotesize قوة النهاية تتناسب مع الميل الموضعي.
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{lecture_02_figure_17.png}
+    \par\smallskip\footnotesize شرط التسارع المنتهي.
+  \end{minipage}
+  \caption{اشتقاق شرط الحدود للنهاية الحرة من قانون نيوتن.}
+  \lectureframe{01:18:20 and 01:20:10}
+  \label{fig:l02-neumann-board}
+\end{figure}
+
+معادلة نيوتن للنقطة الأخيرة هي
+
+\begin{equation}
+  \mu\,\partial_\tau^2X=F_{\mathrm{end}},
+  \qquad
+  \mu=\frac1N=\frac{\Delta\sigma}{\pi}.
+  \label{eq:l02-endpoint-newton}
+\end{equation}
+
+بضم \eqref{eq:l02-endpoint-force} و\eqref{eq:l02-endpoint-newton}،
+
+\begin{equation}
+  \partial_\sigma X
+  =
+  -\Delta\sigma\,\partial_\tau^2X
+  \quad\text{at the right endpoint},
+  \label{eq:l02-endpoint-scaling}
+\end{equation}
+
+مع عكس إشارة القوة عند النهاية اليسرى. إذا اقترب \(\partial_\sigma X\) من ثابت غير صفري في حين أن \(\Delta\sigma\to0\)، لتباعد تسارع النهاية على نحو يتناسب مع \(N\). لذلك يقتضي الحد المستمر المعقول ذو التسارع المنتهي أن
+
+\begin{equation}
+  \left.\partial_\sigma X\right|_{0,\pi}=0,
+  \qquad
+  \left.\partial_\sigma Y\right|_{0,\pi}=0.
+  \label{eq:l02-open-neumann}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \begin{adjustbox}{max width=\linewidth}
+  \begin{tikzpicture}[>=Latex,thick,scale=1.0]
+    \coordinate (a) at (0,0);
+    \coordinate (b) at (4.5,0.75);
+    \filldraw[white] (a) circle (0.12);
+    \draw (a) circle (0.12);
+    \filldraw[white] (b) circle (0.12);
+    \draw (b) circle (0.12);
+    \draw[decorate,decoration={zigzag,segment length=6pt,amplitude=3pt}]
+      (a) -- (b);
+    \draw[dashed] (a) -- (0,-1.2);
+    \draw[dashed] (b) -- (4.5,-1.2);
+    \draw[<->] (4.85,0) -- (4.85,0.75)
+      node[midway,right] {\(\Delta X\)};
+    \draw[->,red!70!black] (b) -- (5.75,0.95)
+      node[right] {\(F_{\rm end}=-k\Delta X\)};
+    \node[below] at (0,-1.2) {\(N-1\)};
+    \node[below] at (4.5,-1.2) {\(N\)};
+    \node at (2.5,-2.0)
+      {\(\mu\ddot X=-k\Delta X
+      \ \Longrightarrow\
+      \partial_\sigma X=-\Delta\sigma\,\ddot X\to0\)};
+  \end{tikzpicture}
+  \end{adjustbox}
+  \caption{تصبح كتلة النقطة الأخيرة منعدمة في حد المنظِّم. ولا يكون التسارع منتهيًا إلا إذا انعدم ميل النهاية.}
+  \label{fig:l02-neumann-redraw}
+\end{figure}
+
+تؤدي الحجة نفسها عند الطرفين وفي الاتجاهين المستعرضين إلى شروط نيومان الحدّية لوتر مفتوح حر.
+
+\section{الأنماط الطبيعية للوتر المفتوح}
+
+أصبح لدينا الآن نظام كلاسيكي مكتمل: لاغرانجيان وشروطه الحدّية. ويغدو التكميم بسيطًا بعد تحليل فورييه. وبما أن النهايتين تحققان شرطي نيومان،
+
+\begin{align}
+  X(\sigma,\tau)
+  &=
+  \sum_{n=0}^{\infty}X_n(\tau)\cos(n\sigma),
+  \label{eq:l02-X-expansion}\\
+  Y(\sigma,\tau)
+  &=
+  \sum_{n=0}^{\infty}Y_n(\tau)\cos(n\sigma).
+  \label{eq:l02-Y-expansion}
+\end{align}
+
+تتضمن دوال جيب التمام كل الاعتماد على \(\sigma\). أما المعاملات فتتضمن كل الاعتماد على الزمن؛ إذ يتموج الوتر بتغير \(X_n(\tau)\) و\(Y_n(\tau)\).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_02_figure_18.png}
+  \caption{توسع الأنماط بنسب نيومان، موضوع إلى جانب علاقة التعامد التي ستختزل المجاميع المزدوجة.}
+  \lectureframe{01:21:45}
+  \label{fig:l02-mode-expansion-board}
+\end{figure}
+
+\subsection{الحد الحركي والنمط الصفري}
+
+يعطي الاشتقاق بالنسبة إلى الزمن
+
+\begin{equation}
+  \partial_\tau X
+  =
+  \sum_{n=0}^{\infty}\dot X_n(\tau)\cos(n\sigma).
+  \label{eq:l02-time-mode}
+\end{equation}
+
+ينتج عن التربيع مجموع مزدوج على \(n\) و\(m\)، لكن
+\eqref{eq:l02-cos-orthogonality} تحذف كل حد فيه \(n\neq m\).
+وبمعالجة النمط الثابت على حدة،
+
+\begin{equation}
+  \frac{1}{2\pi}\int_0^\pi
+  (\partial_\tau X)^2\,d\sigma
+  =
+  \frac12\dot X_0^{\,2}
+  +
+  \frac14\sum_{n=1}^{\infty}\dot X_n^{\,2}.
+  \label{eq:l02-mode-kinetic}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_02_figure_19.png}
+  \caption{يختزل تكامل التعامد المجموع الحركي المزدوج إلى النمط الصفري ومجموع قطري.}
+  \lectureframe{01:29:10}
+  \label{fig:l02-mode-kinetic-board}
+\end{figure}
+
+المعامل الثابت هو متوسط الموضع،
+
+\begin{equation}
+  X_0(\tau)=\frac1\pi\int_0^\pi X(\sigma,\tau)\,d\sigma ,
+  \label{eq:l02-center-of-mass}
+\end{equation}
+
+وبالمثل بالنسبة إلى \(Y_0\). ومع كثافة كتلية تماثلية منتظمة، تمثل هذه إحداثيات مركز الكتلة. لها طاقة حركية، لكن لا تؤثر فيها قوة إرجاع: فالوتر كله حر في الحركة عبر المستوى المستعرض.
+
+\subsection{حد الشد وترددات المذبذبات}
+
+يعطي الاشتقاق المكاني
+
+\begin{equation}
+  \partial_\sigma X
+  =
+  -\sum_{n=1}^{\infty}nX_n(\tau)\sin(n\sigma).
+  \label{eq:l02-spatial-mode}
+\end{equation}
+
+يختفي النمط الصفري لأن الانتقال المنتظم لا يمدد الوتر. وباستخدام تعامد دوال الجيب،
+
+\begin{equation}
+  \frac{1}{2\pi}\int_0^\pi
+  (\partial_\sigma X)^2\,d\sigma
+  =
+  \frac14\sum_{n=1}^{\infty}n^2X_n^{\,2}.
+  \label{eq:l02-mode-potential}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_02_figure_20.png}
+  \caption{يؤدي اشتقاق متسلسلة جيب التمام إلى مجموع مزدوج من دوال الجيب؛ ويفرض التعامد مرة أخرى الشرط \(n=m\).}
+  \lectureframe{01:31:40}
+  \label{fig:l02-mode-potential-board}
+\end{figure}
+
+لذلك يكون لاغرانجيان قطاع \(X\) كما يلي:
+
+\begin{equation}
+  L_X
+  =
+  \frac12\dot X_0^{\,2}
+  +
+  \frac14\sum_{n=1}^{\infty}
+  \left(
+    \dot X_n^{\,2}-n^2X_n^{\,2}
+  \right),
+  \label{eq:l02-X-lagrangian}
+\end{equation}
+
+وتنطبق صيغة مماثلة على \(Y\). وتحتوي الطاقة المناظرة على إشارة موجبة أمام \(n^2X_n^2\). كل نمط غير صفري هو مذبذب توافقي مستقل، وبالمقارنة مع \eqref{eq:l02-oscillator-lagrangian} نحصل على
+
+\begin{equation}
+  \omega_n=n,
+  \qquad n=1,2,3,\ldots .
+  \label{eq:l02-mode-frequency}
+\end{equation}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.80\textwidth]{lecture_02_figure_21.png}
+  \caption{لاغرانجيان المذبذبات المفككة، والنتيجة \(\omega_n=n\)، مع الإشارة أدناه إلى سلسلة \(Y\) المماثلة.}
+  \lectureframe{01:35:50}
+  \label{fig:l02-oscillator-modes-board}
+\end{figure}
+
+الأنماط الطبيعية ليست سوى توافقيات الوتر. ينحني التوافقي الأول ببطء، وللثاني ضعف التردد، وللثالث ثلاثة أضعافه، وهكذا. والتعامد هو ما يمنع اقتران أحد التوافقيات بآخر في النظرية الحرة.
+
+\begin{classroomqa}
+\audiencequestion{ماذا حدث للمذبذب \(n=0\)؟\lecturetimestamp{01:34:49}}
+\lecturerresponse{تردده صفري لأنه ليس مذبذبًا داخليًا أصلًا. إنه ينقل مركز الكتلة. لا يعيد أي نابض الوتر كله إلى موضع مستعرض مفضل، لذا فإن النمط الصفري إحداثي لجسيم حر.}
+\end{classroomqa}
+
+يؤدي إسقاط الحد الحركي لمركز الكتلة إلى ترك الطاقة الداخلية
+
+\begin{equation}
+  E_{\mathrm{int}}
+  =
+  \frac14
+  \sum_{n=1}^{\infty}
+  \left[
+    \dot X_n^{\,2}+n^2X_n^{\,2}
+    +\dot Y_n^{\,2}+n^2Y_n^{\,2}
+  \right].
+  \label{eq:l02-internal-energy}
+\end{equation}
+
+في تطبيع الجبهة الضوئية، يتناسب هذا مع مربع الكتلة الثابتة لحالة الوتر. وهكذا حوّلنا مسألة الكتلة النسبية إلى ميكانيكا كمومية لسلسلتي مذبذبات معدودتين.
+
+\section{المستويات المكمّاة والسلوك الجسيمي}
+
+لنفترض أن \(a_n^\dagger\) ينشئ كمًّا واحدًا في مذبذب \(X\) ذي التردد \(n\)، وأن \(b_n^\dagger\) يفعل الشيء نفسه لمذبذب \(Y\). تؤجل المحاضرة المعالجة المنهجية للمؤثرات، لكن هذا الترميز يجعل عدّ المستويات واضحًا. وبالنسبة إلى إزاحة حالة الأساس،
+
+\begin{equation}
+  \begin{aligned}
+    \Delta E_{\mathrm{int}}
+    &=\sum_{n=1}^{\infty}n\left(Q_n^X+Q_n^Y\right),\\
+    Q_n^X,Q_n^Y&\in\{0,1,2,\ldots\}.
+  \end{aligned}
+  \label{eq:l02-quantized-energy}
+\end{equation}
+
+حيث \(\hbar=1\). يحدد العدد الصحيح \(n\) أي مذبذب هو المثار؛ ويحصي \(Q_n\) عدد الكمّات التي تشغله.\editorialnote{ويسهم كل مذبذب أيضًا بطاقة نقطة الصفر. ويتطلب المجموع اللانهائي تنظيمًا، وهو ما يحدد قيمة التقاطع في صيغة كتلة الوتر. وتترك المحاضرة عمدًا إزاحة حالة الأساس غير محددة هنا، ولا تحصي إلا مستويات الإثارة.}
+
+فراغ المذبذبات \(\ket{0}\) ليس زمكانًا خاليًا. إنه وتر مفتوح لا يحتوي على أي مذبذب داخلي مثار. وله طاقة وزخم ومكان محدد في طيف الأوتار.
+
+عند المستوى الأول توجد حالتان،
+
+\begin{equation}
+  a_1^\dagger\ket{0},
+  \qquad
+  b_1^\dagger\ket{0},
+  \label{eq:l02-level-one}
+\end{equation}
+
+تقابلان التوافق الأدنى المستقطب على امتداد \(X\) أو \(Y\). وتصف التوليفات الخطية أي استقطاب مستعرض.
+
+وعند المستوى الثاني توجد خمس حالات:
+
+\begin{equation}
+  (a_1^\dagger)^2\ket{0},
+  \quad
+  a_1^\dagger b_1^\dagger\ket{0},
+  \quad
+  (b_1^\dagger)^2\ket{0},
+  \quad
+  a_2^\dagger\ket{0},
+  \quad
+  b_2^\dagger\ket{0}.
+  \label{eq:l02-level-two}
+\end{equation}
+
+تستخدم ثلاث حالات كمّين من التوافق الأول، فيما تستخدم حالتان كمًّا واحدًا من التوافق الثاني. وكلتا الطريقتين تكلفان وحدتين.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_02_figure_22.png}
+  \caption{إعادة عدّ حالات المستوى الثاني الخمس بعد اعتراض من أحد الحضور: إثارتان مزدوجتان، وإثارة مختلطة واحدة، وإثارتان من التوافق الثاني.}
+  \lectureframe{01:44:00}
+  \label{fig:l02-levels-board}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{adjustbox}{max width=\linewidth}
+  \begin{tikzpicture}[>=Latex,thick]
+    \draw[->] (0,0) -- (0,5.1) node[above] {\(\Delta E_{\rm int}\)};
+    \draw[blue!70!black] (-0.65,0.55) -- (0.65,0.55);
+    \node[right] at (0.85,0.55) {\(\ket{0}\) \quad multiplicity \(1\)};
+    \draw[blue!70!black] (-0.65,2.15) -- (0.65,2.15);
+    \node[right] at (0.85,2.15)
+      {\(a_1^\dagger\ket{0},\ b_1^\dagger\ket{0}\)
+      \quad multiplicity \(2\)};
+    \draw[blue!70!black] (-0.65,3.75) -- (0.65,3.75);
+    \node[right,text width=8.6cm] at (0.85,3.75)
+      {\((a_1^\dagger)^2\ket{0},
+      a_1^\dagger b_1^\dagger\ket{0},
+      (b_1^\dagger)^2\ket{0},
+      a_2^\dagger\ket{0},\ b_2^\dagger\ket{0}\)
+      \quad multiplicity \(5\)};
+    \node[left] at (-0.75,0.55) {\(0\)};
+    \node[left] at (-0.75,2.15) {\(1\)};
+    \node[left] at (-0.75,3.75) {\(2\)};
+  \end{tikzpicture}
+  \end{adjustbox}
+  \caption{مستويات الإثارة الثلاثة الأولى لوتر مفتوح ذي اتجاهين مستعرضين.}
+  \label{fig:l02-levels-redraw}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل توجد أربع حالات أم خمس عند مستوى الإثارة الثاني؟\lecturetimestamp{01:43:04}}
+\lecturerresponse{خمس. إن إثارة \(X_1\) مرتين، وإثارة \(Y_1\) مرتين، وإثارة كل منهما مرة واحدة، تعطي ثلاث حالات. وإثارة \(X_2\) مرة واحدة أو \(Y_2\) مرة واحدة تعطي حالتين إضافيتين. والتمرين المقترح هو عدّ الحالتين التاليتين.}
+\end{classroomqa}
+
+تتضح النتيجة الأساسية بالفعل. تفصل فجوات محدودة بين المستويات المتعاقبة، ولكل مستوى تعددية محدودة. لذلك يشبه الوتر المكمّى جسيمًا وفق معيار الطيف الذي ميّزه من القهوة والغاز أو وتر الكمان العادي. وسنحدد لاحقًا الحالات المقبولة فيزيائيًا والآفات التي ينبغي إزالتها.
+
+\section{لماذا تنتج الأوتار المفتوحة المتفاعلة أوتارًا مغلقة}
+
+للوتر المفتوح طرفان. وتتمثل تفاعلاته الأولية في وصل الأوتار وفصلها. ويمكن في الصورة الهادرونية تخيل كوارك عند أحد الطرفين وضديد كوارك عند الطرف الآخر؛ إذ يؤدي فناؤهما إلى وصل مقطعين من الوتر. وليس من الضروري أن تحمل الأوتار الأساسية التي سنهتم بها لاحقًا هذا التفسير الهادروني الحرفي للطرفين، لكن قاعدة الوصل المحلية تظل قائمة.
+
+لنفترض الآن أن وترًا مفتوحًا تذبذب حتى اقترب طرفاه من أحدهما الآخر. لا يستطيع الطرف، على المستوى المحلي، معرفة ما إذا كان الطرف الآخر يعود إلى الوتر نفسه أم إلى وتر مختلف. فإذا كان وصل الأطراف ممكنًا أصلًا، أمكن وصلها هنا أيضًا، فتنتج حلقة مغلقة.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.70\textwidth]{lecture_02_figure_23.png}
+  \caption{رسم على اللوح لوتر مفتوح يتذبذب حتى يلتقي طرفاه ويشكّلا حلقة مغلقة.}
+  \lectureframe{01:47:00}
+  \label{fig:l02-closed-board}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{adjustbox}{max width=\linewidth}
+  \begin{tikzpicture}[>=Latex,thick]
+    \begin{scope}
+      \draw[blue!70!black]
+        (0,0) .. controls (0.8,1.2) and (1.7,-1.0) .. (2.6,0.45)
+        .. controls (3.4,1.55) and (4.0,0.3) .. (4.7,0.85);
+      \fill (0,0) circle (0.09);
+      \fill (4.7,0.85) circle (0.09);
+      \node at (2.35,-1.25) {open string fluctuation};
+    \end{scope}
+    \draw[->,line width=1pt] (5.25,0.3) -- (6.65,0.3)
+      node[midway,above] {join};
+    \begin{scope}[xshift=8.1cm]
+      \draw[orange!85!black]
+        (0,0) .. controls (0.3,1.5) and (2.5,1.8) .. (3.1,0.3)
+        .. controls (3.5,-1.1) and (0.7,-1.5) .. (0,0);
+      \node at (1.55,-1.85) {closed string};
+    \end{scope}
+  \end{tikzpicture}
+  \end{adjustbox}
+  \caption{متى أصبح وصل الأطراف ممكنًا، أمكن للوتر المفتوح أن ينغلق على نفسه.}
+  \label{fig:l02-closed-redraw}
+\end{figure}
+
+وهكذا يمكن لنظرية أن تحتوي على أوتار مغلقة من دون أوتار مفتوحة، لكن لا يمكن لنظرية متفاعلة تحتوي على أوتار مفتوحة أن تستبعد الأوتار المغلقة بصورة متسقة. وهذا اللاتناظر هو التنبؤ المهم. وسنطوّر لاحقًا تحديد الحالات الطيفية، لكن الوجهة تتضح منذ الآن: فكثيرًا ما توفر حالات الوتر المفتوح عديمة الكتلة جسيمات معيارية مثل الفوتونات، في حين يحتوي طيف الوتر المغلق على حالة عديمة الكتلة ذات لف مغزلي اثنين، هي الغرافيتون. وما إن تصبح نظرية الأوتار متفاعلة، لا تعود الأوتار المغلقة، ومن ثم الجاذبية، إضافة اختيارية.
