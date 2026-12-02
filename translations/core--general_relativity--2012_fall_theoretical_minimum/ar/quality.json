@@ -1,0 +1,62 @@
+{
+  "layout_profile": "a5-1.2-dimensions-v2",
+  "paper_mm": [
+    177.6,
+    252
+  ],
+  "pages": 263,
+  "outline_entries": 141,
+  "target_characters": 92663,
+  "image_placements": 154,
+  "overflows": [],
+  "errors": [],
+  "status": "validated",
+  "title": "النسبية العامة",
+  "pdf_sha256": "759fc101b0eb3407d66ba25d8b475193d39070c61f928fda597e740b233243ca",
+  "semantic_review": "sampled, not exhaustive",
+  "sample_pairs": 23,
+  "review_model": "gpt-6-luna",
+  "review_adjudications": [],
+  "translation_results": {
+    "course.tex": "19ba8219b3b5ccdf883a2f6a5e6ed9bd703a7b38937400227152db3e89f58e1a",
+    "chapters/lecture_01/content.tex": "d81b506b8239bcc8a423aa11b1f399b7771e14fe1642c8d0df2f599d7c738ecf",
+    "chapters/lecture_02/content.tex": "6f372bab728246744043f24b2598defbb1466dd6f5f5ba12118bb4a09e06e0be",
+    "chapters/lecture_03/content.tex": "cc8aadbe930f624a0fa93e90450d829a0ed3295a66a126d0b77e4812fea58b81",
+    "chapters/lecture_04/content.tex": "cb45088957d470a7f3d8c30702fad107a748f7246c4ab91b1920937ee0dc29a0",
+    "chapters/lecture_05/content.tex": "d3c7622e954c0ba1a5374f1dc080271fb1e2f6709e264719521f9207b1b4fc11",
+    "chapters/lecture_06/content.tex": "80d50e0dcc2bf148902cad158b917f011e80f6280c553fd19d635e6f0061d7ed",
+    "chapters/lecture_07/content.tex": "352535a42473b30a9ffca14c54296e220e90f4b787bbbb4173366742e2a299a0",
+    "chapters/lecture_08/content.tex": "a467977598ba8e185a9ca344d718de3d338433f0754b503541eb0fd451a02f24",
+    "chapters/lecture_09/content.tex": "c22285766747ffa2cc743a9360d297546941cfa55fe8b3d49d21fca48239fd0d",
+    "chapters/lecture_10/content.tex": "2ef3e2ef2b716739d7c56595b3e136477adbf411b8fd2ce83c24b20c6b04c2c7"
+  },
+  "source_files": {
+    "course.tex": "42f1df5aea746ad70dc80c9e90554d0e4b710991c78e1f1524f7a79ab124a994",
+    "common_preamble.tex": "7230adaa2c872f88056a832b9a230eaf89d97409c06df43c5abd3be7bb7c6e6d",
+    "chapters/lecture_01/content.tex": "ee4b47ea6c444e84978c77bb77e5920d319775306fbdfa9a6f0d5fb6d689b3af",
+    "chapters/lecture_02/content.tex": "07e4879104cde29647261566067534b273a3d8603d7b60a962437b2faba76691",
+    "chapters/lecture_03/content.tex": "3ede736175e04db73ed63ea6b0240a5d064c289bdea2daa0cf810ecd0541406c",
+    "chapters/lecture_04/content.tex": "b5c09ff87fba31591b9b4dd15249b7cf52942085b420b08e53152f527b35c56f",
+    "chapters/lecture_05/content.tex": "b90062640d41f2e601906f58600c008686a5b93cde00399b4d60df249aa8f313",
+    "chapters/lecture_06/content.tex": "59e906dd6941db0eee6672c638065e3989502334df339769c5d06404ccf20123",
+    "chapters/lecture_07/content.tex": "6ea99efc41285fbeb8f5fa21310a0ca39c00572dded7036fe51fc1670a6ee6e6",
+    "chapters/lecture_08/content.tex": "f23c4a24b6654b3141c10187f2b7c62865059f6610a90faed4f53c6158ba7549",
+    "chapters/lecture_09/content.tex": "5feca60dc1882acfbfb0a1bcdfd3bec40c93fff6460218e0a81a7d59854c895c",
+    "chapters/lecture_10/content.tex": "8fc73c8034bf73082549895553283ba31213e4175d4cc6f65fc59f5b53abaf47"
+  },
+  "translated_tex": {
+    "cover.tex": "a3d46f29d3e7034220ea7bee6e735a601471bfb681059553d491762b99f3d668",
+    "common_preamble.tex": "0d105d37b4bf6caf700b104260214f2781c9729cfea0d8277877336ea4a79f33",
+    "course.tex": "f4a66bb6d69ff76a7b11998fe0c95faca06d31ecb1e3eb4474907bc5eee655a8",
+    "chapters/lecture_07/content.tex": "7ef2d1dce1c9d1828676a0fcbb7e98b80dac51d5bf52bd893950d9c2d92dc36c",
+    "chapters/lecture_02/content.tex": "87f9dd99e56e561ec5f8a7756ca2a53c5ac03c19e8f1fc86c982322eb26b48e0",
+    "chapters/lecture_09/content.tex": "925039dda62a3820a8b5f60dc9f6f064059d73046691adf8aa38602990d4d961",
+    "chapters/lecture_01/content.tex": "008213a50cad9c31f6b53f5b8877f2c122501db420070c796bae6d8a35ab2646",
+    "chapters/lecture_10/content.tex": "65be7ddfcc24b3c6931bb79d30a537b5fb1cfd7f0cc335ce35e7e473a05f78e7",
+    "chapters/lecture_03/content.tex": "c73d3ed4bd4ad9404a6840a98cd251c6ca73bdf887687393c40a315eda5d25e4",
+    "chapters/lecture_08/content.tex": "7f3eb1952dea73a6a4ddb46cad91c3b100610ff797902849ea0243f053e23881",
+    "chapters/lecture_05/content.tex": "3039fd511aa3f6619e5d697c301f5aea7dc0d3dc8902a4f5c005f22a552602f5",
+    "chapters/lecture_04/content.tex": "331107a1e35d1ffefe681caf9bfbc3c8094c0486aeba29a4c4dc867bc042f311",
+    "chapters/lecture_06/content.tex": "10d7db3033ba4b6feb989cc4b5d96c65555220a239e55e62cd81e823253f72c8"
+  }
+}

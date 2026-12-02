@@ -1,0 +1,699 @@
+\chapter{الهندسة الداخلية وجبر الموترات}
+
+لا تفيدنا ترميزية الموترات إلا إذا تولّت عنا بعض التفكير.
+فالترميز المصمم جيدًا يشبه صندوقًا من القطع الميكانيكية: يتوافق المؤشر العلوي مع مؤشر سفلي، ولا تُجمع كميات مختلفة النوع، ويخلّف الانكماش المسموح به كائنًا يمكن استنتاج قانون تحوّله من مؤشراته المتبقية. والغرض المباشر من هذه الأدوات هندسي. نريد تمييز الانحناء الحقيقي من الانحناء الذي لا يظهر إلا بسبب انحناء الإحداثيات.
+
+\section{رؤية الانحناء من الداخل}
+
+لنبدأ بورقة عادية. يمكن لفّها لتشكيل أسطوانة من دون شدّها أو تمزيقها. تبدو الورقة منحنية بوضوح لمراقب في الغرفة المحيطة، ومع ذلك لا تتغير المسافات المقيسة داخلها. لقد تغيّر انحناؤها الخارجي، بينما بقيت هندستها الداخلية كما هي.
+
+تخيّل الآن كائنًا صغيرًا محصورًا على الورقة. لا يستطيع النظر إلى الغرفة المحيطة. يمكنه قياس الأطوال، ومقارنة الاتجاهات المتجاورة، وإنشاء المثلثات، ونقل قضبان القياس من موضع إلى آخر. وهذه التجارب الداخلية هي كل ما ينبغي أن تتطلبه الهندسة. والسؤال المقابل في الجاذبية هو: هل يمثّل مجالٌ ما انحناءً حقيقيًا للزمكان، أم أنه مجرد وصف إحداثي منحني لزمكان مسطّح؟
+
+لجعل هذا المنظور الداخلي ملموسًا، يمكن استبدال السطح بشبكة من النقاط والوصلات. نصل النقاط المتجاورة، ونسجّل طول كل وصلة، ونسمح للمفاصل بالدوران. وتكون الشبكة المثلثة متساوية الأضلاع مسطّحة. ولا يغيّر ثني المفاصل الهندسة التي ترمّزها الشبكة، إذ يمكن دائمًا إعادتها إلى مستوى واحد من دون تغيير أي طول.
+
+أطل الآن الوصلات الست التي تلتقي عند رأس واحد، مع إبقاء الوصلات المحيطة ثابتة. لن يعود في وسع الرأس المركزي البقاء في المستوى من دون الإخلال بالأطوال المحددة. فلا بد أن يرتفع مكوّنًا نتوءًا. ولم نحتج إلى النظر من الخارج لتشخيص هذا الانحناء؛ فالمسافات المتجاورة غير المتوافقة تكشفه بالفعل.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_01.png}
+\caption{نموذج الوصلات المثلثة للهندسة الداخلية. يؤدي تغيير الوصلات حول رأس واحد إلى نتوء لا يمكن تسطيحه من دون تغيير الأطوال.}
+\lectureframe{00:06:40}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{ما التعريف الدقيق للفضاء المسطّح؟}
+\lecturerresponse{الجواب العملي هو إمكان تمثيل علاقات المسافات الداخلية فيه، من دون تشوّه، على ترتيب إقليدي. وبلغة سنطوّرها أدناه، يكون الفضاء الريماني مسطّحًا إذا أمكن إيجاد إحداثيات في منطقة الاهتمام كلها يكون فيها المتري هو دلتا كرونيكر الثابتة. ويمكن تحقيق ذلك محليًا عند نقطة واحدة دائمًا؛ أما تحقيقه على امتداد منطقة فهو الشرط غير البديهي. وسيعبّر موتر الانحناء في نهاية المطاف عن هذا الشرط من دون الرجوع إلى اختيار إحداثي خاص.
+\lecturetimestamp{00:09:15}}
+\end{classroomqa}
+
+يستخدم هذا الجواب المتري قبل أن نكون قد أسّسنا له. لذلك ننتقل مؤقتًا من الانحناء إلى تحليل الموترات. وهذا الاستطراد ضروري: ينبغي التعرف إلى المتري بوصفه موترًا قبل فصل اعتماده على الإحداثيات عن الهندسة الحقيقية.
+
+\section{الحقول والأوصاف الإحداثية}
+
+يكون الموتر في النسبية العامة عادةً \emph{حقلًا} موترًا: يوجد موتر عند كل نقطة، وتتغير مركباته من نقطة إلى أخرى. والحقل القياسي أبسط مثال على ذلك. يمكن تمثيل درجة الحرارة على سطح بعدد \(S(P)\) عند كل نقطة \(P\). قد يصف شخصان النقطة بإحداثيات مختلفة، لكن لا بد أن يتفقا على درجة الحرارة عندها.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_02.png}
+\caption{حقل قياسي مع تسميتين إحداثيتين للنقاط نفسها.}
+\lectureframe{00:11:25}
+\end{figure}
+
+لتكن \(x^m\) و\(y^m\) منظومتين إحداثيتين ناعمتين. كل منهما تطبيق من النقاط إلى قوائم مرتبة من الأعداد، وترتبط القائمتان في رقعة إحداثية متداخلة بدالتين متعاكستين إحداهما للأخرى،
+\begin{equation}
+ y^m=y^m(x^1,\ldots,x^d),
+ \qquad
+ x^m=x^m(y^1,\ldots,y^d).
+\label{eq:coordinate-maps}
+\end{equation}
+يتيح النعوم التفاضل، ويضمن التقابل ألا تُفقد نقطة أو تُطابق نقطة أخرى لمجرد تغيير الإحداثيات.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_03.png}
+\caption{تطبيقان إحداثيان ناعمان ومتقابلان يصفان المنطقة الهندسية نفسها.}
+\lectureframe{00:13:10}
+\end{figure}
+
+أما في الحقل القياسي، فقانون التحول بسيط:
+\begin{equation}
+ S'(y)=S(x).
+\label{eq:scalar-law}
+\end{equation}
+قد تبدو الدالتان على طرفي المعادلة مختلفتين لاختلاف مدخلاتهما، لكن قيمتيهما تتفقان عند النقاط المتناظرة. وهذا هو النموذج الأولي لعبارة ثابتة لا تعتمد على الإحداثيات.
+
+\section{الإحداثيات المائلة ونوعا المركّبات}
+
+قبل تعريف الموترات العامة بقوانين التحول، من المفيد أن نرى لماذا لا يجوز التعامل مع مؤشري المتجه العلوي والسفلي كأنهما مجرد صيغتين زخرفيتين للشيء نفسه.
+
+ارسم شبكة إحداثية محاورها غير متعامدة وغير موحّدة القياس. عند نقطة ما، تؤدي زيادة \(x^m\) بمقدار وحدة إحداثية واحدة إلى متجه أساس \(\mathbf e_m\). وبصيغة الإحداثيات،
+\begin{equation}
+ \mathbf e_m=\frac{\partial \mathbf r}{\partial x^m}.
+\label{eq:coordinate-basis}
+\end{equation}
+وقد لا تكون المتجهات \(\mathbf e_m\) وحدية الطول أو متعامدة.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_04.png}
+\caption{شبكة إحداثية مائلة ومتجهات أساسها الإحداثية.}
+\lectureframe{00:17:40}
+\end{figure}
+
+يمكن تحليل كل متجه \(\mathbf V\) بدلالة هذا الأساس:
+\begin{equation}
+ \mathbf V=V^m\mathbf e_m.
+\label{eq:contravariant-expansion}
+\end{equation}
+وتُسمّى الأعداد \(V^m\) المركّبات \emph{المتخالفة}. وهي المعاملات اللازمة لتركيب المتجه الهندسي من متجهات الأساس.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_05.png}
+\caption{تحليل متجه بدلالة أساس إحداثي غير متعامد.}
+\lectureframe{00:19:20}
+\end{figure}
+
+وهناك مجموعة أخرى طبيعية من الأعداد:
+\begin{equation}
+ V_m=\mathbf V\mathbin{\boldsymbol{\cdot}}\mathbf e_m.
+\label{eq:covariant-projection}
+\end{equation}
+وهذه هي المركّبات \emph{المتغايرة}. وهي في الأساس المائل ليست مجرد المعاملات نفسها مع نقل المؤشر. بالتعويض عن \eqref{eq:contravariant-expansion} نحصل على
+\begin{equation}
+ V_m
+ =V^n\bigl(\mathbf e_n\mathbin{\boldsymbol{\cdot}}\mathbf e_m\bigr).
+\label{eq:covariant-from-basis}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_06.png}
+\caption{المركّبات المتغايرة الناتجة من جداءات السلم مع متجهات الأساس الإحداثي.}
+\lectureframe{00:21:10}
+\end{figure}
+
+تشكّل الجداءات السلمية لمتجهات الأساس مصفوفة غرام:
+\begin{equation}
+ g_{mn}=\mathbf e_m\mathbin{\boldsymbol{\cdot}}\mathbf e_n.
+\label{eq:metric-gram}
+\end{equation}
+ومن ثمّ،
+\begin{equation}
+ V_m=g_{mn}V^n.
+\label{eq:lower-vector}
+\end{equation}
+وهذا أول ظهور للمتري. فهو يحوّل معاملات التحليل إلى إسقاطات، لأنه يسجّل أطوال أساس الإحداثيات والزوايا المتبادلة بين متجهاته.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_07.png}
+\caption{المتري بوصفه مصفوفة غرام لمتجهات الأساس.}
+\lectureframe{00:23:40}
+\end{figure}
+
+وتُستخدم المصفوفة نفسها لحساب الطول:
+\begin{align}
+ \mathbf V\mathbin{\boldsymbol{\cdot}}\mathbf V
+ &=(V^m\mathbf e_m)\mathbin{\boldsymbol{\cdot}}
+   (V^n\mathbf e_n) \notag\\
+ &=g_{mn}V^mV^n.
+\label{eq:vector-length}
+\end{align}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_08.png}
+\caption{مقدار المتجه مكتوبًا بدلالة المتري ومركّباته المتخالفة.}
+\lectureframe{00:25:00}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{لماذا نقدّم هذا البناء الهندسي قبل قوانين التحول الصورية؟}لأنه يمنح المؤشرات معنى ملموسًا. فالمركّبات العلوية معاملات التحليل، والسفلية قياسات خطية للمتجه، والمتري يربط بينهما. ثم يبيّن التعريف الصوري أن هذين الدورين يظلان قائمين تحت أي تغيير إحداثي ناعم. \lecturerresponse{
+\lecturetimestamp{00:26:07}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{متى تتساوى القيم العددية للمركّبات المتغايرة والمتخالفة؟}
+\lecturerresponse{في أساس إقليدي متعامد ومتجانس القياس، \(g_{mn}=\delta_{mn}\)، ومن ثمّ \(V_m=V^m\) مركّبةً بمركّبة. ولا يكفي التعامد وحده؛ فإذا لم تكن أطوال متجهات الأساس وحدية، ظلّ المتري القطري يزوّدنا بعوامل قياس.
+\lecturetimestamp{00:26:19}}
+\end{classroomqa}
+
+توضح الإحداثيات القطبية هذا التحذير بجلاء. فخطوط الإحداثيات الشعاعية والزاوية تتقاطع متعامدة، ومع ذلك يقابل تغيّر ثابت \(d\theta\) مسافة فعلية مقدارها \(r\,d\theta\). وفي المستوى،
+\begin{equation}
+ ds^2=dr^2+r^2d\theta^2,
+\label{eq:polar-metric}
+\end{equation}
+لذلك فالأساس متعامد لكنه ليس ديكارتيًا.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_09.png}
+\caption{الإحداثيات القطبية: اتجاهات إحداثية متعامدة، ومعامل القياس الزاوي فيها يزداد مع نصف القطر.}
+\lectureframe{00:28:10}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل المتجهات المتغايرة متجهات مختلفة حقًا، أم أنها طريقة ثانية لكتابة المتجه نفسه؟}
+\lecturerresponse{قبل تحديد المتري، يكون المتجه والمتجه المرافق نوعين مختلفين من الكائنات الخطية. ينتمي المتجه إلى الفضاء المماسي، أما المتجه المرافق فهو دالة خطية على ذلك الفضاء. ويمنح المتري غير المنحل تقابلًا واحدًا لواحد بينهما، يمثّله \(V_m=g_{mn}V^n\)، لكن ينبغي ألا نخلط بين هذا التقابل والتطابق. \lecturetimestamp{00:29:10}}
+\end{classroomqa}
+
+\section{قوانين التحول هي ما يعرّف الموتر}
+
+التعريف الصوري الأكثر أمانًا إجرائي: تكون المصفوفة موترًا إذا تحولت مركّباتها بعوامل يعطينا إياها اليعقوبي المناسب. باشتقاق \eqref{eq:coordinate-maps} نحصل على
+\begin{equation}
+ dy^m=\frac{\partial y^m}{\partial x^n}\,dx^n.
+\label{eq:differential-law}
+\end{equation}
+ويتبع أي متجه متخالف القاعدة نفسها:
+\begin{equation}
+ V'^m(y)
+ =\frac{\partial y^m}{\partial x^n}V^n(x).
+\label{eq:contravariant-law}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_10.png}
+\caption{قانون التحول المتخالف، على غرار تحول التفاضلات الإحداثية.}
+\lectureframe{00:32:50}
+\end{figure}
+
+يتحول المتجه المرافق باليعقوبي العكسي:
+\begin{equation}
+ W'_m(y)
+ =\frac{\partial x^n}{\partial y^m}W_n(x).
+\label{eq:covariant-law}
+\end{equation}
+ومثال ذلك تدرّج الحقل القياسي. بتطبيق قاعدة السلسلة على \eqref{eq:scalar-law} نحصل على
+\begin{equation}
+ \frac{\partial S}{\partial y^m}
+ =\frac{\partial x^n}{\partial y^m}
+  \frac{\partial S}{\partial x^n}.
+\label{eq:gradient-law}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_11.png}
+\caption{تدرّج قياسي يتحول كمتجه مرافق وفق قاعدة السلسلة.}
+\lectureframe{00:34:20}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل يلزم أن تكون للوحدات الفيزيائية للمركّبات العلوية والسفلية القيم نفسها؟}
+\lecturerresponse{لا. فمركّبات الإحداثيات ترث الوحدات واصطلاحات القياس من الإحداثيات ومتجهات أساسها. وإذا كان أحد الإحداثيين طولًا والآخر زاوية، فقد تختلف أبعاد مركّباتهما أيضًا. أما الانكماش الكامل فهو الكائن الذي لا تتغير أبعاده الفيزيائية بتغير الإحداثيات.
+\lecturetimestamp{00:35:41}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{لماذا نستخدم المشتقات الجزئية بدلًا من المشتقات العادية؟}
+\lecturerresponse{يعتمد الحقل على عدة إحداثيات. ويسأل اليعقوبي كيف تتغير دالة إحداثية عند تغيير إحدى الوسيطات مع تثبيت الوسيطات الأخرى؛ لذلك تكون عناصره مشتقات جزئية.
+\lecturetimestamp{00:36:45}}
+\end{classroomqa}
+
+يمتد النمط الآن بصورة آلية: يقابل كل مؤشر علوي معلّم بعلامة الشرطة عامل واحد من \(\partial y/\partial x\)، ويقابل كل مؤشر سفلي معلّم بعلامة الشرطة عامل واحد من \(\partial x/\partial y\). ويتحول الموتر المختلط وفقًا للعلاقة
+\begin{equation}
+ T'^m{}_n
+ =
+ \frac{\partial y^m}{\partial x^p}
+ \frac{\partial x^q}{\partial y^n}
+ T^p{}_q,
+\label{eq:mixed-law}
+\end{equation}
+أما الموتر المتغاير من الرتبة الثانية فيتحول وفقًا للعلاقة
+\begin{equation}
+ W'_{mn}
+ =
+ \frac{\partial x^p}{\partial y^m}
+ \frac{\partial x^q}{\partial y^n}
+ W_{pq}.
+\label{eq:rank-two-covariant-law}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_12.png}
+\caption{قاعدة تحول موتر ذي مؤشر علوي واحد وآخر سفلي واحد.}
+\lectureframe{00:40:45}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_13.png}
+\caption{قانون تحول موتر متغاير من الرتبة الثانية، بعامل يعقوبي عكسي لكل مؤشر سفلي.}
+\lectureframe{00:42:15}
+\end{figure}
+
+تُجمع المؤشرات المكررة ما لم يُذكر خلاف ذلك. ويزيل هذا الاصطلاح إشارات الجمع مع الإبقاء على كل المعلومات اللازمة لاستعادتها. ويجب أن يظهر المؤشر الصوري المكرر مرتين بالضبط في الحد، مرةً في موضع علوي ومرةً في موضع سفلي؛ أما المؤشر الحر فيظهر مرة واحدة في كل حد من المعادلة.
+
+\begin{classroomqa}
+\audiencequestion{من الذي أدخل اصطلاح الجمع هذا؟}
+\lecturerresponse{يُنسب هذا الاصطلاح تقليديًا إلى أينشتاين، ولذلك يُسمّى اصطلاح أينشتاين للجمع. وليست قيمته زينة تاريخية؛ فنمط المؤشرات يجعل عمليات الموترات المسموح بها واضحة للعين مباشرةً. \lecturetimestamp{00:43:21}}
+\end{classroomqa}
+
+\section{معادلات الموترات والحقيقة المستقلة عن الإحداثيات}
+
+تتغير المركّبات بتغير الإحداثيات، لكن معادلة الموتر تظل صحيحة في كل منظومة إحداثية. فإذا حقق موتران من النوع نفسه \(W=T\)، كان الفرق بينهما موترًا صفريًا:
+\begin{equation}
+ W^{m\cdots}{}_{\cdots n}
+ -T^{m\cdots}{}_{\cdots n}=0.
+\label{eq:tensor-equality}
+\end{equation}
+قانون التحول خطي، لذا فإن انعدام المركّبات في منظومة واحدة يجعلها منعدمة في كل منظومة. ولا غنى عن تطابق المؤشرات الحرة على طرفي المعادلة؛ فالمعادلة بين كائنين من نوعين موترِيّين مختلفين لا معنى لها مستقلًا عن الإحداثيات.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_14.png}
+\caption{يحوّل تطابق بنية المؤشرات تساوي المركّبات إلى معادلة موترية تصح في كل منظومة إحداثية.}
+\lectureframe{00:46:35}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{ما الذي يظل ثابتًا بالضبط إذا كانت مركّبات المتجه تتغير؟}
+\lecturerresponse{يظل الموتر الهندسي وصدق معادلة الموتر ثابتين؛ أما القائمة الإحداثية فلا. والحقل القياسي حالة خاصة بلا مؤشرات، ولذلك تكون قيمته العددية عند نقطة واحدة هي نفسها في جميع المنظومات الإحداثية. \lecturetimestamp{00:47:19}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل مقدار المتجه هو النظير الثابت، وهل يعني انعدام المقدار أن المتجه صفري؟}
+\lecturerresponse{بعد تحديد متري، يكون الانكماش \(g_{mn}V^mV^n\) مقدارًا قياسيًا، ومن ثم معيارًا تربيعيًا ثابتًا. وفي الهندسة الموجبة التعريف لا ينعدم إلا للمتجه الصفري. أما في الزمكان اللورنتزي، فيمكن لمتجه عدمي غير صفري أن يكون معياره صفرًا؛ لذا يجب التمييز بين العبارتين. \lecturetimestamp{00:48:04}}
+\end{classroomqa}
+
+\section{الجبر المسموح به للموترات}
+
+يجمع اللوح العمليات الأساسية التي سنحتاج إليها: الضرب في مقدار قياسي، وجمع الموترات من النوع نفسه أو طرحها، وتشكيل الجداءات الموترية، وإجراء انكماش بين مؤشر علوي وآخر سفلي، وأخيرًا الاشتقاق التغايري.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_15.png}
+\caption{عرض عمليات الموترات على اللوح: الجمع والضرب والانكماش والاشتقاق.}
+\lectureframe{00:50:40}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{بالنسبة إلى ماذا يكون الاشتقاق؟}
+\lecturerresponse{بالنسبة إلى الموضع، أي إلى الإحداثيات. فمشتقات المركّبات العادية لا تتحول عمومًا كموترات، لأن اليعقوبيات نفسها تتغير. ويعالج الاشتقاق التغايري هذه المشكلة، لكننا نؤجل بناءه إلى أن تكتمل المقدمات الهندسية.
+\lecturetimestamp{00:51:49}}
+\end{classroomqa}
+
+الضرب القياسي مباشر. أما الجمع والطرح فيتطلبان تطابق نوع الموتر:
+\begin{equation}
+ C^m{}_n=A^m{}_n+B^m{}_n,
+\qquad
+ D^m{}_n=A^m{}_n-B^m{}_n.
+\label{eq:tensor-addition}
+\end{equation}
+فلا يمكن جمع متجه بمتجه مرافق، أو موتر من الرتبة الثانية بمقدار قياسي، كما لا يمكن جمع سرعة بمساحة.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_16.png}
+\caption{لا يُعرّف الجمع مركّبةً بمركّبة إلا للموترات ذات نمط المؤشرات الحرة نفسه.}
+\lectureframe{00:53:00}
+\end{figure}
+
+يجمع الجداء الموترِي جميع مؤشرات عوامله. مثلًا،
+\begin{equation}
+ T^{mn}=V^mW^n,
+\qquad
+ S^m{}_n=V^mU_n.
+\label{eq:tensor-products}
+\end{equation}
+في أربعة أبعاد، يحوي \(T^{mn}\) ست عشرة مركّبة. لم يُجمع أي مؤشر، لذا فهذا جداء خارجي لا جداء نقطي.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_17.png}
+\caption{جداء موترِي يُبقي مؤشرًا حرًا من كل عامل متجه.}
+\lectureframe{00:55:15}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل المقصود هنا بضرب متجهين هو الجداء النقطي؟}
+\lecturerresponse{لا. فالجداء النقطي ينكمش فيه مؤشر وينتج مقدار قياسي. أما الجداء الموترِي فيُبقي المؤشرين حرّين، ولذلك ينتج موترًا من الرتبة الثانية. وفي أربعة أبعاد تكون له ست عشرة مركّبة بدلًا من مركّبة واحدة. \lecturetimestamp{00:56:36}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{بما أن القيم العددية للمركّبات تتبادل، أفلا يُحدث تبديل عاملي المتجهين أي فرق؟}
+\lecturerresponse{في حالة المركّبات القياسية العادية، \(V^mW^n=W^nV^m\). لكن خانات الموتر مرتبة. فتبديل العاملين ثم تسمية الخانة الأولى \(m\) والثانية \(n\) يعطي المصفوفة المنقولة؛ ولا يلزم أن يكون \(T^{mn}\) مساويًا لـ\(T^{nm}\).
+\lecturetimestamp{00:58:52}}
+\end{classroomqa}
+
+\section{الانكماش ولمّة اليعقوبي العكسي}
+
+تكمن فكرة الانكماش الأساسية في قاعدة السلسلة. فلأن تطبيقي الإحداثيات متعاكسان،
+\begin{equation}
+ \frac{\partial x^b}{\partial y^m}
+ \frac{\partial y^m}{\partial x^a}
+ =
+ \frac{\partial x^b}{\partial x^a}
+ =\delta^b{}_a.
+\label{eq:inverse-jacobian}
+\end{equation}
+تكون مصفوفتا اليعقوبيتين معكوستين إحداهما للأخرى، ويكون حاصل ضربهما دلتا كرونيكر.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_18.png}
+\caption{هوية اليعقوبي العكسي، وهي اللمّة التي يقوم عليها انكماش الموترات.}
+\lectureframe{01:02:15}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{ما طبيعة اليعقوبي العكسي؟}
+\lecturerresponse{إنه مصفوفة مشتقات تطبيق الإحداثيات العكسي. وعناصرها هي \(\partial x^b/\partial y^m\)، ويعطي ضربها المصفوفي في \(\partial y^m/\partial x^a\) مصفوفة الوحدة وفق قاعدة السلسلة متعددة المتغيرات. \lecturetimestamp{01:02:37}}
+\end{classroomqa}
+
+يوضح برهان سريع معنى الترميز. لأي دالة قياسية \(f\)،
+\begin{equation}
+ \frac{\partial f}{\partial y^m}
+ \frac{\partial y^m}{\partial x^a}
+ =\frac{\partial f}{\partial x^a}.
+\end{equation}
+وباختيار \(f=x^b\) نحصل على
+\begin{equation}
+ \frac{\partial x^b}{\partial y^m}
+ \frac{\partial y^m}{\partial x^a}
+ =\frac{\partial x^b}{\partial x^a}
+ =\delta^b{}_a.
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_19.png}
+\caption{قاعدة السلسلة التي تختزل اليعقوبيات العكسية إلى دلتا كرونيكر.}
+\lectureframe{01:04:55}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل تمثل \(\delta^b{}_a\) مصفوفة الوحدة في الإحداثيات الديكارتية وحدها؟}
+\lecturerresponse{لا. فالموتر المختلط \(\delta^b{}_a\) يمثّل تطبيق الهوية في كل منظومة إحداثية. أما المتري الإقليدي المكتوب على هيئة \(\delta_{ab}\) فهو خاص بالإحداثيات الديكارتية المتعامدة ومتساوية القياس؛ وينبغي عدم الخلط بينه وبين هوية المؤشرات المختلطة.
+\lecturetimestamp{01:04:58}}
+\end{classroomqa}
+
+لنأخذ الآن موترًا مختلطًا \(T^m{}_n\). يكون أثره بعد التحول
+\begin{align}
+ T'^m{}_m
+ &=
+ \frac{\partial y^m}{\partial x^a}
+ \frac{\partial x^b}{\partial y^m}
+ T^a{}_b \notag\\
+ &=\delta^b{}_aT^a{}_b
+ =T^a{}_a.
+\label{eq:trace-invariant}
+\end{align}
+وليس للكمية الناتجة عن الانكماش مؤشر حر، ولذلك فهي مقدار قياسي.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_20.png}
+\caption{تحول موتر مختلط قبل انكماش المؤشرين العلوي والسفلي.}
+\lectureframe{01:07:45}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_21.png}
+\caption{تُلغى اليعقوبيات عند الانكماش، ويبقى الأثر القياسي نفسه في المنظومتين الإحداثيتين.}
+\lectureframe{01:10:30}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{بعد الانكماش، هل تظل في الناتج مؤشرات؟}
+\lecturerresponse{لا يختفي إلا زوج المؤشرات المنكمش. فانكماش المؤشرين العلوي والسفلي الوحيدين في \(T^m{}_n\) يخلّف مقدارًا قياسيًا. أما في موتر أعلى رتبة، فتظل جميع المؤشرات غير المنكمشة حرة.
+\lecturetimestamp{01:09:00}}
+\end{classroomqa}
+
+على سبيل المثال،
+\begin{equation}
+ A^{mn}{}_{pq}
+ \longmapsto
+ A^{mn}{}_{pn}
+ =B^m{}_p
+\label{eq:higher-rank-contraction}
+\end{equation}
+ينكمش هذا التعبير بالنسبة إلى \(n\) ويخفض الرتبة بمقدار اثنين. أما الحروف المحددة للمؤشرات الصورية فاعتباطية؛ والقاعدة البنيوية هي جمع حاصل ضرب خانة علوية وأخرى سفلية.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_22.png}
+\caption{انكماش موتر أعلى رتبة يزيل مؤشرًا علويًا وآخر سفليًا مع الإبقاء على المؤشرات الحرة المتبقية.}
+\lectureframe{01:12:35}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{لماذا لا نُجري الانكماش بالطريقة نفسها بين مؤشرين علويين، أو بين مؤشرين سفليين؟}
+\lecturerresponse{يوفر مؤشّران علويان عاملي يعقوبي بالاتجاه نفسه، \(\partial y^m/\partial x^a\) و\(\partial y^m/\partial x^b\). وهما لا يعطيان الهوية عند ضربهما، لذلك لا يكون للمجموع المقترح قانون تحول موترِي. ويمكن للمتري أن يخفض أحد المؤشرين أولًا، وعندئذ يصبح الانكماش بين مؤشر علوي--وسلوي مشروعًا؛ أما من دون ذلك الموتر الإضافي، فالعملية غير ثابتة إحداثيًا. \lecturetimestamp{01:13:03}}
+\end{classroomqa}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_23.png}
+\caption{يُبقي الانكماش المقترح بين مؤشرين من النوع نفسه عاملي يعقوبي بالاتجاه نفسه، ولذلك لا يختزل إلى مصفوفة الوحدة.}
+\lectureframe{01:14:30}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل الانكماش هو النظير الموترِي للجداء الداخلي؟}
+\lecturerresponse{يزاوج الانكماش خانة متجه بخانة متجه مرافق، وهو الاقتران الثابت الأساسي. وباستخدام المتري، يمكن تحويل متجهين إلى زوج من هذا النوع؛ لذلك ينتج الجداء الداخلي المألوف من تطبيق المتري ثم إجراء الانكماش. \lecturetimestamp{01:14:43}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يجب أن يجري المؤشران المنكمشان على المجال نفسه؟}
+\lecturerresponse{نعم. فهما يتعلقان بأساسين مزدوجين للفضاء المماسي والفضاء المرافق له، وكلاهما بعده \(d\). وإلا لما كان الجمع أو هوية اليعقوبي العكسي معرّفًا.
+\lecturetimestamp{01:15:13}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{لماذا ينعدم الموتر في كل إطار إذا انعدم في إطار واحد؟}
+\lecturerresponse{كل مركّبة متحولة هي تركيب خطي من المركّبات الأصلية. وتنعدم جميع هذه التراكيب إذا كانت كل مركّبة مدخلة صفرًا. وهذه الخطية البسيطة هي ما يجعل معادلات الموترات مستقلة عن الإحداثيات. \lecturetimestamp{01:15:31}}
+\end{classroomqa}
+
+\section{المتري من مربع المسافة}
+
+لنعد الآن إلى الهندسة. لإزاحة متناهية الصغر ذات مركّبات \(dx^m\)، نعرّف مربع طولها كما يأتي:
+\begin{equation}
+ ds^2=g_{mn}(x)\,dx^m dx^n.
+\label{eq:line-element}
+\end{equation}
+هذه هي مبرهنة فيثاغورس المعممة. وقد يتغير المتري من نقطة إلى أخرى، فيما تسجّل الحدود خارج القطر في المصفوفة عدم تعامد اتجاهات الإحداثيات.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_24.png}
+\caption{تفسح قائمة عمليات الموترات المجال للتعريف التربيعي لعنصر الخط المتناهي الصغر.}
+\lectureframe{01:18:45}
+\end{figure}
+
+لا يسهم إلا الجزء المتماثل، لأن \(dx^m dx^n=dx^n dx^m\). لذلك يمكننا أن نأخذ
+\begin{equation}
+ g_{mn}=g_{nm}.
+\label{eq:metric-symmetry}
+\end{equation}
+وفي \(d\) بُعدًا، يكون للمتري المتماثل \begin{equation}
+ \frac{d(d+1)}{2}
+\label{eq:metric-component-count}
+\end{equation} مركّبة مستقلة: عشر في أربعة أبعاد، وست في ثلاثة، وثلاث في بُعدين.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_25.png}
+\caption{عنصر الخط ومصفوفة مركّبات متماثلة تُستخدم لحساب عدد المركّبات المستقلة للمتري.}
+\lectureframe{01:21:35}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{لماذا توجد عشرة مركّبات مستقلة للمتري في أربعة أبعاد بدلًا من ست عشرة؟}
+\lecturerresponse{هناك أربعة عناصر قطرية وستة أزواج غير قطرية غير مرتبة. وبصورة مكافئة، \(4(4+1)/2=10\). أما الجزء المضاد للتناظر فيُضرب في الجداء المتماثل \(dx^m dx^n\) فينعدم. \lecturetimestamp{01:19:50}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{كم عدد المركّبات المستقلة في ثلاثة أبعاد؟}
+\lecturerresponse{ست: ثلاثة عناصر قطرية وثلاثة أزواج غير قطرية، أو \(3(3+1)/2\). \lecturetimestamp{01:20:47}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{وماذا عن بُعدين؟}
+\lecturerresponse{ثلاث: \(g_{11}\) و\(g_{22}\)، والزوج المتماثل الوحيد \(g_{12}=g_{21}\). \lecturetimestamp{01:22:28}}
+\end{classroomqa}
+
+\subsection{لماذا يكون المتري موترًا}
+
+مربع المسافة مقدار قياسي. لذلك فإن كتابة الإزاحة نفسها في منظومتي إحداثيات تعطي
+\begin{equation}
+ g_{mn}(x)\,dx^m dx^n
+ =
+ g'_{pq}(y)\,dy^pdy^q.
+\label{eq:length-invariance}
+\end{equation}
+وباستخدام
+\begin{equation}
+ dx^m=\frac{\partial x^m}{\partial y^p}\,dy^p
+\end{equation}
+مرتين، نحصل على
+\begin{align}
+ ds^2
+ &=
+ g_{mn}(x)
+ \frac{\partial x^m}{\partial y^p}
+ \frac{\partial x^n}{\partial y^q}
+ dy^pdy^q.
+\label{eq:metric-transform-derivation}
+\end{align}
+وتكشف المقارنة بالتعبير ذي الشرطات أن
+\begin{equation}
+ g'_{pq}(y)
+ =
+ \frac{\partial x^m}{\partial y^p}
+ \frac{\partial x^n}{\partial y^q}
+ g_{mn}(x).
+\label{eq:metric-transformation}
+\end{equation}
+وهذا بالضبط قانون تحول موتر متغاير من الرتبة الثانية.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_26.png}
+\caption{اشتقاق قانون تحول المتري من ثبات عنصر الخط القياسي.}
+\lectureframe{01:26:25}
+\end{figure}
+
+ويوضح الاستنتاج أيضًا سبب وجود مؤشرين سفليين. يقترن كل مؤشر سفلي للمتري بمؤشر علوي تحمله مركّبة إزاحة. وعند تغيير الإحداثيات، يلغي عاملا اليعقوبي العكسيان في \eqref{eq:metric-transformation} عاملي اليعقوبي المباشرين للتفاضلات، فيبقى \(ds^2\) دون تغيير.
+
+\section{مصفوفة المتري ومعكوسها}
+
+عند نقطة ما، تكون \(g_{mn}\) مصفوفة متماثلة:
+\begin{equation}
+ [g_{mn}]
+ =
+ \begin{pmatrix}
+ g_{11} & g_{12} & \cdots \\
+ g_{12} & g_{22} & \cdots \\
+ \vdots & \vdots & \ddots
+ \end{pmatrix}.
+\label{eq:metric-matrix}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_27.png}
+\caption{عرض المتري في صورة مصفوفة متماثلة بعد إثبات قانون تحوله الموترِي.}
+\lectureframe{01:28:50}
+\end{figure}
+
+يشترط أن يكون المتري غير منحل: فلا قيمة ذاتية له تساوي صفرًا، ومن ثم يكون له معكوس. نرمز إلى هذا المعكوس بـ\(g^{mn}\).
+وبصيغة المؤشرات،
+\begin{equation}
+ g_{mn}g^{np}=\delta_m{}^p.
+\label{eq:inverse-metric}
+\end{equation}
+ويُجمع المؤشر المكرر \(n\)، بينما يحدّد \(m\) و\(p\) صفّ الناتج وعموده.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_28.png}
+\caption{يُعرَّف المتري العكسي بالعلاقة \(g_{mn}g^{np}=\delta_m{}^p\).}
+\lectureframe{01:31:40}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{أين توجد المتجهات والموترات عند نقطة ما؟}
+\lecturerresponse{تشكل المتجهات عند نقطة فضاءها المماسي \(T_P M\)، وتشكل المتجهات المرافقة الفضاء المزدوج \(T_P^*M\). وتنتمي الموترات الأعلى إلى جداءات موترية لهذه الفضاءات. ويُسنِد الحقل الموترِي مثل هذا الكائن بسلاسة إلى كل نقطة. والمتري شكل ثنائي الخطية على الفضاء المماسي، ومعكوسه شكل ثنائي الخطية مناظر على الفضاء المرافق. \lecturetimestamp{01:34:15}}
+\end{classroomqa}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_29.png}
+\caption{متجه مرسوم في الفضاء المماسي المرتبط بنقطة من متشعب منحنٍ.}
+\lectureframe{01:35:45}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل تشير \(g_{mn}g^{np}=\delta_m{}^p\) إلى الحالة \(m=p\) وحدها؟}
+\lecturerresponse{لا. إنها معادلة المصفوفة كاملة. فلكل زوج مرتب \((m,p)\)، يساوي حاصل الضرب المجموع واحدًا عندما \(m=p\)، وصفرًا عندما \(m\ne p\). وجميع المعادلات القطرية وخارج القطر واردة فيها في آن واحد. \lecturetimestamp{01:36:50}}
+\end{classroomqa}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_30.png}
+\caption{تفسير علاقة المعكوس على أنها مصفوفة هوية كاملة ذات مؤشرات مختلطة.}
+\lectureframe{01:38:50}
+\end{figure}
+
+وفي بُعدين، يعني ذلك أن
+\begin{equation}
+ \begin{pmatrix}
+ g_{11} & g_{12}\\
+ g_{12} & g_{22}
+ \end{pmatrix}
+ \begin{pmatrix}
+ g^{11} & g^{12}\\
+ g^{12} & g^{22}
+ \end{pmatrix}
+ =
+ \begin{pmatrix}
+ 1&0\\
+ 0&1
+ \end{pmatrix}.
+\label{eq:two-dimensional-inverse}
+\end{equation}
+على سبيل المثال،
+\begin{align}
+ g_{11}g^{11}+g_{12}g^{12}&=1,\\
+ g_{11}g^{12}+g_{12}g^{22}&=0.
+\end{align}
+وتعطي المعادلتان في الصف الآخر العلاقتين المتبقيتين.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_02_figure_31.png}
+\caption{توسيع هوية المتري العكسي إلى جداء مصفوفي صريح في بُعدين.}
+\lectureframe{01:40:00}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل يجب أن يكون المتري موجب التعيين؟}
+\lecturerresponse{في الهندسة الريمانية العادية، يضمن موجب التعيين أن يكون مربع طول كل متجه غير صفري موجبًا. أما الزمكان فيستخدم متريًا لورنتزيًا، تكون فيه إشارة أحد الحدود معاكسة لإشارات الحدود الثلاثة الأخرى. والشرط المطلوب في الحالتين هنا هو عدم الانحلال، لا الإيجابية.
+\lecturetimestamp{01:42:18}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{لماذا نستبعد قيمة ذاتية تساوي الصفر؟}
+\lecturerresponse{تجعل القيمة الذاتية الصفرية مصفوفة المتري مفردة، ولذلك لا يوجد \(g^{mn}\)، ولا تستطيع المتري إقامة تقابل واحد لواحد بين المتجهات والمتجهات المرافقة. والمتري، بالمعنى المعتاد في الهندسة التفاضلية، يجب أن تكون غير منحلّة. \lecturetimestamp{01:43:56}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل للمركبات العشر المستقلة لمتري رباعي الأبعاد أي صلة بنظرية الأوتار ذات الأبعاد العشرة؟}
+\lecturerresponse{لا. فالعشرة الأولى ليست سوى \(4(4+1)/2\)، أي عدد الخانات في مصفوفة متناظرة من أربعة صفوف وأربعة أعمدة. أما ظهور عشرة أبعاد للزمكان في نظرية الأوتار الفائقة فله منشأ مختلف. \lecturetimestamp{01:44:32}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{إذا كان للزمكان اللورنتزي متجهات غير صفرية طولها صفر، فهل يجعل ذلك المتري غير قابلة للعكس؟}
+\lecturerresponse{لا. يحقق المتجه العديم \(g_{mn}V^mV^n=0\)، وهو إلغاء داخل شكل تربيعي غير محدد الإشارة. ولا يمثّل متجهًا ذا قيمة ذاتية صفرية يحقق \(g_{mn}V^n=0\). فمثلًا، للمتري المنكوفسكية القيم الذاتية \(\pm1\)، وهي قابلة للعكس تمامًا مع أنها تقبل متجهات شبيهة بالضوء. \lecturetimestamp{01:45:02}}
+\end{classroomqa}
+
+\section{ما التالي}
+
+يمكننا الآن صياغة البرنامج الهندسي بوضوح. تسجل المتري المسافة متناهية الصغر، وتتحول تحوّلًا تغايريًا، ولها مقلوب. وقد تبدو مركباتها معقدة لمجرد أن الإحداثيات معقدة. ولكي نقرر ما إذا كان الانحناء خاصية للهندسة نفسها، علينا مقارنة المتري عند نقاط متجاورة بطريقة لا تعتمد على الإحداثيات.
+
+المشتقات العادية لا تكفي، لأن اشتقاق موتر يشتق أيضًا مصفوفات يعقوبي التي تعتمد على الموضع في قانون تحوله. لذا فالخطوة التالية هي الاشتقاق التغايري. فمن مشتقات المتري نبني اتصالًا، ومن مشتقات ذلك الاتصال وحواصل ضربه نبني الانحناء. وعندئذ فقط نحصل على الجواب الداخلي النهائي عن سؤال الصفحة الملتوية.

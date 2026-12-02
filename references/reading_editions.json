@@ -754,7 +754,8 @@
         "zh-Hant": "廣義相對論",
         "ko": "일반상대성이론",
         "vi": "Thuyết tương đối rộng",
-        "ru": "Общая теория относительности"
+        "ru": "Общая теория относительности",
+        "ar": "النسبية العامة"
       },
       "bunkoId": "physics-general-relativity",
       "editions": {
@@ -796,6 +797,10 @@
         },
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--general_relativity--2012_fall_theoretical_minimum/ru/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--general_relativity--2012_fall_theoretical_minimum/ar/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
         }
       }
