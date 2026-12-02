@@ -391,7 +391,8 @@
         "zh-Hant": "粒子物理學（三）：超對稱與大統一理論",
         "ko": "입자물리학 3: 초대칭과 대통일",
         "vi": "Vật lý hạt 3: Siêu đối xứng và thống nhất lớn",
-        "ru": "Физика элементарных частиц 3: суперсимметрия и великое объединение"
+        "ru": "Физика элементарных частиц 3: суперсимметрия и великое объединение",
+        "ar": "فيزياء الجسيمات 3: التناظر الفائق والتوحيد العظيم"
       },
       "bunkoId": "physics-particle-physics-3",
       "editions": {
@@ -433,6 +434,10 @@
         },
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/supplementary--particle_physics_3_supersymmetry_and_grand_unification--2010_spring/ru/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/supplementary--particle_physics_3_supersymmetry_and_grand_unification--2010_spring/ar/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
         }
       }

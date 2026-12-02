@@ -1,0 +1,516 @@
+\chapter{التناظر الفائق رباعي الأبعاد ونموذج ويس--زومينو}
+
+\lectureoverview{لم تتضمن جبرية التناظر الفائق أحادية البعد في المحاضرة السابقة سوى الهاملتوني. ويفرض ثبات لورنتز الآن أن تنضم الطاقة من جديد إلى الزخم المكاني، وأن تصبح الشحنات الفائقة سبينورات ذات مركبتين. ونصل إلى تلك الجبرية بالعودة أولًا إلى فرميون ويل عديم الكتلة وهاملتونيه \(H=\boldsymbol{\sigma}\cdot\mathbf p\). ثم نمثل الشحنات الفائقة بمؤثرات تفاضلية على الفضاء الفائق رباعي الأبعاد، ونعزل الحقول الفائقة الكيرالية بالقيد \(\bar D_{\dot\alpha}\Phi=0\)، ونستخدم التكامل على الفضاء الفائق لبناء نظرية مجال محددة. وتنتج الاختيارات المتعاقبة \(\Phi^\dagger\Phi\)، و\(\Phi^2\)، و\(\Phi^3\) الانتشار، وتساوي كتل البوزون--الفرميون، وتآثرات يوكاوا، وتآثرًا قياسيًا ذا صلة. ويجعل الحقل المساعد \(F\) هذه العلاقات واضحة، بينما تُظهر مخططات الحلقات الختامية لماذا يخفف التناظر الفائق من الحساسية فوق البنفسجية.}
+
+\section{لماذا لا يمكن للهاملتوني أن يقف وحده}
+
+في النموذج المبسط أُهمل المكان، وكانت العلاقة الأساسية هي
+\begin{equation}
+\{Q,Q^\dagger\}=2H.
+\label{eq:l8-time-only-algebra}
+\end{equation}
+وتكفي هذه الصيغة عندما يكون الزمن هو الإحداثي الوحيد. أما في نظرية نسبية فإن \(H=P_0\) هو إحدى مركبات الزخم الرباعي \(P_\mu\). ويمزجه تعزيز لورنتز مع \(P_i\). ولا يمكن لجبرية يفرد طرفها الأيمن \(P_0\) أن تتحول على نحو متغاير.
+
+لذلك لا بد أن ينجز هذا الإصلاح أمرين معًا. يجب أن يستبدل \(H\) بجميع المركبات الأربع \(P_\mu\)، وأن يوفّر في الطرف الأيسر مؤشرات يمكن مواءمتها مع متجه لورنتزي في الطرف الأيمن. وتقدم معادلة ديراك عديمة الكتلة الدليل المطلوب: إذ يمكن وصف فرميون نسبي بسبينور ذي مركبتين، وتحول المصفوفات \(\sigma^\mu\) مؤشرًا متجهيًا إلى زوج من المؤشرات السبينورية.
+
+\section{الفرميونات عديمة الكتلة، واللولبية، والكيرالية}
+
+ابدأ بالتمييز الفيزيائي بين الجسيمات ذات الكتلة وتلك عديمة الكتلة. خذ جسيمًا ذا لف مغزلي \(\tfrac12\) وكتلة غير منعدمة يتحرك في اتجاه لفّه المغزلي. ولأن سرعته أقل من سرعة الضوء، يستطيع راصد أن يتجاوزه. وفي الإطار الجديد ينعكس الزخم بينما لا ينعكس اللف المغزلي، ولذا تنعكس اللولبية. ومن ثم لا بد لنظرية ذات كتلة وثابتة لورنتزيًا أن تحتوي على كلتا اللولبيتين.
+
+لا يستطيع أي راصد أن يتجاوز جسيمًا عديم الكتلة. ولا تستطيع تحويلات لورنتز الصحيحة أن تعكس زخمه بالنسبة إلى لفّه المغزلي، ولذلك يجوز لتمثيل عديم الكتلة غير قابل للاختزال أن يحمل لولبية واحدة. ويمكن لدوران مكاني أن يدير اتجاه الحركة إلى الجهة المعاكسة، لكنه لا يحول يدًا يمنى إلى يد يسرى.
+
+\begin{classroomqa}
+\audiencequestion{هل حجة التجاوز تتعلق حقًا باللولبية لا بالكيرالية؟ \lecturetimestamp{00:05:42}}
+\lecturerresponse{نعم. اللولبية هي إسقاط اللف المغزلي على الزخم، في حين أن الكيرالية هي القيمة الذاتية لمصفوفة الكيرالية، واصطلاحًا \(\gamma^5\). وبالنسبة إلى نمط عديم الكتلة يرتبط الوصفان أحدهما بالآخر، ولهذا قد يبدو استعمال المصطلحين متبادلًا في هذا المثال. أما بالنسبة إلى جسيم ذي كتلة فهما متميزان.}
+\end{classroomqa}
+
+يتطلب عدّ الحالات قيدًا واحدًا.\editorialnote{لحقل ويل عديم الكتلة الواحد لولبية جسيمية واحدة ولولبية مضاد جسيم معاكسة. ومن ثم فإن عبارة «نصف عدد الحالات» تشير إلى الاختزال من حقل ديراك ذي أربع مركبات إلى حقل ويل واحد ذي مركبتين؛ ولا تعني أن حالات مضاد الجسيم قد اختفت.}
+
+اكتب حقل ويل المستخدم في هذه الحجة الافتتاحية على الصورة
+\begin{equation}
+\chi=
+\begin{pmatrix}
+\chi_1\\
+\chi_2
+\end{pmatrix},
+\end{equation}
+وترمز المحاضرة إلى هذا الحقل بـ \(\psi_\alpha\)؛ ونسميه هنا \(\chi\) لكيلا يختلط بتمثيل ويل المرافق الموضوع اصطلاحًا في حقل فائق كيرالي أدناه.
+\begin{equation}
+H\chi=\boldsymbol{\sigma}\cdot\mathbf p\,\chi.
+\label{eq:l8-weyl-hamiltonian}
+\end{equation}
+وللزخم \(\mathbf p\) تكون للمصفوفة \(\boldsymbol{\sigma}\cdot\mathbf p\) القيم الذاتية \(\pm|\mathbf p|\). ويوفّر فرع التردد الموجب نمط الجسيم؛ أما فرع التردد السالب فيُعاد تفسيره من خلال بناء مضاد الجسيم بدلًا من الإبقاء عليه طيفًا غير محدود من أسفل.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.70\textwidth]{lecture_08_figure_02.png}
+\lectureframe{00:07:44.271}
+\caption{السبينور الكيرالي ذو المركبتين والهاملتوني \(H=\boldsymbol{\sigma}\cdot\mathbf p\). رمز الزخم الأخير مغطى جزئيًا، لكن المعادلة المنطوقة تحدده.}
+\end{figure}
+
+تعتمد تسمية اليدوية أيضًا على الاصطلاح.\editorialnote{يربط ما على اللوح يدويّةً ما مباشرة بالقيمة الذاتية الموجبة لـ \(\boldsymbol{\sigma}\cdot\mathbf p\). وتعتمد الكيرالية التي تُعطى تلك الإشارة على تعريفات \(\sigma^\mu\)، و\(\bar\sigma^\mu\)، وحقل ويل. ونحتفظ بعبارة القيمة الذاتية، لكننا لا نربط بها تسمية يمين/يسار مستقلة عن الاصطلاح.}
+
+إن استبدال \(H\) بـ \(i\partial_t\) و\(\mathbf p\) بـ \(-i\nabla\) يعطي
+\begin{equation}
+i\partial_t\chi=-i\boldsymbol{\sigma}\cdot\nabla\chi.
+\end{equation}
+ولنعرّف
+\begin{equation}
+\begin{aligned}
+\sigma^\mu&=(\mathbf 1,\boldsymbol{\sigma}),\\
+\bar\sigma^\mu&=(\mathbf 1,-\boldsymbol{\sigma}),\\
+\eta_{\mu\nu}&=\operatorname{diag}(1,-1,-1,-1).
+\end{aligned}
+\label{eq:l8-sigma-convention}
+\end{equation}
+فتصبح المعادلة التي حصلنا عليها للتو
+\begin{equation}
+i\sigma^\mu\partial_\mu\chi=0.
+\label{eq:l8-weyl-equation}
+\end{equation}
+ويستخدم تمثيل ويل المرافق \(\bar\sigma^\mu\). وهذا هو التمثيل المرافق، المسمى \(\psi_\alpha\) أدناه، ومعادلته الحرة هي \(i\bar\sigma^\mu\partial_\mu\psi=0\). ويتطلب إثبات التغاير التمثيل السبينوري لمجموعة لورنتز، غير أن الحقيقة المهمة هنا بنيوية: فالمصفوفات الأربع \(\sigma^\mu\) تصل مؤشرًا واحدًا للزمكان بمؤشرين سبينوريين.
+
+\section{الجبرية الفائقة رباعية الأبعاد}
+
+يجب الآن أن تتحول الإحداثيات الفردية مثل سبينورات ويل:
+\begin{equation}
+\theta^\alpha=(\theta^1,\theta^2),
+\qquad
+\bar\theta^{\dot\alpha}=(\bar\theta^{\dot1},\bar\theta^{\dot2}).
+\end{equation}
+يدل الشريط على المرافق العقدي، وتميّز النقطة تمثيل لورنتز المرافق. وهناك مركبتان غراسمانيتان عقديتان، أو أربع مركبات حقيقية. ولذلك فإن الحقل الفائق الزوجي العام
+\begin{equation}
+\mathcal S=\mathcal S(x^\mu,\theta^\alpha,\bar\theta^{\dot\alpha})
+\end{equation}
+له توسع غراسماني منتهٍ. وأعلى وحيد حد فيه هو
+\begin{equation}
+\theta^2\bar\theta^2
+\equiv
+(\theta^1\theta^2)(\bar\theta^{\dot1}\bar\theta^{\dot2}),
+\end{equation}
+وهو حاصل ضرب الإحداثيات الفردية الأربع المستقلة كلها. ويُسمّى معامل هذا الحد عادةً المركبة \(D\).
+
+وتحمل الشحنات الفائقة أيضًا مؤشرات سبينورية. وفي التناظر الفائق \(N=1\) رباعي الأبعاد تكون جبريتها
+\begin{align}
+\{Q_\alpha,\bar Q_{\dot\beta}\}
+&=2\sigma^\mu_{\alpha\dot\beta}P_\mu,
+\label{eq:l8-superalgebra-main}\\
+\{Q_\alpha,Q_\beta\}&=0,
+&
+\{\bar Q_{\dot\alpha},\bar Q_{\dot\beta}\}&=0,
+\label{eq:l8-superalgebra-nilpotent}\\
+[P_\mu,Q_\alpha]&=0,
+&
+[P_\mu,\bar Q_{\dot\alpha}]&=0,
+&
+[P_\mu,P_\nu]&=0.
+\label{eq:l8-superalgebra-commutators}
+\end{align}
+ومعامل الاثنين اصطلاحي. وتقوم المصفوفة
+\(\sigma^\mu_{\alpha\dot\beta}\)
+بمقابلة المؤشر المتجهي على \(P_\mu\) وتترك بالضبط مؤشري السبينور الظاهرين في الطرف الأيسر.
+
+\begin{classroomqa}
+\audiencequestion{هل \(\alpha\) و\(\beta\) على مصفوفة سيغما هما مؤشراها المصفوفيان؟ \lecturetimestamp{00:22:01}}
+\lecturerresponse{نعم. وعلى وجه أدق، أحدهما مؤشر ويل غير منقوط والآخر مؤشر مرافق منقوط؛ أما \(\mu\) فهو مؤشر المتجه الزمكاني. ومصفوفة سيغما هي الجسر بين هذين الوصفين.}
+\end{classroomqa}
+
+يجعل الترميز المُنقَّح ذلك الجسر صريحًا.\editorialnote{تُسقط المحاضرة عمدًا المؤشرات المنقوطة، وتناقش على اللوح الترتيب \(\alpha\beta\) في مقابل \(\beta\alpha\). وتعيد المعادلتان~\eqref{eq:l8-superalgebra-main} و \eqref{eq:l8-superalgebra-commutators} الترميز المعياري للمنقوط/غير المنقوط من غير تغيير الحجة المطروحة.}
+
+يفيد السطر الأخير أن الشحنات الفائقة محفوظة ومتوافقة مع الإزاحات. وتتبادل مركبات الزخم لأن ممثلاتها التفاضلية تتبادل. وفي الاصطلاح التفاضلي المستخدم أدناه،
+\begin{equation}
+P_\mu=i\partial_\mu,
+\end{equation}
+ولذلك يمكن أيضًا كتابة المعادلة~\eqref{eq:l8-superalgebra-main} على الصورة
+\begin{equation}
+\{Q_\alpha,\bar Q_{\dot\beta}\}
+=2i\sigma^\mu_{\alpha\dot\beta}\partial_\mu.
+\end{equation}
+
+\section{الشحنات الفائقة بوصفها مشتقات على الفضاء الفائق}
+
+يولِّد الزخم إزاحةً في إحداثي عادي؛ وتولِّد الشحنة الفائقة إزاحةً في إحداثي فردي مع إزاحة للزمكان أيضًا. ولنثبت مشتقات غراسمان اليسرى ونعرّف
+\begin{align}
+Q_\alpha
+&=\partial_\alpha
+-i\sigma^\mu_{\alpha\dot\alpha}
+\bar\theta^{\dot\alpha}\partial_\mu,
+\label{eq:l8-Q}\\
+\bar Q_{\dot\alpha}
+&=-\bar\partial_{\dot\alpha}
++i\theta^\alpha\sigma^\mu_{\alpha\dot\alpha}\partial_\mu.
+\label{eq:l8-Qbar}
+\end{align}
+ويعطي التأثير بـ \(\epsilon^\alpha Q_\alpha+
+\bar\epsilon_{\dot\alpha}\bar Q^{\dot\alpha}\) تغير التناظر الفائق المتناهي في الصغر لحقل فائق. ومركباته ليست إلا معاملات وحيدات الحدود الغراسمانية المستقلة، وتمزج المؤثرات التفاضلية بين تلك المعاملات.
+
+\begin{classroomqa}
+\audiencequestion{أي مشتقة بالنسبة إلى \(x\) يُقصد في الصيغة المختصرة \(\bar\theta\sigma\partial\)؟ \lecturetimestamp{00:25:40}}
+\lecturerresponse{جميع الأربع. فالمؤشر \(\mu\) المكرر في \(\bar\theta^{\dot\alpha}\sigma^\mu_{\alpha\dot\alpha}\partial_\mu\) مجموع عليه، ولذلك تُقرن كل مركبة من \(\sigma^\mu\) بالمشتقة المطابقة \(\partial/\partial x^\mu\).}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{ألا ينبغي أن تحتوي الشحنة المرافقة على \(\theta\) لا على \(\bar\theta\) أخرى؟ \lecturetimestamp{00:26:16}}
+\lecturerresponse{نعم. يشتق \(Q\) بالنسبة إلى \(\theta\) ويحتوي \(\bar\theta\)؛ ويشتق \(\bar Q\) بالنسبة إلى \(\bar\theta\) ويحتوي \(\theta\). وهما مؤثران مترافقان.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل \(\sigma^\mu\) متناظرة؟ \lecturetimestamp{00:27:04}}
+\lecturerresponse{مصفوفات باولي هرميتية. وثلاث من المصفوفات الأربع في \((\mathbf1,\boldsymbol{\sigma})\) متناظرة، بينما تكون \(\sigma^2\) مضادة للتناظر بالنسبة إلى المنقول العادي. والهرميتية، مع مواضع المؤشرات المنقوطة وغير المنقوطة، هي خاصية المرافقة ذات الصلة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل تحمل مصفوفة سيغما في المعادلة المرافقة المؤشرات بالترتيب المعاكس؟ \lecturetimestamp{00:27:13}}
+\lecturerresponse{تبادل المرافقة بين التمثيلين المنقوط وغير المنقوط، لذا فالترميز الآمن هو \(\sigma^\mu_{\alpha\dot\alpha}\) ومرافقه \(\bar\sigma^{\mu\,\dot\alpha\alpha}\)، بدلًا من معاملة الوسمين على أنهما خانتان مصفوفتان قابلتان للتبادل.}
+\end{classroomqa}
+
+تختلف الصيغ في المعادلتين~\eqref{eq:l8-Q} و \eqref{eq:l8-Qbar} في بعض الإشارات الظاهرية عن الاختصار المستخدم على اللوح. وترتبط تلك الإشارات بما إذا كان \(P_\mu\) هو \(+i\partial_\mu\) أم \(-i\partial_\mu\)، وبما إذا كانت المشتقات تؤثر من اليسار أو اليمين، وبكيفية ترتيب المتغيرات الفردية المرافقة. والمهم هو أن يحقق اصطلاح واحد الجبرية كلها دفعة واحدة.
+
+\section{قيد يصمد تحت التناظر الفائق}
+
+يحتوي الحقل الفائق العام على كثير من المركبات. ونحن نسعى إلى فئة أصغر من دون إفساد التناظر. وتعرض المحاضرة أولاً مماثلة عادية. بالنسبة إلى متجه \(\mathbf V\)، فإن القيد
+\begin{equation}
+V_x=0
+\end{equation}
+ليس ثابتاً تحت الدورانات: فبعد دوران، يسهم \(V_y\) في المركبة \(x\) الجديدة. وعلى النقيض من ذلك، فإن
+\begin{equation}
+\mathbf V^2=1
+\end{equation}
+ثابت ويزيل درجة حرية مستقلة واحدة. ويجب أن يحوِّل القيد المفيد الحقول المقيَّدة إلى حقول مقيَّدة تحت تأثير التناظر.
+
+لنفترض أن مؤثراً فردياً خطياً \(\bar D_{\dot\alpha}\) يعرِّف
+\begin{equation}
+\bar D_{\dot\alpha}\Phi=0.
+\label{eq:l8-chiral-constraint}
+\end{equation}
+وبعد تحول تناظر فائق \(\delta\Phi=Q\Phi\)، يبقى الشرط نفسه قائماً إذا كان \(\bar D\) يتبادل ضدياً مع الشحنات الفائقة:
+\begin{equation}
+\bar D(Q\Phi)=-Q(\bar D\Phi)=0.
+\end{equation}
+وهذا هو اختبار الاتساق المجرَّد الذي يحفِّز هذا البناء، لا مجرد تعريف يرد بلا تفسير.
+
+\begin{classroomqa}
+\audiencequestion{لماذا يجوز تبديل \(Q\) و\(\bar D\) في التعبير الأخير؟ \lecturetimestamp{00:36:56}}
+\lecturerresponse{إنهما مؤثران فرديان اختيرا بحيث يتبادلان ضدياً. لذا فإن تبديل ترتيبهما يُدخل إشارة سالبة؛ وما إن يصل \(\bar D\) إلى \(\Phi\) حتى يجعل القيد الأصلي النتيجة صفراً.}
+\end{classroomqa}
+
+تُحصَل المشتقات التغايرية المطلوبة بعكس إشارات مشتقات الزمكان بالنسبة إلى الشحنات الفائقة:
+\begin{align}
+D_\alpha
+&=\partial_\alpha
++i\sigma^\mu_{\alpha\dot\alpha}
+\bar\theta^{\dot\alpha}\partial_\mu,
+\label{eq:l8-D}\\
+\bar D_{\dot\alpha}
+&=-\bar\partial_{\dot\alpha}
+-i\theta^\alpha\sigma^\mu_{\alpha\dot\alpha}\partial_\mu.
+\label{eq:l8-Dbar}
+\end{align}
+وهي تحقق
+\begin{align}
+\{D_\alpha,\bar D_{\dot\beta}\}
+&=-2i\sigma^\mu_{\alpha\dot\beta}\partial_\mu,\\
+\{D_\alpha,Q_\beta\}
+&=\{D_\alpha,\bar Q_{\dot\beta}\}=0,\\
+\{\bar D_{\dot\alpha},Q_\beta\}
+&=\{\bar D_{\dot\alpha},\bar Q_{\dot\beta}\}=0.
+\end{align}
+
+\begin{classroomqa}
+\audiencequestion{هل التغيّر الوحيد من \(\bar Q\) إلى \(\bar D\) هو إشارة حد مشتقة الزمكان؟ \lecturetimestamp{00:37:58}}
+\lecturerresponse{تماماً. إن عكس تلك الإشارة يجعل الحدود المتصالبة تتلاشى عندما يُؤخذ التبادل الضدي لـ \(D\) مع أي من الشحنتين الفائقتين.}
+\end{classroomqa}
+
+نفرض فقط المعادلة ~\eqref{eq:l8-chiral-constraint}. أما فرض كلٍّ من \(D_\alpha\Phi=0\) و\(\bar D_{\dot\alpha}\Phi=0\) معاً فسيؤدي، عبر مبدِّلهما الضدي، إلى فرض \(\partial_\mu\Phi=0\)، فلا يبقى في الحد الأقصى إلا جزء مستقل عن الزمكان.
+\editorialnote{تقول الكتابة على اللوح إن فرض القيدين معاً يفرض \(\Phi=0\). والجبر يفرض بدقة الاستقلال عن الزمكان؛ وقد تؤدي بعد ذلك شروط إضافية على الحدود أو على المركبات إلى اختزال الحقل أكثر.}
+
+\section{حل القيد الكيرالي}
+
+عرِّف الإحداثي المزاح
+\begin{equation}
+y^\mu=x^\mu+i\theta\sigma^\mu\bar\theta.
+\label{eq:l8-chiral-coordinate}
+\end{equation}
+ومع اصطلاح الاشتقاق الأيسر المذكور أعلاه، فإن دالة
+\begin{equation}
+\Phi=\Phi(y,\theta)
+\label{eq:l8-chiral-solution}
+\end{equation}
+تحقق \(\bar D_{\dot\alpha}\Phi=0\). وتجعل قاعدة السلسلة الإلغاء صريحاً. فالاشتقاق عبر \(y^\mu\) يعطي الحد نفسه \(i\theta\sigma^\mu\partial_\mu\Phi\) الذي يظهر بإشارة معاكسة في \(\bar D_{\dot\alpha}\).
+
+وعليه، فليس للحقل الفائق الكيرالي اعتماد مستقل على \(\bar\theta\). وقد يظل يحتوي على \(\bar\theta\)، ولكن فقط من خلال التركيب \(y^\mu\). وتوسعه المنتهي هو
+\begin{equation}
+\Phi(y,\theta)
+=\phi(y)+\sqrt2\,\theta\psi(y)+\theta^2F(y).
+\label{eq:l8-chiral-expansion-y}
+\end{equation}
+وأنواع المركبات الثلاثة هي سكالار مركب \(\phi\)، وفرميون Weyl \(\psi_\alpha\)، وسكالار مركب \(F\). والأخير حقل مساعد لا بوزوناً منتشراً ثانياً.
+
+\begin{classroomqa}
+\audiencequestion{هل استُبدل \(x\) بإحداثي جديد \(y\) متعامد معه؟ \lecturetimestamp{00:49:08}}
+\lecturerresponse{لا. إن \(y^\mu\) اختصار للتركيب الخاص الوارد في المعادلة ~\eqref{eq:l8-chiral-coordinate}؛ وليس اتجاهاً زمكانياً إضافياً. فالعمل في \(y\) يجعل الكيرالية بسيطة، ثم نترجم عائداً إلى \(x\) عند بناء نظرية الحقل العادية.}
+\end{classroomqa}
+
+إن توسيع المعادلة ~\eqref{eq:l8-chiral-expansion-y} عند تثبيت \(x\) يعطي
+\begin{align}
+\Phi(x,\theta,\bar\theta)
+={}&\phi
++\sqrt2\,\theta\psi
++\theta^2F
++i\theta\sigma^\mu\bar\theta\,\partial_\mu\phi
+\notag\\
+&-\frac{i}{\sqrt2}\theta^2
+\partial_\mu\psi\,\sigma^\mu\bar\theta
++\frac14\theta^2\bar\theta^2\Box\phi.
+\label{eq:l8-chiral-expansion-x}
+\end{align}
+وجميع الحقول المركبة في الطرف الأيمن مُقيَّمة عند \(x\). والحقل المرافق المضاد الكيرالي يعتمد على
+\(\bar y^\mu=x^\mu-i\theta\sigma^\mu\bar\theta\) و\(\bar\theta\). ولا يمكن لحقل فائق كيرالي أن يكون حقيقياً على نحو متسق، لأن مرافقه يحقق قيد الكيرالية المعاكس.
+
+\section{تكاملات الفضاء الفائق}
+
+يأخذ فعل الفضاء الفائق الكامل الشكل
+\begin{equation}
+S_D=\int d^4x\,d^2\theta\,d^2\bar\theta\;K,
+\label{eq:l8-D-term-action}
+\end{equation}
+حيث إن \(K\) حقل فائق حقيقي. ويختار تكامل Berezin معامله \(\theta^2\bar\theta^2\). وبعد التكاملات على المتغيرات الفردية، لا يبقى إلا لاغرانجيان زمكاني عادي.
+
+وهناك بناء ثابت ثانٍ. فإذا كان \(W(\Phi)\) كيرالياً، فإن
+\begin{equation}
+S_F=\int d^4x\,d^2\theta\;W(\Phi)
++\int d^4x\,d^2\bar\theta\;\overline{W}(\Phi^\dagger)
+\label{eq:l8-F-term-action}
+\end{equation}
+يكون فائق التناظر. ويختار التكامل الأول المركبة \(\theta^2\)، ويختار الثاني مرافقها.
+
+\begin{classroomqa}
+\audiencequestion{لماذا يصح التكامل على \(d^2\theta\) فقط عندما لا يعتمد التعبير على \(\bar\theta\)؟ \lecturetimestamp{01:16:30}}
+\lecturerresponse{التناظر الفائق يحفظ الكيرالية، كما أن أعلى مركبة في \(\theta\) لحقل فائق كيرالي لا تتغير إلا بمشتقة كلية في الزمكان. ولذلك يكون تكاملها الزمكاني ثابتاً، تماماً كما أن تكامل المركبة \(D\) الكاملة ثابت.}
+\end{classroomqa}
+
+\section{المضاعف الكيرالي الحر}
+
+خذ التعبير الذي يبدو بلا بنية ظاهرة
+\begin{equation}
+S_{\mathrm{free}}
+=\int d^4x\,d^2\theta\,d^2\bar\theta\;
+\Phi^\dagger\Phi.
+\label{eq:l8-free-superaction}
+\end{equation}
+فالعاملان يعتمدان على إحداثيين مزاحين في اتجاهين متعاكسين:
+\begin{equation}
+\Phi=\Phi(x+i\theta\sigma\bar\theta,\theta),
+\qquad
+\Phi^\dagger
+=\Phi^\dagger(x-i\theta\sigma\bar\theta,\bar\theta).
+\end{equation}
+وداخل تكامل الزمكان يمكننا إزاحة المتغير الصوري \(x\). ويمكن لإزاحة واحدة أن تزيل الإزاحة الغراسمانية من أحد العاملين، لكنها تضاعف عندئذ الإزاحة النسبية في الآخر. وينتهي توسع تايلور في تلك الإزاحة المنعدمة القوى بعد عدد متناهٍ من الحدود.
+
+من هنا تأتي المشتقات. فالتعبير في الفضاء الفائق \(\Phi^\dagger\Phi\) لا يحتوي على مشتقة زمكانية صريحة، ومع ذلك تولِّد الحجج المزاحة مشتقات أولى وثانية للحقول المركبة. وبضرب التوسعين والاحتفاظ بالمركبة العليا فقط نحصل، وفق اصطلاح المعادلة ~\eqref{eq:l8-sigma-convention}، على
+\begin{equation}
+\mathcal L_{\mathrm{free}}
+=\partial_\mu\phi^\ast\partial^\mu\phi
++i\bar\psi\bar\sigma^\mu\partial_\mu\psi
++F^\ast F.
+\label{eq:l8-free-component-lagrangian}
+\end{equation}
+وبإهمال حد كلي ناجم عن التكامل بالأجزاء، يمكن بدلاً من ذلك كتابة الجزء السكالاري على نحو تخطيطي على الصورة \(-\phi^\ast\Box\phi\)، وهي الصيغة التي اقترب منها الحساب على اللوح.
+
+\begin{classroomqa}
+\audiencequestion{من أين يأتي السطر الثاني في توسع تايلور للحقل الفائق؟ \lecturetimestamp{01:03:00}}
+\lecturerresponse{إنه يأتي من التوسع المركبي \(\Phi(y,\theta)=\phi(y)+\sqrt2\theta\psi(y)+\theta^2F(y)\). ثم يُوسَّع كل مركبة على طريقة تايلور لأن \(y\) يختلف عن \(x\) بثنائي خطي غراسماني منعدم القوى.}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل ينبغي أن تحمل تلك المركبة الأخيرة \(\theta^2\)؟ \lecturetimestamp{01:04:54}}
+\lecturerresponse{نعم. فالمركبة المساعدة هي \(F\theta^2\). وبما أنها تحتوي سلفاً على عنصري \(\theta\) المستقلين كليهما، فإن أي إزاحة تايلورية إضافية تحمل \(\theta\) أخرى تنعدم.}
+\end{classroomqa}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{lecture_08_figure_03.png}
+\lectureframe{01:08:57.900}
+\caption{جمع توسع الإحداثي المزاح في الحدود السكالارية والفرميونية والمساعدة في اللاغرانجيان العادي.}
+\end{figure}
+
+يعطي الحدان الأولان في المعادلة ~\eqref{eq:l8-free-component-lagrangian} معادلتي Klein--Gordon وWeyl عديمتي الكتلة. أما الأخير فلا يحتوي على مشتقة:
+\begin{equation}
+\frac{\partial\mathcal L}{\partial F}=F^\ast=0,
+\qquad
+\frac{\partial\mathcal L}{\partial F^\ast}=F=0.
+\label{eq:l8-free-F-equation}
+\end{equation}
+وهو لا يضيف بيانات ابتدائية ولا جسيمًا على الغلاف الكتلي.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{lecture_08_figure_04.png}
+\lectureframe{01:11:32.360}
+\caption{الحد المساعد \(F^\ast F\) الخالي من المشتقات في نهاية اللاغرانجيان المركبي.}
+\end{figure}
+
+وتقول لغة المنتشرات الشيء نفسه. فالمؤثر التربيعي المعكوس لـ \(F\) مستقل عن الزخم. وتحويله بفورييه محلي:
+\begin{equation}
+\langle F(x)F^\ast(y)\rangle
+\propto \delta^{(4)}(x-y).
+\label{eq:l8-F-contact}
+\end{equation}
+وقد ينظّم خط \(F\) رسماً تخطيطياً، لكن نقطتي نهايته تتطابقان. إنه انكماش تماسي، لا مسار جسيم فيزيائي.
+
+\section{الجهد الفائق التربيعي وتساوي الكتل}
+
+جاء الانتشار من حد \(D\). وتأتي الكتلة من التكامل الكيرالي. اختر التطبيع التقليدي
+\begin{equation}
+W_2(\Phi)=\frac12m\Phi^2.
+\end{equation}
+وتكون المركبة \(\theta^2\) هي
+\begin{equation}
+\left.W_2(\Phi)\right|_{\theta^2}
+=m\phi F-\frac12m\psi\psi.
+\end{equation}
+ومع الحد المرافق، يصبح اللاغرانجيان المركبي
+\begin{align}
+\mathcal L
+={}&
+\partial_\mu\phi^\ast\partial^\mu\phi
++i\bar\psi\bar\sigma^\mu\partial_\mu\psi
++F^\ast F
+\notag\\
+&+m\phi F+m^\ast\phi^\ast F^\ast
+-\frac12m\psi\psi
+-\frac12m^\ast\bar\psi\bar\psi.
+\label{eq:l8-mass-offshell}
+\end{align}
+والثنائي الفرميوني هو كتلة ماجورانا لحقل Weyl. ومعادلات \(F\) جبرية:
+\begin{equation}
+F^\ast=-m\phi,
+\qquad
+F=-m^\ast\phi^\ast.
+\label{eq:l8-mass-F-equations}
+\end{equation}
+وبالتعويض نحصل على
+\begin{equation}
+\begin{aligned}
+\mathcal L_{\mathrm{on\ shell}}={}&
+\partial_\mu\phi^\ast\partial^\mu\phi
++i\bar\psi\bar\sigma^\mu\partial_\mu\psi\\
+&-|m|^2|\phi|^2\\
+&-\frac12\left(m\psi\psi+m^\ast\bar\psi\bar\psi\right).
+\end{aligned}
+\label{eq:l8-mass-onshell}
+\end{equation}
+وهكذا فكل من كتلة السكالار وكتلة الفرميون يساوي \(|m|\). وبلغة المخططات المستعملة على اللوح، يتحول سكالار محلياً إلى \(F\) عبر إدخال واحد من \(m\phi F\) ثم يعود فوراً عبر مرافقه. ويوفِّر إدخالان \(|m|^2|\phi|^2\)، وهو بالضبط حد كتلة السكالار الذي وُجد بحل المعادلة ~\eqref{eq:l8-mass-F-equations}.
+
+يمكن الآن بيان التطبيع بدقة.\editorialnote{تتعمّد المحاضرة حذف المعاملات العددية أثناء ضرب الحقول الفائقة. والعوامل \(1/2\) و\(1/3\) و\(\sqrt2\) المستخدمة هنا هي تطبيع Wess--Zumino التقليدي؛ فهي تجعل كتل المركبات واقتراناتها مضبوطة تماماً مع الحفاظ على كل خطوة نوعية في اشتقاق اللوح.}
+
+\section{الجهد الفائق التكعيبي والتآثرات}
+
+أضف الآن
+\begin{equation}
+W(\Phi)=\frac12m\Phi^2+\frac13g\Phi^3.
+\label{eq:l8-superpotential}
+\end{equation}
+وبالنسبة إلى \(W\) هولومورفي عام، فإن مركبة \(F\) هي
+\begin{equation}
+\left.W(\Phi)\right|_{\theta^2}
+=F W'(\phi)-\frac12W''(\phi)\psi\psi.
+\label{eq:l8-W-components}
+\end{equation}
+وهنا
+\begin{equation}
+W'(\phi)=m\phi+g\phi^2,
+\qquad
+W''(\phi)=m+2g\phi.
+\end{equation}
+وقبل حذف \(F\)، يحتوي الحد التكعيبي على
+\begin{equation}
+g\phi^2F-g\phi\psi\psi+\text{h.c.}
+\label{eq:l8-cubic-offshell}
+\end{equation}
+والحد الثاني هو رأس Yukawa يصل سكالاراً واحداً بخطين فرميونيين. أما الأول فيصل سكالارين بخط مساعد.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=0.95,>=Latex]
+  \coordinate (vone) at (0,0);
+  \draw[->,thick] (-2,1.1) -- (vone);
+  \draw[->,thick] (vone) -- (-2,-1.1);
+  \draw[thick,dashed] (vone) -- (2,0);
+  \node[left] at (-2,1.1) {\(\psi\)};
+  \node[left] at (-2,-1.1) {\(\psi\)};
+  \node[right] at (2,0) {\(\phi\)};
+  \node[below=8pt of vone] {\(-g\phi\psi\psi\)};
+\end{tikzpicture}
+\caption{إعادة رسم تعليمية لتآثر Yukawa: تلتقي ساقان فرميونيتان وساق سكالارية واحدة باقتران يتناسب مع \(g\).}
+\end{figure}
+
+معادلة الحقل المساعد الكاملة هي
+\begin{equation}
+F^\ast=-W'(\phi)=-(m\phi+g\phi^2).
+\label{eq:l8-general-F-equation}
+\end{equation}
+ويؤدي حذفُه إلى الجهد السكالاري
+\begin{equation}
+V(\phi)=|W'(\phi)|^2
+=|m\phi+g\phi^2|^2.
+\label{eq:l8-scalar-potential}
+\end{equation}
+وفضلاً عن حد الكتلة، يحتوي هذا على حدود سكالارية تكعيبية متناسبة مع \(m^\ast g\) وحداً رباعياً
+\begin{equation}
+V(\phi)\supset |g|^2|\phi|^4.
+\label{eq:l8-quartic}
+\end{equation}
+وفي صورة الخط المساعد، يربط انكماش \(F\) المحلي رأسين من نوع \(\phi^2F\). ولأن المعادلة ~\eqref{eq:l8-F-contact} تفرض تطابق موضعيهما، فالنتيجة هي بالضبط رأس تماس رباعي السكالارات.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (vfour) at (0,0);
+  \foreach \angle in {35,145,215,325}
+    \draw[thick,dashed] (vfour) -- (\angle:1.9);
+  \fill (vfour) circle (1.5pt);
+  \node[below=8pt of vfour] {\(-|g|^2|\phi|^4\)};
+\end{tikzpicture}
+\caption{بعد حذف الحقل المساعد، يتحول رأسا التفاعل المحليان من نوع \(F\) إلى تفاعل تماس واحد بين أربعة حقول قياسية.}
+\end{figure}
+
+لم يقتصر التناظر الفائق على وضع بوزون وفرميون في النظرية نفسها. بل أوجب تساوي كتلتيهما، وربط اقتران يوكاوا بـ \(g\)، وثبّت الاقتران القياسي الرباعي عند \(|g|^2\). ويمكن اختبار هذه العلاقات من خلال الكتل وسعات التشتت والاضمحلالات؛ فهي ليست مصادفات عددية اختيارية.
+
+\section{تأثيرات الحلقات المتزاوجة}
+
+تصبح هذه العلاقات أشد فائدة عندما تصحح التفاعلات كتل الجسيمات. وتتلقى طاقة الذات للقياسي حلقة بوزونية من الرأس الرباعي وحلقة فرميونية من رأسي يوكاوا. ويحمل كل منهما قوتين من الاقتران نفسه. وتحمل حلقة فرميون مغلقة الإشارة السالبة النسبية التي يقتضيها إحصاء فيرمي.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[>=Latex,scale=0.9]
+  \begin{scope}[xshift=-3.3cm]
+    \draw[thick,dashed] (-2,0)--(0,0)--(2,0);
+    \draw[thick,dashed] (0,0) .. controls (-0.9,1.7) and (0.9,1.7) .. (0,0);
+    \fill (0,0) circle (1.4pt);
+    \node at (0,-0.55) {bosonic loop};
+  \end{scope}
+  \begin{scope}[xshift=3.3cm]
+    \draw[thick,dashed] (-2,0)--(-0.8,0);
+    \draw[thick,dashed] (0.8,0)--(2,0);
+    \draw[->,thick] (-0.8,0) arc[start angle=180,end angle=0,x radius=0.8,y radius=0.8];
+    \draw[->,thick] (0.8,0) arc[start angle=0,end angle=-180,x radius=0.8,y radius=0.8];
+    \fill (-0.8,0) circle (1.4pt);
+    \fill (0.8,0) circle (1.4pt);
+    \node at (0,-1.35) {fermionic loop};
+  \end{scope}
+\end{tikzpicture}
+\caption{آليتا طاقة الذات للقياسي المتزاوجتان في هذه المحاضرة. يثبت التناظر الفائق الاقترانات النسبية، بينما توفّر حلقة الفرميون المغلقة الإشارة المعاكسة.}
+\end{figure}
+
+عند مرتبة الحلقة الواحدة، تتلاشى في مجموع المساهمتين البوزونية والفرميونية الكاملتين الأجزاء القائدة الحساسة للسلوك فوق البنفسجي. وينظم التناظر نفسه الرتب الأعلى عبر متطابقات Ward وخصائص عدم إعادة التطبيع. ويتعلق هذا القول بمجاميع ترتبط بالتناظر، لا بإلغاء حرفي واحد لواحد لكل مخطط؛ إذ يمكن أن تبقى إعادة تطبيع دالة الموجة، والتأثيرات المنتهية، وتصحيحات أخرى تحافظ على التناظر. وهذه هي القوة العملية لبناء النظرية في الفضاء الفائق: فمساواة الكتل والعلاقات بين الاقترانات تُفرضان قبل تقييم أي تكامل فاينمان منفرد.\editorialnote{تذكر السبورة الإلغاء على نحو أعم؛ أما النص الرئيس فيورد القيد المعتاد.}
+
+\section{ما الذي يأتي بعد ذلك}
+
+النموذج المبني هنا هو أبسط نظرية كيرالية متفاعلة، ويُسمى عادة نموذج Wess--Zumino. وهو مثال، لا نظرية الحقول فائقة التناظر الأكثر عمومية، لكن النمط يبقى: تُمثَّل الحقول بمتعددات فائقة، وتُكتب تكاملات ثابتة في الفضاء الفائق، وتُترك لتوسع غراسمان مهمة فرض العلاقات بين المكونات.
+
+لا يظهر التناظر الفائق التام في طيف الجسيمات المرصود، لذا فإن المسألة التالية هي كيف يمكن كسر هذا التناظر مع الاحتفاظ بقدر كافٍ من سيطرته على السلوك فوق البنفسجي لكي يظل مفيدًا. والاتجاه الآخر الموعود هو التوحيد العظيم: كيف يمكن أن
+\begin{equation}
+SU(3)\times SU(2)\times U(1)
+\end{equation}
+يندرج ضمن زمرة أكبر مثل \(SU(5)\)، وكيف يغيّر المحتوى الجسيمي فائق التناظر صورة ذلك التوحيد. وهذه هي الأسئلة التي تنتقل إليها المحاضرات المتبقية.

@@ -1,0 +1,62 @@
+{
+  "layout_profile": "a5-1.2-dimensions-v2",
+  "paper_mm": [
+    177.6,
+    252
+  ],
+  "pages": 213,
+  "outline_entries": 166,
+  "target_characters": 99676,
+  "image_placements": 35,
+  "overflows": [],
+  "errors": [],
+  "status": "validated",
+  "title": "فيزياء الجسيمات 3: التناظر الفائق والتوحيد العظيم",
+  "pdf_sha256": "0b7e86cd455ccc2a5322859c4ae8f9434aeb9f744fa4b223b779f04b76a7da50",
+  "semantic_review": "sampled, not exhaustive",
+  "sample_pairs": 238,
+  "review_model": "gpt-6-luna",
+  "review_adjudications": [],
+  "translation_results": {
+    "course.tex": "64b876cd22a7f7a90e036a473c9982875de4c3c45fd9f2f0d6a5356784d7fb9f",
+    "chapters/lecture_01/content.tex": "7f76079f42f91f0a8a888430a484b30102a4ba8d2bccea4879c72134dc6cc752",
+    "chapters/lecture_02/content.tex": "140472158eb75643452e884af8e9e2a684da3d28d99ad5fef2bdcc314d10a5b1",
+    "chapters/lecture_03/content.tex": "9ee1a8b649211272f2cfe755aa8a6e864d786ea917611e0311501cba99d6d682",
+    "chapters/lecture_04/content.tex": "9e4f842ff0983093a55926c082281b6401f11db4d025b573925d6081e16d10fb",
+    "chapters/lecture_05/content.tex": "4a533e09613199bd33a19e8252a9e153658ffa2fab6015812e72a86d9d710302",
+    "chapters/lecture_06/content.tex": "d49f82fd588facd889c6ca6d40749715565cf899f63dd9f672dc4e8aa486c243",
+    "chapters/lecture_07/content.tex": "fa45a4295e9f6043be4415220d317c3771fad1dedd275652497cea10621b4a35",
+    "chapters/lecture_08/content.tex": "c37a6f7445ca60480055f9440d375ec0316d65b9405c81ba39d38e385c8cf266",
+    "chapters/lecture_09/content.tex": "0a51e7bf540064d908eb47c5bd833dfea0c1213188960521d37dcc6fabc77752",
+    "chapters/lecture_10/content.tex": "241a5281ccc968f0edbe740220c83de8c6a48d330773c7b8729c4af92c118ba7"
+  },
+  "source_files": {
+    "course.tex": "08089ca7d75462679a71bfe7eedec745f795691afaac4f600a0ce74337e66ab4",
+    "common_preamble.tex": "6fd30b9ea7d9cc069be8e4914c1fff00ba4579520736c97dd95ec8c2b42e6f7a",
+    "chapters/lecture_01/content.tex": "4afe44c99ad761eb83bf71fd7ea25fd023c7560591fa0c98b4f17b696481a6f9",
+    "chapters/lecture_02/content.tex": "718580d98f5a2bae347b07064adb310f0e76a43db22839bca694c1e2f7784978",
+    "chapters/lecture_03/content.tex": "d6fc0d246ba66f61b1b5fa46af9e10f4673a9d62c44bcba78d00f5a4d073a920",
+    "chapters/lecture_04/content.tex": "e9fd23febdb3262ef752bc11a4edd23b239dcd2edc2e0e15e73c2eca1a1f4f4b",
+    "chapters/lecture_05/content.tex": "af6b5366df02da5d037157301ac6e4cdaf6c60cb45feed99d49b5f127d90db57",
+    "chapters/lecture_06/content.tex": "626e4aa4e55f80b582e2d9722ea66e114b89006c678c30c24481b825eb1c1e88",
+    "chapters/lecture_07/content.tex": "65921304ff45a98ffb97e13b35450b72ae8698fafa510885d17cd12c6e43d978",
+    "chapters/lecture_08/content.tex": "2794aee881facb14b2775dc072de70437e5a784087f2bd2588d494ee2d58d0f4",
+    "chapters/lecture_09/content.tex": "cd4569ed7aad1a10cf948222c1ddb7d732d8aa2d87a745dae1c446871871520f",
+    "chapters/lecture_10/content.tex": "d33ac47038d9185b8f2546e135c7bbfc0c3bb52c0e9bccf67a11f022a9d0f586"
+  },
+  "translated_tex": {
+    "cover.tex": "3e876cccfb63754d91d5d59eab0d8efe4b6c1cd6da9b7ffc42da94ed36ad5afc",
+    "common_preamble.tex": "269a7b87b76a6de3f9a0387ffd4f16ddcc3848fb30a4c016bcdce147e36a80a4",
+    "course.tex": "c18ae13f63126f5d19a71b2e2dce2dd3911200b0c76bdb8e875b2b251630c302",
+    "chapters/lecture_07/content.tex": "36ff4e340c101e115f3bf6fa5b9809322ced34df1bf5613ef0ac13226645c962",
+    "chapters/lecture_02/content.tex": "3616dfdf53c9f4c76575e116df525474e8a8b3d67873698790572c188c132d5e",
+    "chapters/lecture_09/content.tex": "fbd20373cd39b480ce933c2267ea5f1dc9b075242235a52ccf74ebb7de4fdd23",
+    "chapters/lecture_01/content.tex": "74428e86dd108005c32fea1df293628cfffd7201dc15dcf7bfc343ef73c3b3b8",
+    "chapters/lecture_10/content.tex": "29b57bfcbbe8b671888fea4dbdc7967083f660619cfa8ff13df40ce6f30888d8",
+    "chapters/lecture_03/content.tex": "948fb7a08514058b45f819a2ad6636286b61e4ccbdc8b01d4c3e0c9f1b886cd8",
+    "chapters/lecture_08/content.tex": "86e0512602ed198c7700434413393e191dae187b5fd7c87edca47224d6e12a70",
+    "chapters/lecture_05/content.tex": "432a6774582ce7b305993514a9ce0cd969a2e617eb57ab104a297157c25ba35a",
+    "chapters/lecture_04/content.tex": "8b8e88ccd8acbd1c2421ecc51733f20d422417fd0f1f5772d7cb2f61803d7a3b",
+    "chapters/lecture_06/content.tex": "21a04cb9634c9bf7e93d64b830a40067128556c61f014648e9cbd21932f54a40"
+  }
+}
