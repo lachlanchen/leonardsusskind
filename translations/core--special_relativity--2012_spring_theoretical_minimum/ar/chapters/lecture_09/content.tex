@@ -1,0 +1,958 @@
+\chapter{الموجات الكهرومغناطيسية وفعل ماكسويل}
+
+\lectureoverview{نحل أولًا معادلات ماكسويل الخالية من المصادر لموجة مستوية، وندع المعادلات تحدد استقطابها وهندسة حقولها وسرعتها. ثم نطرح سؤالًا أعمق: ما الفعل الموضعي الثابت لورنتز والثابت تحت تحويلات المقياس الذي ينتج معادلات ماكسويل الديناميكية؟ تربط الإجابة بين المجال الكهرومغناطيسي وانحفاظ الشحنة وثبات المقياس ضمن بنية واحدة.}
+
+\section{عائلتا معادلات ماكسويل}
+
+نبدأ بموجة كهرومغناطيسية مستوية. كلمة \emph{مستوية} هنا وصف هندسي، وليست كلمة \emph{بسيطة} بمعنى خالية من الزخرفة. والسؤالان المباشران محددان: ما شكل هذه الموجة، وكيف تُستنتج هيئتها من معادلات ماكسويل؟
+
+من المفيد ترتيب المعادلات في عمودين قبل التعامل مع الموجة. ففي الفضاء الخالي تكون
+\begin{align}
+\nabla\cdot\mathbf B&=0,
+&
+\dot{\mathbf B}&=\nabla\times\mathbf E,
+\label{eq:homogeneous-vector}
+\\
+\nabla\cdot\mathbf E&=0,
+&
+\dot{\mathbf E}&=-\,\nabla\times\mathbf B.
+\label{eq:dynamical-vector-vacuum}
+\end{align}
+ونستخدم المتريّة ذات الإشارات الموجبة في الغالب
+\begin{equation}
+\eta_{\mu\nu}=\operatorname{diag}(-1,1,1,1)
+\end{equation}
+واصطلاح المقرر
+\begin{equation}
+F_{\mu\nu}
+=
+\partial_\mu A_\nu-\partial_\nu A_\mu,
+\qquad
+F_{0i}=E_i,
+\qquad
+F_{ij}=\epsilon_{ijk}B_k.
+\label{eq:course-f-convention}
+\end{equation}
+وعندئذ يمكن كتابة العائلتين نفسيهما بالصورة
+\begin{align}
+\partial_\mu F_{\nu\sigma}
++\partial_\nu F_{\sigma\mu}
++\partial_\sigma F_{\mu\nu}
+&=0,
+\label{eq:bianchi-l9}
+\\
+\partial_\mu F^{\mu\nu}
+&=0.
+\label{eq:vacuum-maxwell-covariant}
+\end{align}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_01.png}
+\caption{عائلتا معادلات ماكسويل في الفراغ وصيغتاهما التغايريتان. المعادلة الدورية متطابقة، أما المعادلة المنكمشة فديناميكية.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:03:30.}
+\end{figure}
+
+التمييز بين الصفين مهم. فالمعادلة
+\eqref{eq:bianchi-l9} تنتج متطابقةً من وجود الجهد \(A_\mu\): كل حد مشتقة ثانية، وتتلاشى الحدود في أزواج. ولذلك فهي متطابقة بيانكي. أما المعادلة
+\eqref{eq:vacuum-maxwell-covariant} فهي، على النقيض، معادلة حركة. وإذا غيّرنا لاغرانجيان الكهرومغناطيسي، فهذه هي العائلة التي تتغير.
+
+ثمة ملاحظة صغيرة على اللوح ستؤدي وظيفتين في هذا الفصل. تظهر كل الحقول في معادلات ماكسويل بعد اشتقاقها. ستقيّد هذه الحقيقة الأطوار النسبية لموجة مستوية، وستجعل ثبات المقياس أمرًا طبيعيًا لاحقًا.
+
+\section{موجة مستوية على محور \texorpdfstring{\(z\)}{z}}
+
+نختار الإحداثيات بحيث تنتشر الموجة على محور \(z\). ولا يقيّد هذا الاختيار العمومية؛ إذ يمكن تدوير المحاور لجعل موجة تنتشر في اتجاه آخر على هذه الصورة. ليكن \(k\) عددها الموجي، ولتكن \begin{equation}
+\lambda=\frac{2\pi}{k},
+\end{equation} وليكن \(\omega\) ترددها. وقبل فرض أي معادلة حركة، نكتب مركبات الحقول الست كلها بفرق طور مشترك
+\begin{equation}
+\theta=kz-\omega t:
+\end{equation}
+\begin{align}
+E_x(z,t)&=\epsilon_x\sin\theta,
+&
+B_x(z,t)&=\beta_x\sin\theta,
+\nonumber\\
+E_y(z,t)&=\epsilon_y\sin\theta,
+&
+B_y(z,t)&=\beta_y\sin\theta,
+\label{eq:plane-wave-ansatz}\\
+E_z(z,t)&=\epsilon_z\sin\theta,
+&
+B_z(z,t)&=\beta_z\sin\theta.
+\nonumber
+\end{align}
+الحروف الإغريقية الستة سعات ثابتة.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_02.png}
+\caption{افتراض الموجة المستوية بمركباتها الست، قبل أن تستبعد معادلات ماكسويل السعات غير المسموح بها.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:08:45.}
+\end{figure}
+
+لماذا نفترض التبعية الجيبية نفسها لكل من \(\mathbf E\) و\(\mathbf B\)؟ لنفترض أن أحد الحقلين يتناسب مع \(\sin\theta\)، والآخر مع \(\cos\theta\). عندئذ ينتج عن مشتقة زمنية في أحد طرفي معادلة الدوران ومشتقة مكانية في الطرف الآخر دالتان مثلثيتان مختلفتان. ولن تصح المساواة عندئذ لكل من \(z\) و\(t\). يُسمح بفرق طور ثابت مشترك، لكن نقل مبدأ الإحداثيات في \(z\) يزيله. لذلك لا يمثّل الافتراض قانونًا ديناميكيًا إضافيًا، بل هو أبسط صورة للعلاقة بين الأطوار التي ستفرضها المعادلات التفاضلية.
+
+لم نستخدم أيًا من معادلات ماكسويل بعد. كل ما فعلناه هو اختيار اتجاه وطول موجي ومبدأ مناسب للطور. وستحدد المعادلات الآن أي السعات تبقى.
+
+\subsection{قيود التباعد}
+
+بما أن الحقول لا تعتمد إلا على \(z\) و\(t\)، فإن
+\begin{equation}
+\nabla\cdot\mathbf E
+=
+\partial_xE_x+\partial_yE_y+\partial_zE_z
+=
+\partial_zE_z.
+\end{equation}
+وفي الفضاء الخالي يجب أن ينعدم هذا المقدار عند كل طور، ولذلك
+\begin{equation}
+\epsilon_z=0.
+\label{eq:epsilon-z-zero}
+\end{equation}
+وباتباع الحجة نفسها للمجال المغناطيسي نحصل على
+\begin{equation}
+\beta_z=0.
+\label{eq:beta-z-zero}
+\end{equation}
+ليس لأي من المجالين مركبة في اتجاه الانتشار. فالموجة مستعرضة.
+
+تبقى حرية دوران في المستوى المستعرض \(xy\). والزوج \((\epsilon_x,\epsilon_y)\) متجه عادي ثنائي الأبعاد، لذا ندير المحاور المستعرضة حتى يتحقق
+\begin{equation}
+\epsilon_y=0,
+\qquad
+\epsilon_x\ne0.
+\label{eq:polarization-axis}
+\end{equation}
+وهذا اختيار لاستقطاب خطي، لا تقييد للفيزياء.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_03.png}
+\caption{تلاشت السعات الطولية واختير محور المجال الكهربائي المستعرض.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:14:30.}
+\end{figure}
+
+\subsection{معادلات الدوران}
+
+نستخدم مركبة \(x\) من المعادلة
+\(\dot{\mathbf E}=-\nabla\times\mathbf B\). وبما أن الحقول لا تتغير إلا مع \(z\)، فإن
+\begin{equation}
+\dot E_x
+=
+-\left(\nabla\times\mathbf B\right)_x
+=
+\partial_zB_y.
+\end{equation}
+وبالتعويض عن الافتراض نحصل على
+\begin{align}
+-\omega\epsilon_x\cos\theta
+&=
+k\beta_y\cos\theta,
+\nonumber\\
+\beta_y
+&=
+-\,\epsilon_x\frac{\omega}{k}.
+\label{eq:beta-y-epsilon}
+\end{align}
+أما مركبة \(y\) من معادلة ماكسويل نفسها فتُعطى بالعلاقة
+\begin{equation}
+\dot E_y
+=
+-\left(\partial_zB_x\right).
+\end{equation}
+الطرف الأيسر يساوي صفرًا وفق اختيارنا للاستقطاب، ولذلك
+\begin{equation}
+\beta_x=0.
+\label{eq:beta-x-zero}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_04.png}
+\caption{يربط حساب مركبة الدوران \(\epsilon_x\) بـ\(\beta_y\) ويزيل السعة المغناطيسية المتبقية.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:20:15.}
+\end{figure}
+
+وهكذا تثبت الهندسة:
+\begin{equation}
+\mathbf E\parallel\hat{\mathbf x},
+\qquad
+\mathbf B\parallel\hat{\mathbf y},
+\qquad
+\mathbf k\parallel\hat{\mathbf z}.
+\end{equation}
+المجال الكهربائي والمجال المغناطيسي واتجاه الانتشار متعامدة بعضها على بعض.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\linewidth]{lecture_09_figure_05.png}
+\caption{رسم الموجة المستعرضة على اللوح، حيث يتقدم اهتزازا المجالين الكهربائي والمغناطيسي على محور \(z\).}
+\par\smallskip
+\textit{إطار المحاضرة: 00:23:15.}
+\end{figure}
+
+تعطي معادلة الدوران الأخرى علاقة مستقلة بين السعات. ومركبتها \(y\) هي
+\begin{equation}
+\dot B_y=(\nabla\times\mathbf E)_y=\partial_zE_x,
+\end{equation}
+ومن ثم
+\begin{align}
+-\omega\beta_y\cos\theta
+&=
+k\epsilon_x\cos\theta,
+\nonumber\\
+\epsilon_x
+&=
+-\,\beta_y\frac{\omega}{k}.
+\label{eq:epsilon-beta-y}
+\end{align}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_06.png}
+\caption{العلاقتان المتبادلتان بين السعات فوق رسم الموجة المستعرضة.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:25:00.}
+\end{figure}
+
+بضم المعادلتين \eqref{eq:beta-y-epsilon} و\eqref{eq:epsilon-beta-y} نحصل على علاقة التشتت
+\begin{equation}
+\left(\frac{\omega}{k}\right)^2=1.
+\end{equation}
+وللموجة ذات التردد الموجب والمنتشرة في الاتجاه المختار،
+\begin{equation}
+\omega=k
+\qquad
+(c=1).
+\label{eq:omega-k}
+\end{equation}
+وبالتالي يكون الطور المشترك
+\begin{equation}
+\theta=k(z-t).
+\end{equation}
+وبإعادة الوحدات المعتادة نحصل على
+\begin{equation}
+\omega=ck,
+\qquad
+\theta=k(z-ct).
+\label{eq:restore-c-wave}
+\end{equation}
+وهكذا ينتقل شكل الموجة انتقالًا متماسكًا بسرعة الضوء. وفي الوحدات المستخدمة على اللوح، تتساوى سعتا المجالين الكهربائي والمغناطيسي مقدارًا. أما الإشارة السالبة النسبية بينهما فمرتبطة باختيار الاتجاه: فهي تحدد اتجاه محور \(y\) المختار، ولا تعني أن أحد المجالين متأخر عن الآخر بربع دورة.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_07.png}
+\caption{الصيغة النهائية للموجة المستوية بعد فرض \(\omega=k\).}
+\par\smallskip
+\textit{إطار المحاضرة: 00:26:45.}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{أليست وحدتا \(\omega\) و\(k\) مختلفتين؟}
+\lecturerresponse{بلى، في الوحدات المعتادة: \(\omega\) مقلوب الزمن، و\(k\) مقلوب الطول. وعند استخدام \(c=1\)، تكون للزمن والطول الوحدة نفسها. وإعادة \(c\) إلى الصيغة تغيّر \(\omega=k\) إلى \(\omega=ck\)، كما يقتضي تحليل الأبعاد تمامًا. \lecturetimestamp{00:25:55}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يكون المجالان الكهربائي والمغناطيسي دائمًا متوافقين في الطور في موجة مستوية؟}
+\lecturerresponse{لهما الاعتماد الطوري نفسه. وقد تختلف سعتاهما الموقعتان بإشارة سالبة، ويمكن وصف ذلك بأنه انعكاس بمقدار \(180^\circ\)، لكن معادلات ماكسويل لا تسمح بتأخر طور مقداره \(90^\circ\)-- بين مركبتي الجيب وجيب التمام في هذه الموجة المستوية المستقطبة خطيًا. يتكوّن الاستقطاب الدائري من مركبات مستعرضة، ويتطلب صياغة أدق، لكنه لا يغيّر علاقة ماكسويل هذه التي تنطبق على كل مركبة على حدة. \lecturetimestamp{00:27:31}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{إذا مر المجالان بالصفر معًا، فهل تظل الطاقة محفوظة؟}
+\lecturerresponse{نعم. تتذبذب كثافة الطاقة عند نقطة ثابتة مع مرور الموجة، لكن الطاقة انتقلت ولم تختفِ. فما كان يشغل منطقة في لحظة يشغل منطقة مجاورة بعد وقت وجيز. وينسجم تغير الكثافة مع الانحفاظ بفضل انتقال الطاقة محليًا، الذي يمثله تدفق بوينتنغ على نحو أكمل.
+\lecturetimestamp{00:28:15}}
+\end{classroomqa}
+
+معادلات ماكسويل خطية. يمكن أن تكون السعة \(\epsilon_x\) كبيرة أو صغيرة، وتتحدد \(\beta_y\) تبعًا لها، كما أن أي مجموع أو فرق بين حلول هو حل أيضًا. لذلك يمكن تركيب موجات تنتشر في اتجاهات مختلفة. ويستحق هذا الحساب الموجز أن ننجزه: فلا ينبغي لعرض الكهرومغناطيسية أن يترك الموجة الكهرومغناطيسية مجرد اقتباس غير مشروح.
+
+\begin{classroomqa}
+\audiencequestion{هل افترض الاشتقاق منذ البداية أن \(\mathbf E\) و\(\mathbf B\) لهما الطور نفسه؟}
+\lecturerresponse{كُتب الطور المشترك بوصفه افتراضًا مبدئيًا، لكنه ليس فرضًا فيزيائيًا مستقلًا. فبما أن كل طرف في معادلتي الدوران يشتمل على اشتقاق حقل، تستبعد المعادلتان وجود فرق طور نسبي غير صفري. ويمكن بعد ذلك إزالة أي إزاحة طور مشتركة بنقل مبدأ الإحداثيات. \lecturetimestamp{00:29:56}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{من أين جاءت العلاقة الثانية \(\epsilon_x=-\beta_y\omega/k\)؟}
+\lecturerresponse{جاءت العلاقة الأولى من
+\(\dot{\mathbf E}=-\nabla\times\mathbf B\). أما الثانية فتأتي من المعادلة المصاحبة \(\dot{\mathbf B}=\nabla\times\mathbf E\)، بعد تبديل \(\mathbf E\) و\(\mathbf B\) في حساب المركبة نفسه. وكلتا العلاقتين لازمتان للحصول على \(\omega^2=k^2\).
+\lecturetimestamp{00:30:25}}
+\end{classroomqa}
+
+\section{لماذا لا تكفي المعادلات التفاضلية}
+
+ننتقل الآن من حل بعينه إلى بنية النظرية. فمبدأ الفعل الأدنى هو ما ينظم انحفاظ الطاقة وانحفاظ الزخم وعلاقتهما بتناظرات الزمكان. ويمكن اختراع معادلات تفاضلية لا تملك طاقة يصح وصفها بأنها محفوظة، ولا مبدأ تناظر مفيدًا. لكن ينبغي أن تنشأ معادلات ماكسويل من لاغرانجيان.
+
+لا يلزم اشتقاق سوى العائلة الديناميكية:
+\begin{equation}
+\partial_\mu F^{\mu\nu}=J^\nu.
+\label{eq:target-sourced-maxwell}
+\end{equation}
+أما عائلة بيانكي فتنتج أصلًا من تعريف \(F_{\mu\nu}\). وبلغة المتجهات الثلاثية، يجعل اصطلاحنا
+\begin{align}
+\nabla\cdot\mathbf E&=\rho,
+\label{eq:gauss-source}
+\\
+\dot{\mathbf E}+\nabla\times\mathbf B&=-\,\mathbf J.
+\label{eq:ampere-course-sign}
+\end{align}
+الإشارة السالبة في \eqref{eq:ampere-course-sign} مهمة. فهي صيغة المركبات من \eqref{eq:target-sourced-maxwell} وفق \eqref{eq:course-f-convention}، وسيُعاد اكتشافها عند التحقق من الإشارة مباشرة قرب النهاية.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_08.png}
+\caption{لوح معادلات ماكسويل كاملةً عند الانتقال من حل الموجة إلى مبدأ الفعل.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:32:45.}
+\end{figure}
+
+\section{نظرية الحقول النسبية الموضعية}
+
+المبدأ الأول هو الموضعية. فالفعل تكامل على الزمكان لكثافة مبنية من الحقول ومشتقاتها الأولى عند النقطة نفسها:
+\begin{equation}
+S=\int d^4x\,\mathcal L(\phi,\phi_{,\mu}),
+\qquad
+\phi_{,\mu}\equiv\partial_\mu\phi.
+\label{eq:local-action}
+\end{equation}
+والفاصلة ترميز موجز للاشتقاق. أما المبدأ الثاني فهو ثبات لورنتز: يجب أن يكون \(\mathcal L\) كمية قياسية.
+
+\subsection{تمهيد بحقل قياسي}
+
+قبل إجراء التغاير لمتجه رباعي، نستعيد الطريقة باستخدام حقل قياسي واحد. يمكن لكمية لاغرانجية قياسية موضعية ثابتة لورنتز أن تعتمد على الجهد \(U(\phi)\) وعلى انكماش مشتقتين:
+\begin{equation}
+\mathcal L_\phi
+=
+-\frac12\,\partial_\mu\phi\,\partial^\mu\phi-U(\phi).
+\label{eq:scalar-lagrangian}
+\end{equation}
+وباستخدام المتريّة ذات الإشارات الموجبة في الغالب،
+\begin{equation}
+\partial_\mu\phi\,\partial^\mu\phi
+=
+-\dot\phi^{\,2}+|\nabla\phi|^2,
+\end{equation}
+ومن ثم
+\begin{equation}
+\mathcal L_\phi
+=
+\frac12\dot\phi^{\,2}
+-\frac12|\nabla\phi|^2
+-U(\phi).
+\end{equation}
+تختلف المشتقة الزمنية ذات المؤشر المرفوع في إشارتها عن نظيرتها ذات المؤشر المخفوض، أما المشتقات المكانية ذات المؤشرات المرفوعة والمخفوضة فلا تختلف.
+
+\begin{classroomqa}
+\audiencequestion{هل يعني شيئًا أن نضع مؤشر المشتقة في الأعلى بدلًا من الأسفل؟}
+\lecturerresponse{نعم. رفع المؤشر يعني الانكماش مع المتريّة العكسية. وباستخدام التوقيع \((-+++)\)،
+\(\partial^0=-\partial_0\) بينما
+\(\partial^i=\partial_i\). ولذلك يحمل حد المشتقة الزمنية إشارة معاكسة لإشارات الحدود المكانية الثلاثة.
+\lecturetimestamp{00:38:02}}
+\end{classroomqa}
+
+معادلة أويلر--لاغرانج للحقل هي
+\begin{equation}
+\partial_\mu\left(
+\frac{\partial\mathcal L}{\partial\phi_{,\mu}}
+\right)
+=
+\frac{\partial\mathcal L}{\partial\phi}.
+\label{eq:field-el}
+\end{equation}
+وباستخدام \eqref{eq:scalar-lagrangian}،
+\begin{equation}
+\frac{\partial\mathcal L_\phi}{\partial\phi_{,\mu}}
+=
+-\partial^\mu\phi,
+\qquad
+\frac{\partial\mathcal L_\phi}{\partial\phi}
+=
+-U'(\phi),
+\end{equation}
+ومن ثم
+\begin{equation}
+\Box\phi=U'(\phi),
+\qquad
+\Box\equiv\partial_\mu\partial^\mu.
+\end{equation}
+وبصورة مكافئة،
+\begin{equation}
+\ddot\phi-\nabla^2\phi=-U'(\phi).
+\label{eq:scalar-wave}
+\end{equation}
+لا تُكتب على اللوح إلا المشتقة بالنسبة إلى \(x\)، فيما يُترك حدا \(y\) و\(z\) ضمنيين. والنتيجة هي معادلة الموجة المألوفة مع قوة ناشئة من الجهد.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_09.png}
+\caption{الموضعية ولاغرانجيان قياسي ثابت لورنتز ومعادلة أويلر--لاغرانج لنظرية الحقول.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:41:00.}
+\end{figure}
+
+الحساب الكهرومغناطيسي هو العملية التغايرية نفسها، لكن بأربعة حقول ومؤشرات أكثر.
+
+\section{ثبات المقياس يختار الكمية القياسية لماكسويل}
+
+نضيف مبدأً ثالثًا: ثبات المقياس. ولنضع مؤقتًا \(J^\mu=0\) وننظر في الحقل الحر. يكون تحويل المقياس
+\begin{equation}
+A_\mu\longrightarrow A_\mu+\partial_\mu\chi.
+\label{eq:gauge-transform}
+\end{equation}
+ولا يتغير موتر المجال لأن المشتقات المختلطة من الرتبة الثانية تتبادل:
+\begin{align}
+F_{\mu\nu}
+&\longrightarrow
+F_{\mu\nu}
++\partial_\mu\partial_\nu\chi
+-\partial_\nu\partial_\mu\chi
+\nonumber\\
+&=F_{\mu\nu}.
+\end{align}
+
+كان ثبات لورنتز وحده سيسمح بالكمية القياسية
+\begin{equation}
+A_\mu A^\mu.
+\end{equation}
+لكنها ممنوعة في نظرية ماكسويل لأنها تتغير تحت التحويل \eqref{eq:gauge-transform}. فالمؤشرات في هذا التعبير تدل على مركبات المجال؛ وليست مؤشرات اشتقاق. ويُشار إلى الاشتقاق بفاصلة، كما في \(A_{\nu,\mu}=\partial_\mu A_\nu\).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_10.png}
+\caption{تحويل المقياس والكمية القياسية اللورنتزية \(A_\mu A^\mu\) التي تُستبعد لعدم ثباتها تحت تحويلات المقياس.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:43:40.}
+\end{figure}
+
+لذلك ينبغي بناء لاغرانجيان الحقل الحر من \(F_{\mu\nu}\).
+أما الأثر الخطي فلا يصلح:
+\begin{equation}
+F^\mu{}_\mu=0.
+\end{equation}
+فمضاد التناظر يفرض انعدام كل مركبة قطرية:
+\begin{equation}
+F_{00}=F_{11}=F_{22}=F_{33}=0.
+\end{equation}
+وقد يغيّر رفع مؤشر إشارةً، لكنه لا يحوّل الصفر إلى شيء آخر.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_11.png}
+\caption{محاولة أخذ الأثر الخطي وانعدام المركبات القطرية لموتر المجال المضاد للتناظر.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:47:00.}
+\end{figure}
+
+أول كمية قياسية غير صفرية تحت تحويلات لورنتز تربيعية:
+\begin{equation}
+F_{\mu\nu}F^{\mu\nu}.
+\label{eq:f2-scalar}
+\end{equation}
+لنحلل الانكماش بدلًا من الاكتفاء بذكره. تحتوي المركبات المختلطة على المجال الكهربائي. ويضيف رفع المؤشر الزمني إشارة سالبة، كما يظهر الترتيبان \(0i\) و\(i0\):
+\begin{equation}
+\sum_i\left(F_{0i}F^{0i}+F_{i0}F^{i0}\right)
+=-2E^2.
+\end{equation}
+أما المركبات المكانية البحتة فتحتوي على المجال المغناطيسي. ولا يغيّر رفع المؤشرات المكانية الإشارة، ويظهر الترتيبان كلاهما هنا أيضًا:
+\begin{equation}
+\sum_{i<j}\left(F_{ij}F^{ij}+F_{ji}F^{ji}\right)
+=2B^2.
+\end{equation}
+ولذلك
+\begin{equation}
+F_{\mu\nu}F^{\mu\nu}=2(B^2-E^2),
+\qquad
+-F_{\mu\nu}F^{\mu\nu}=2(E^2-B^2).
+\label{eq:f2-eb}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_12.png}
+\caption{الانكماش بعد إتمامه بدلالة مقداري المجالين الكهربائي والمغناطيسي.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:51:00.}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{أيساوي \(F_{00}\) صفرًا أيضًا؟}
+\lecturerresponse{نعم. تنعدم كل مركبة قطرية لموتر مضاد للتناظر، بما في ذلك \(F_{00}\). ولا تسهم إلا المركبات المختلطة غير القطرية التي ترمز إلى \(\mathbf E\)، والمركبات المكانية غير القطرية التي ترمز إلى \(\mathbf B\).
+\lecturetimestamp{00:51:36}}
+\end{classroomqa}
+
+التطبيع الاصطلاحي هو
+\begin{equation}
+\boxed{
+\mathcal L_{\mathrm{EM}}
+=
+-\frac14F_{\mu\nu}F^{\mu\nu}
+}
+\label{eq:maxwell-lagrangian}
+\end{equation}
+أو
+\begin{equation}
+\mathcal L_{\mathrm{EM}}
+=
+\frac12(E^2-B^2).
+\label{eq:maxwell-lagrangian-eb}
+\end{equation}
+تعطي الإشارة السالبة الحد الكهربائي إشارته الموجبة المألوفة. ويعوّض العامل \(1/4\) عن ظهور كل زوج مضاد للتناظر مرتين، فيترك العامل الاصطلاحي \(1/2\). إن ضرب الفعل الحر كله بثابت غير صفري لا يغير معادلاته الخالية من المصادر، لكن هذا التطبيع هو ما يلائم الاقتران المعياري بالمصدر.
+
+\section{إجراء التغاير للمجال الكهرومغناطيسي الحر}
+
+الحقول المستقلة هي
+\begin{equation}
+A_0,\qquad A_x,\qquad A_y,\qquad A_z.
+\end{equation}
+ولكل مركبة \(A_\nu\)، تكون معادلة أويلر--لاغرانج
+\begin{equation}
+\partial_\mu\left(
+\frac{\partial\mathcal L}{\partial A_{\nu,\mu}}
+\right)
+=
+\frac{\partial\mathcal L}{\partial A_\nu},
+\qquad
+A_{\nu,\mu}\equiv\partial_\mu A_\nu.
+\label{eq:vector-el-comma}
+\end{equation}
+يجدر قراءة موضعي المؤشرين في ترميز الفاصلة بتمهل: يحدد المؤشر الأول أي مركبة من \(A\) هي الحقل؛ ويحدد الثاني الإحداثي الذي يجري الاشتقاق بالنسبة إليه.
+
+في هذا الترميز،
+\begin{equation}
+F_{\mu\nu}
+=
+A_{\nu,\mu}-A_{\mu,\nu}.
+\label{eq:f-comma-consistent}
+\end{equation}
+وهذا هو تمامًا \eqref{eq:course-f-convention}. ويؤدي التعبير اللفظي عن مؤشري الفاصلة بترتيب معكوس إلى تغيير إشارة وسيطة، ولهذا يفيد حساب المركبات.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_13.png}
+\caption{موتر المجال بترميز الفاصلة، بعد تعيين مركبات الجهد الأربع حقولًا مستقلة.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:55:30.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_14.png}
+\caption{لاغرانجيان ماكسويل مكتوبًا صراحة بدلالة مشتقات الجهد المتجهي.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:56:45.}
+\end{figure}
+
+\subsection{مشتقة نموذجية واحدة}
+
+نختار المشتقة \(A_{x,y}=\partial_yA_x\). ويسهم الحدان \(xy\) و\(yx\) في المجموع الكامل بالمقدار
+\begin{align}
+\mathcal L_{\mathrm{EM}}
+&\supset
+-\frac14\left(F_{xy}F^{xy}+F_{yx}F^{yx}\right)
+\nonumber\\
+&=
+-\frac12F_{xy}^2
+\nonumber\\
+&=
+-\frac12\left(A_{x,y}-A_{y,x}\right)^2.
+\label{eq:isolated-xy-piece}
+\end{align}
+والمساواة الأخيرة صحيحة لأن الإشارة تختفي عند التربيع:
+\(A_{x,y}-A_{y,x}=F_{yx}=-F_{xy}\).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_15.png}
+\caption{المشتقة النموذجية \(A_{x,y}\) ومربعها المضاد للتناظر بعد عزله.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:00:45.}
+\end{figure}
+
+نشتق:
+\begin{align}
+\frac{\partial\mathcal L_{\mathrm{EM}}}
+{\partial A_{x,y}}
+&=
+-\left(A_{x,y}-A_{y,x}\right)
+\nonumber\\
+&=
+F_{xy}.
+\label{eq:component-variation}
+\end{align}
+يلخص اللوح ذلك بإلحاق إشارة سالبة بموتر مؤشراه بالترتيب الذي يعتمده اللوح للمشتقة. وبحسب التعريف المعتمد في المقرر كله \eqref{eq:course-f-convention}، تكون العبارة الثابتة تحت تغيير الاصطلاحات
+\begin{equation}
+\frac{\partial\mathcal L_{\mathrm{EM}}}
+{\partial(\partial_\mu A_\nu)}
+=
+-F^{\mu\nu}.
+\label{eq:maxwell-canonical-derivative}
+\end{equation}
+وفي المثال \(\partial_yA_x\)، نحصل على
+\(-F^{yx}=F^{xy}\)، وهو بالضبط
+\eqref{eq:component-variation}. وهكذا فإن اختلاف الإشارة الظاهري ليس إلا مسألة تتبع لترتيب المؤشرات.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_16.png}
+\caption{توسيع المربع المختار قبل الاشتقاق بالنسبة إلى إحدى مشتقات الجهد.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:03:00.}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{ماذا حدث للعامل \(1/2\) في اشتقاق المركبة؟}
+\lecturerresponse{يُنتج اشتقاق المربع عاملًا مقداره اثنان، فيلغى مع \(1/2\):
+\[
+\frac{d}{dx}\left[-\frac12x^2\right]=-x.
+\]
+أما التغيير السابق من \(1/4\) إلى \(1/2\) فنشأ من مركبتي الموتر المرتبتين \(xy\) و\(yx\). \lecturetimestamp{01:03:29}}
+\end{classroomqa}
+
+لا يوجد جهد غير مشتق في لاغرانجيان الفراغ:
+\begin{equation}
+\frac{\partial\mathcal L_{\mathrm{EM}}}{\partial A_\nu}=0.
+\end{equation}
+وبالتعويض في \eqref{eq:vector-el-comma} نحصل على
+\begin{equation}
+-\partial_\mu F^{\mu\nu}=0,
+\end{equation}
+أو بصورة مكافئة
+\begin{equation}
+\boxed{\partial_\mu F^{\mu\nu}=0.}
+\label{eq:free-maxwell-from-action}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_17.png}
+\caption{تعميم نتيجة المركبة وإدراجها في معادلة أويلر--لاغرانج.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:09:00.}
+\end{figure}
+
+نصل إلى النتيجة نفسها بوضوح أكبر عند إجراء التغاير على الفعل كله:
+\begin{align}
+\delta S_{\mathrm{EM}}
+&=
+-\frac12\int d^4x\,
+F^{\mu\nu}
+\left(\partial_\mu\delta A_\nu
+-\partial_\nu\delta A_\mu\right)
+\nonumber\\
+&=
+-\int d^4x\,F^{\mu\nu}\partial_\mu\delta A_\nu
+\nonumber\\
+&=
+\int d^4x\,
+\left(\partial_\mu F^{\mu\nu}\right)\delta A_\nu,
+\label{eq:global-maxwell-variation}
+\end{align}
+حيث يُهمَل حد الحدود. ويجمع مضاد التناظر الحدين في السطر الأول. وبما أن \(\delta A_\nu\) اعتباطي، تنتج \eqref{eq:free-maxwell-from-action}.
+
+\begin{classroomqa}
+\audiencequestion{هل افترض المربع المعزول أن المجال المغناطيسي لا يتجه إلا في اتجاه \(z\)؟}
+\lecturerresponse{لا. إنه حد واحد اقتُطع من المجموع الكامل للتدقيق فيه؛ وينبغي أن تأتي بعده نقاط الحذف. وتعطي الأزواج المكانية المتبقية مركبات المجال المغناطيسي الأخرى، فيما تعطي أزواج الزمن--المكان مركبات المجال الكهربائي. \lecturetimestamp{01:08:05}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يؤدي اختيار مؤشر زمني واحد بدلًا من مؤشرين مكانيين إلى نتيجة مختلفة؟}
+\lecturerresponse{يعطي ذلك المشتقة العامة نفسها، مع احتساب إشارة المتريّة عند رفع المؤشرات. فاختيار مؤشرين مكانيين ينتقي مركبة مغناطيسية؛ واختيار مؤشر زمني وآخر مكاني ينتقي مركبة كهربائية. وتشمل الصيغة المضادة للتناظر \eqref{eq:maxwell-canonical-derivative} الحالتين.
+\lecturetimestamp{01:08:46}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل ما زلنا نفترض \(J^\mu=0\)؟}
+\lecturerresponse{لهذا الاشتقاق للحقل الحر وحده. جعلنا التيار صفرًا مؤقتًا كي نحدد الحد الحركي الثابت تحت تحويلات المقياس. وسنعيد الآن التيار ونسأل: أي حد إضافي ينتج الطرف الأيمن من معادلة ماكسويل؟ \lecturetimestamp{01:09:41}}
+\end{classroomqa}
+
+الحساب الجبري ليس صعبًا، لكن ينبغي إجراؤه بدلًا من الاكتفاء بمشاهدته. فتتبع سلسلة من المؤشرات مرة واحدة لا يجعلها راسخة؛ أما إعادة إجراء السلسلة يدويًا فتفعل ذلك.
+
+\section{التيار الرباعي المحفوظ}
+
+المصدر هو التيار الرباعي
+\begin{equation}
+J^\mu=(\rho,\mathbf J).
+\end{equation}
+مركبته الزمنية هي كثافة الشحنة، ومركباته المكانية هي تدفقات الشحنة عبر نوافذ متعامدة بعضها على بعض. وبصورة مكافئة، لصندوق صغير ثابت،
+\begin{equation}
+\frac{\partial\rho}{\partial t}
++\nabla\cdot\mathbf J=0.
+\label{eq:continuity-vector-l9}
+\end{equation}
+لا يمكن أن تنقص الشحنة داخل الصندوق إلا بتدفقها عبر حدوده. وبالترميز التغايري،
+\begin{equation}
+\boxed{\partial_\mu J^\mu=0.}
+\label{eq:continuity-covariant-l9}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_18.png}
+\caption{كثافة الشحنة والتيار المكاني وتفسير الصندوق الصغير، استذكارًا قبل إدخال اقتران المصدر.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:14:45.}
+\end{figure}
+
+\section{اقتران المصدر وثبات المقياس}
+
+أبسط كمية قياسية موضعية ثابتة لورنتز، وخطية في كل من التيار والجهد، هي
+\begin{equation}
+S_{\mathrm{int}}
+=
+-\int d^4x\,J^\mu A_\mu.
+\label{eq:interaction-action}
+\end{equation}
+والإشارة الكلية اصطلاحية. وتمزح المحاضرة بأن الاختيار التاريخي لإشارة الشحنة الكهربائية يمكن أن يُعزى في نهاية المطاف إلى بنجامين فرانكلين؛ أما النقطة الفعلية فهي وجوب اتباع اصطلاح واحد متسق للإشارة في كل المواضع.
+
+للوهلة الأولى، لا يبدو أن \eqref{eq:interaction-action} ثابت تحت تحويلات المقياس. وتحت التحويل \eqref{eq:gauge-transform}،
+\begin{equation}
+\delta_\chi S_{\mathrm{int}}
+=
+-\int d^4x\,J^\mu\partial_\mu\chi.
+\label{eq:gauge-variation-interaction}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_19.png}
+\caption{فعل التآثر وتغيره تحت التحويل \(A_\mu\mapsto A_\mu+\partial_\mu\chi\).}
+\par\smallskip
+\textit{إطار المحاضرة: 01:16:45.}
+\end{figure}
+
+لرؤية الآلية بعبارات أولية، نفك الانكماش:
+\begin{equation}
+J^\mu\partial_\mu\chi
+=
+J^0\partial_0\chi
++J^1\partial_1\chi
++J^2\partial_2\chi
++J^3\partial_3\chi.
+\end{equation}
+لنفترض أن التيار محصور في مختبر كبير، أو أنه يتناقص بسرعة كافية حتى ينعدم عند الحد. نُجري التكامل بالأجزاء لكل حد. فمثلًا، للإحداثي المكاني الأول،
+\begin{align}
+-\int d^4x\,J^1\partial_1\chi
+&=
+-\int dt\,dx^2\,dx^3
+\left[J^1\chi\right]_{x^1=-\infty}^{x^1=+\infty}
+\nonumber\\
+&\quad
++\int d^4x\,\chi\,\partial_1J^1
+\nonumber\\
+&=
+\int d^4x\,\chi\,\partial_1J^1.
+\end{align}
+وتُطبّق العملية نفسها على الحد الزمني والحدين المكانيين الآخرين.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_20.png}
+\caption{توسيع حدود تغير المقياس الأربعة قبل التكامل بالأجزاء.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:19:15.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_21.png}
+\caption{مثال على التكامل بالأجزاء، حيث تُنقل المشتقة من دالة المقياس إلى التيار.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:20:45.}
+\end{figure}
+
+بجمع المركبات الأربع،
+\begin{equation}
+\delta_\chi S_{\mathrm{int}}
+=
+\int d^4x\,\chi\,\partial_\mu J^\mu.
+\label{eq:gauge-variation-continuity}
+\end{equation}
+وبالتالي،
+\begin{equation}
+\partial_\mu J^\mu=0
+\quad\Longrightarrow\quad
+\delta_\chi S_{\mathrm{int}}=0.
+\end{equation}
+وفق شروط الحدود المفترضة، يكون تآثر المصدر ثابتًا تحت تحويلات المقياس إذا وفقط إذا كان التيار محفوظًا محليًا.
+
+\begin{classroomqa}
+\audiencequestion{أيكفي أن نشترط فقط \(\nabla\cdot\mathbf J=0\)؟}
+\lecturerresponse{لا. الحدود الأربعة كلها لازمة:
+\[
+\partial_\mu J^\mu
+=
+\dot\rho+\nabla\cdot\mathbf J=0.
+\]
+الحد الأول هو تغير كثافة الشحنة في الصندوق الثابت. ويُسمح بتباعد مكاني غير صفري إذا عوّض عنه هذا التغير. \lecturetimestamp{01:22:00}}
+\end{classroomqa}
+
+\section{معادلة ماكسويل مع المصدر}
+
+كثافة لاغرانجيان الكهرومغناطيسية الكاملة هي
+\begin{equation}
+\boxed{
+\mathcal L
+=
+-\frac14F_{\mu\nu}F^{\mu\nu}
+-J^\mu A_\mu.
+}
+\label{eq:full-maxwell-lagrangian}
+\end{equation}
+لا يحتوي حد المصدر على مشتقة لـ\(A_\nu\)، لذلك لا يغيّر \eqref{eq:maxwell-canonical-derivative}، ويسهم بالمقدار
+\begin{equation}
+\frac{\partial\mathcal L}{\partial A_\nu}=-J^\nu.
+\end{equation}
+ومن ثم تعطي معادلة أويلر--لاغرانج
+\begin{equation}
+-\partial_\mu F^{\mu\nu}=-J^\nu,
+\end{equation}
+أو
+\begin{equation}
+\boxed{\partial_\mu F^{\mu\nu}=J^\nu.}
+\label{eq:sourced-maxwell-from-action}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_22.png}
+\caption{حدا الحقل الحر والمصدر مع مشتقات أويلر--لاغرانج النموذجية معروضين.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:25:00.}
+\end{figure}
+
+يؤدي افتراض تيار غير محفوظ إلى إخفاقين في آن واحد. فلن يكون فعل التآثر ثابتًا تحت تحويلات المقياس، وستكون معادلات ماكسويل مع المصدر غير متسقة. ولا يمكن للشحنة أن تختفي ببساطة من داخل منطقة من دون تدفق معاوض عبر حدودها.
+
+\section{معادلات ماكسويل تعيد لنا قانون الانحفاظ}
+
+يمكن قراءة التوافق مباشرة من معادلة المجال. فأخذ \(\partial_\nu\) للمعادلة \eqref{eq:sourced-maxwell-from-action} يعطي
+\begin{equation}
+\partial_\nu J^\nu
+=
+\partial_\nu\partial_\mu F^{\mu\nu}
+=0,
+\label{eq:antisymmetry-implies-continuity}
+\end{equation}
+لأن المشتقات متناظرة عند تبديل \(\mu\leftrightarrow\nu\)، بينما \(F^{\mu\nu}\) مضاد للتناظر.
+
+وتتحقق المحاضرة من ذلك أيضًا بصيغة المتجهات الثلاثية، ويكشف التحقق خطأً آنيًا في الإشارة. نبدأ بقانون غاوس:
+\begin{equation}
+\rho=\nabla\cdot\mathbf E.
+\end{equation}
+نشتق بالنسبة إلى الزمن:
+\begin{equation}
+\dot\rho=\nabla\cdot\dot{\mathbf E}.
+\label{eq:rho-dot-div-edot}
+\end{equation}
+ثم كُتبت مؤقتًا على اللوح المعادلة
+\begin{equation}
+\dot{\mathbf E}
+=
+-\nabla\times\mathbf B+\mathbf J.
+\label{eq:provisional-wrong-source-sign}
+\end{equation}
+ولو أخذنا تباعدها لحصلنا على
+\begin{equation}
+\dot\rho=\nabla\cdot\mathbf J,
+\end{equation}
+إذ ينعدم تباعد الدوران. وهذا يناقض
+\eqref{eq:continuity-vector-l9}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_23.png}
+\caption{معادلة اللوح المؤقتة ذات الإشارة الموجبة أمام \(\mathbf J\)، التي تعطي إشارة استمرارية خاطئة.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:27:00.}
+\end{figure}
+
+ليس التناقض خفيًا. يُعاد تتبع الحساب مباشرة، وتُذكر معادلة الاستمرارية المطلوبة، ثم يتحقق أحد الحاضرين من المعادلة ويحدد إشارة المصدر. ومعادلة المركبات المتسقة اصطلاحيًا هي
+\begin{equation}
+\boxed{
+\dot{\mathbf E}+\nabla\times\mathbf B=-\,\mathbf J,
+}
+\label{eq:corrected-source-sign}
+\end{equation}
+أو
+\begin{equation}
+\dot{\mathbf E}
+=
+-\nabla\times\mathbf B-\mathbf J.
+\end{equation}
+والآن تعطي المعادلتان \eqref{eq:rho-dot-div-edot} و\eqref{eq:corrected-source-sign}
+\begin{align}
+\dot\rho
+&=
+\nabla\cdot
+\left(-\nabla\times\mathbf B-\mathbf J\right)
+\nonumber\\
+&=
+-\nabla\cdot\mathbf J,
+\end{align}
+وهو انحفاظ الشحنة محليًا بالضبط.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_09_figure_24.png}
+\caption{إشارة المصدر المصححة ومعادلة الاستمرارية المستعادة.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:31:00.}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{أينبغي أن يكون حد التيار في الطرف الأيمن هو \(-\mathbf J\)؟}
+\lecturerresponse{نعم. وفق اصطلاح موتر المجال المستخدم في المقرر كله، يكون الجزء المكاني من \(\partial_\mu F^{\mu\nu}=J^\nu\) هو
+\(\dot{\mathbf E}+\nabla\times\mathbf B=-\mathbf J\).
+ويجعل هذا التصحيح حساب التباعد يعيد إنتاج \(\dot\rho+\nabla\cdot\mathbf J=0\)، ولا يغيّر الاشتقاق التغايري للفعل الذي سبق. \lecturetimestamp{01:30:17}}
+\end{classroomqa}
+
+\section{أي المبادئ هو الأساسي؟}
+
+\begin{classroomqa}
+\audiencequestion{هل الاستدلال دائري؟ استخدمنا حفظ الشحنة لجعل الفعل ثابتًا تحت تحويلات المقياس، ثم استخدمنا الفعل لاشتقاق معادلات ماكسويل، ومعادلات ماكسويل تستلزم حفظ الشحنة.}
+\lecturerresponse{هذه العبارات متوافقة بعضها مع بعض، وليست برهانًا دائريًا يفترض النتيجة التي يريد إثباتها. يمكن البدء بمعادلات ماكسويل المرصودة واستنباط معادلة الاستمرارية؛ وعندئذ يُعرَف الاقتران \(-J^\mu A_\mu\) بأنه اقتران ثابت تحت تحويلات المقياس. أو يمكن البدء بالموضعية وثبات لورنتز وثبات المقياس ومبدأ الفعل؛ إذ يقتضي ثبات المقياس وجود تيار محفوظ، ويعطي الفعل معادلات ماكسويل. أو يمكن اعتبار الحقيقة الفيزيائية القائلة إن الشحنة لا تختفي موضعيًا أمرًا أوليًا. وتفضي كل هذه المسارات إلى البنية نفسها. \lecturetimestamp{01:31:11}}
+\end{classroomqa}
+
+إذا سألنا عن أكثر المسارات الإنشائية اقتصادًا، فإن اجتماع الموضعية وثبات لورنتز وثبات المقياس ومبدأ لاغرانج يحدد
+\begin{equation}
+-\frac14F_{\mu\nu}F^{\mu\nu}-J^\mu A_\mu
+\end{equation}
+ومن ثم معادلة ماكسويل الحركية. والقول إن أحد عناصر هذه الثلاثية أكثر جوهرية من غيره يرجع جزئيًا إلى الذوق. المهم أن هذه العناصر متسقة بعضها مع بعض.
+
+\section{لماذا كلمة \emph{المقياس}؟}
+
+\begin{classroomqa}
+\audiencequestion{الرياضيات واضحة، لكن ما معنى كلمة
+\emph{المقياس} هنا؟}
+\lecturerresponse{التسمية مفارقة تاريخية. فقد يشير المقياس إلى قيمة صفر مختارة، كما في قياس الضغط نسبةً إلى قيمة مرجعية. وربط هيرمان فايل الفكرة في الأصل بمعيار محلي للطول؛ لكن ذلك التفسير لم يكن صحيحًا فيزيائيًا. وبقي المصطلح بعد أن رُبطت هذه الحرية على نحو صحيح بطور الدالة الموجية الكمومية. في الحساب الكلاسيكي الحالي، يؤدي تغيير \(A_\mu\) بمقدار \(\partial_\mu\chi\) إلى تغيير الصفر الوصفي من دون تغيير \(F_{\mu\nu}\). أما المعنى الكمومي الأعمق فسنؤجله. \lecturetimestamp{01:34:49}}
+\end{classroomqa}
+
+ينبغي ألا تحجب التسمية التاريخية العبارة الأساسية: إن الكمونات المرتبطة بالعلاقة \eqref{eq:gauge-transform} تصف المجال الكهرومغناطيسي نفسه. لذلك فإن حرية المقياس ازدواجية في وصف الكمون، في حين أن موتر المجال ثابت تحت تحويلات المقياس.
+
+\section{لماذا تبدو عائلتا معادلات ماكسويل غير متناظرتين؟}
+
+\begin{classroomqa}
+\audiencequestion{إذا كان المجالان الكهربائي والمغناطيسي متناظرين إلى هذا الحد، فلماذا تبدو إحدى عائلتي معادلات ماكسويل هوية بيانكي، في حين تأتي الأخرى من معادلات الحركة؟}
+\lecturerresponse{في الكهرومغناطيسية الخالية من المصادر، يمكن إدخال كمون ثنائي بحيث يتبادل المجالان دوريهما: فتصبح المعادلة التي كانت معادلة حركة هوية بيانكي، والعكس صحيح. ويأتي اللاتناظر الفيزيائي من المصادر. فالشحنات الكهربائية مرصودة، أما الأقطاب المغناطيسية الأحادية الأولية فلم تُرصد. ولو وُجد تناظر عادي تام يتبادل الشحنات الكهربائية والمغناطيسية، لتوقعنا نظائر مغناطيسية لها بأطياف مقابلة، لكننا لا نراها. ومع ذلك، قد تتضمن النظريات الأكثر تطورًا شحنات مغناطيسية أو ثنائيات كهربائية--مغناطيسية، لكن ذلك يتجاوز الاشتقاق الحالي. \lecturetimestamp{01:37:11}}
+\end{classroomqa}
+
+وهكذا، تتضمن معادلات المجال الخالي من المصادر بنيةً لتبادل الكهربائي--والمغناطيسي، في حين يختار قطاع المصادر المرصود وصفًا كهربائيًا. وهذا أكثر من مجرد اصطلاح طباعي، لكنه لا يبطل التناظر الظاهر في موجة مستوية حرة.
+
+\section{ما الذي جمعناه؟}
+
+اكتمل الآن المسار الذي سلكته المحاضرة:
+\begin{enumerate}
+\item تفرض معادلات ماكسويل أن تكون الموجة المستوية مستعرضة، وأن يكون المجالان الكهربائي والمغناطيسي متعامدين، مع علاقة التشتت
+      \(\omega=ck\).
+\item معادلات بيانكي هويات تترتب على الكمون؛ أما المعادلات المتقلصة فهي معادلات حركية.
+\item تقودنا الموضعية وثبات لورنتز إلى كثافة فعل، في حين يستبعد ثبات المقياس الحد \(A_\mu A^\mu\) ويختار مقدارًا قياسيًا مكوّنًا من \(F_{\mu\nu}\).
+\item يعطي الفعل الحر
+      \(-\tfrac14F_{\mu\nu}F^{\mu\nu}\) معادلة ماكسويل في الفراغ.
+\item يكون التآثر \(-J^\mu A_\mu\) ثابتًا تحت تحويلات المقياس إذا وفقط إذا حقق التيار معادلة الاستمرارية.
+\item يعطي الفعل مع المصادر
+      \(\partial_\mu F^{\mu\nu}=J^\nu\)، ويعيدنا انعدام الأثر الناتج عن التناظر المضاد إلى
+      \(\partial_\mu J^\mu=0\).
+\end{enumerate}
+
+هذه بنية واسعة: فقد أصبحت ميكانيكا لاغرانج ونظرية الحقول النسبية والديناميكا الكهربائية وثبات لورنتز وثبات المقياس والحفظ الموضعي للشحنة أجزاءً من حجة واحدة. والطريقة الموثوقة الوحيدة لاستيعابها هي العودة إلى المعادلات والمرور يدويًا على كل مشتقة وكل إشارة.

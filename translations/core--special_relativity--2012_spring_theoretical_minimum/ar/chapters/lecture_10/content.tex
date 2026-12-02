@@ -1,0 +1,808 @@
+\chapter{الطاقة والزخم والمجال الكهرومغناطيسي}
+
+تبدأ المحاضرة الأخيرة بتصحيح، وتنتهي بالكمية التي ستظهر في الطرف الأيمن من معادلة أينشتاين. وهذا المسار ليس استطرادًا. فلا بد أولًا من التصريح باصطلاح إشارة المجال الكهربائي، ثم التمييز بين ثلاثة معانٍ مختلفة للزخم. وبعد هذه التمهيدات وحدها يمكن فهم نظرية الحقول بوصفها ميكانيكا مألوفة لها درجة حرية واحدة عند كل نقطة في الفضاء. ثم تُستنتج الهاملتونية وكثافة الطاقة الموضعية وزخم نوثر والطاقة الكهرومغناطيسية ومتجه بوينتنغ في حجة واحدة متصلة.
+
+\section{اصطلاح يجب الالتزام به باتساق}
+
+كان من المقرر نشر الملاحظات التمهيدية للطلاب، لكن المسألة مهمة بما يكفي لحسمها شفهيًا. لاحظ بايرون وجود تناقض، لا داخل ترميز المقرر، بل بينه وبين الترميز المستخدم في معظم المراجع الأخرى. وهذا من مخاطر اشتقاق المعادلات من جديد: فقد يبتعد اصطلاح خاص متسق داخليًا عن الاصطلاح الشائع.
+
+اكتب \(\mathbf E_M\) لاصطلاح ماكسويل--فرانكلين القياسي، و\(\mathbf E_L\) للاصطلاح المستخدم في المحاضرات السابقة. وباستخدام المركبة التغايرية \(A_0\) في المقرر، تكون العلاقة
+\begin{align}
+\mathbf E_M
+  &= -\dot{\mathbf A}+\boldsymbol{\nabla}A_0,
+&
+\mathbf E_L
+  &= +\dot{\mathbf A}-\boldsymbol{\nabla}A_0
+   =-\mathbf E_M .
+\label{eq:two-electric-conventions}
+\end{align}
+وتُدخل كتب كثيرة بدلًا من ذلك الجهد القياسي
+\(\Phi=-A_0\)؛ وعندئذ تُكتب الصيغة الأولى على النحو الآتي:
+\(\mathbf E_M=-\dot{\mathbf A}-\boldsymbol{\nabla}\Phi\).
+أما المجال المغناطيسي فلا يتغير:
+\begin{equation}
+\mathbf B=\boldsymbol{\nabla}\times\mathbf A.
+\label{eq:B-from-A-opening}
+\end{equation}
+
+في الوحدات المُعقلنة حيث \(c=1\)، تكون معادلات ماكسويل--فرانكلين القياسية
+\begin{align}
+\boldsymbol{\nabla}\times\mathbf E_M&=-\dot{\mathbf B},
+&
+\boldsymbol{\nabla}\cdot\mathbf B&=0,
+\nonumber\\
+\boldsymbol{\nabla}\times\mathbf B&=\dot{\mathbf E}_M+\mathbf J_F,
+&
+\boldsymbol{\nabla}\cdot\mathbf E_M&=\rho_F .
+\label{eq:maxwell-franklin}
+\end{align}
+ويحدد اختيار بنجامين فرانكلين التاريخي إشارة الشحنة: فالإلكترون سالب وفق هذا الاصطلاح. كما يعكس اصطلاح المقرر تسميات المصادر،
+\begin{equation}
+\mathbf J_L=-\mathbf J_F,
+\qquad
+\rho_L=-\rho_F.
+\label{eq:source-convention-map}
+\end{equation}
+ومن ثم فإن التعويض بـ
+\(\mathbf E_L=-\mathbf E_M\) يعطي
+\begin{align}
+\boldsymbol{\nabla}\times\mathbf E_L&=+\dot{\mathbf B},
+&
+\boldsymbol{\nabla}\cdot\mathbf B&=0,
+\nonumber\\
+\boldsymbol{\nabla}\times\mathbf B&=-\dot{\mathbf E}_L-\mathbf J_L,
+&
+\boldsymbol{\nabla}\cdot\mathbf E_L&=\rho_L .
+\label{eq:maxwell-course-convention}
+\end{align}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_01.png}
+\caption{مقارنة كاملة على اللوح بين اصطلاحي ماكسويل--فرانكلين والمقرر.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:07:10.}
+\end{figure}
+
+لا تعتمد أي كمية قابلة للقياس على اختيار القاموس الاصطلاحي. المهم هو الاتساق، ولا سيما عند مقارنة مجال محسوب بقيمة تجريبية منشورة. والمفارقة أن مثل هذه المقارنات العددية المباشرة نادرًا ما ظهرت في عمل المحاضر نفسه، فظلت الإشارة المعكوسة من دون ملاحظة حتى نبّه إليها الطلاب. وفي الحساب الكهرومغناطيسي الآتي في هذا الفصل سنستخدم المجال القياسي
+\(\mathbf E\equiv\mathbf E_M\).
+
+\section{ثلاث كميات مختلفة تُسمى زخمًا}
+
+ينبغي الآن تفكيك معنى كلمة \emph{الزخم}. فقد يتطابق الزخم الميكانيكي والزخم القانوني وزخم نوثر في مسائل بسيطة، لكنها ليست ثلاثة أوصاف لكمية واحدة. وفي نظام عام قد تختلف قيمها العددية.
+
+\subsection{الزخم الميكانيكي}
+
+لجسم كتلته الكلية \(M\)، يكون الزخم الميكانيكي
+\begin{equation}
+\mathbf P_{\mathrm{mech}}=M\dot{\mathbf X}_{\mathrm{cm}}.
+\label{eq:mechanical-momentum}
+\end{equation}
+أما للجسيم الواحد، فـ\(\mathbf X_{\mathrm{cm}}\) ليس إلا موضعه.
+وبالنسبة إلى جسم مركب، لا بد من التنبيه إلى أن المقصود هو مركز الكتلة.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_02.png}
+\caption{تقديم الزخم الميكانيكي على أنه الكتلة مضروبة في سرعة مركز الكتلة.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:11:15.}
+\end{figure}
+
+\subsection{الزخم القانوني}
+
+لنفترض أن الميكانيكا موصوفة بالعلاقة
+\(L(q_i,\dot q_i)\). الزخم القانوني المقترن بـ\(q_i\) هو
+\begin{equation}
+p_i=\frac{\partial L}{\partial\dot q_i}.
+\label{eq:canonical-momentum}
+\end{equation}
+وفي الحالة
+\begin{equation}
+L=\frac12 m\dot{\mathbf x}^{\,2}-V(\mathbf x),
+\label{eq:simple-particle-lagrangian}
+\end{equation}
+نحصل على \(\mathbf p=m\dot{\mathbf x}\)، ولذلك يتفق الزخم القانوني والميكانيكي في هذه الحالة.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_03.png}
+\caption{عرض الزخمين الميكانيكي والقانوني إلى جانب لاغرانجيان جسيم بسيط.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:13:40.}
+\end{figure}
+
+يمثل جسيم مشحون في مجال مغناطيسي مثالًا مضادًا مفيدًا. وفق اصطلاح الإشارة المكتوب على اللوح،
+\begin{equation}
+L=\frac12m\dot{\mathbf x}^{\,2}-V(\mathbf x)
+  -e\,\dot{\mathbf x}\cdot\mathbf A(\mathbf x),
+\label{eq:magnetic-particle-lagrangian}
+\end{equation}
+ومن ثم
+\begin{equation}
+p_i=m\dot x_i-eA_i.
+\label{eq:magnetic-canonical-shift}
+\end{equation}
+إن تغيير اصطلاح الشحنة أو حد التفاعل يغيّر الإشارة المعروضة، لكن الدرس يبقى كما هو: يتضمن الزخم القانوني مساهمة من الجهد المتجهي، ولا يساوي ببساطة \(m\dot x_i\).
+تستخدم معادلات هاملتون المتغير القانوني. ويمكن لاحقًا نقل الحد المعتمد على المجال إلى الطرف الآخر من المعادلة والحصول على تسارع يشبه صيغة نيوتن، لكن إعادة الترتيب هذه لا تغير التعريف.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_04.png}
+\caption{يزيح حد الجهد المتجهي الزخم القانوني عن الزخم الميكانيكي.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:15:50.}
+\end{figure}
+
+\subsection{زخم نوثر}
+
+الزخم الثالث هو الشحنة المحفوظة المرتبطة بثبات الانتقال المكاني. فإذا كان لدينا تناظر متناهي الصغر
+\begin{equation}
+q_i\longrightarrow q_i+\delta q_i
+\end{equation}
+يُبقي لاغرانجيان ثابتًا، فإن مبرهنة نوثر تعطي، مع مراعاة تطبيع المعامل متناهي الصغر،
+\begin{equation}
+Q=\sum_i p_i\,\delta q_i.
+\label{eq:noether-charge-mechanics}
+\end{equation}
+والكميات \(p_i\) الواردة هنا هي زخمات قانونية. إذا كان التناظر انتقالًا منتظمًا وصادف أن الزخم القانوني يساوي الزخم الميكانيكي، فإن \(Q\) يختزل إلى الزخم الكلي المألوف. أما في نظام أقل بساطة، فيجب إثبات هذا التطابق لا افتراضه.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_05.png}
+\caption{تجميع شحنة نوثر من الزخمات القانونية والتغيرات متناهية الصغر للإحداثيات.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:19:00.}
+\end{figure}
+
+\section{الطاقة بوصفها الهاملتونية}
+
+تؤدي الانتقالات المكانية إلى الزخم، وتؤدي الانتقالات الزمنية إلى الطاقة. إذا لم يعتمد لاغرانجيان صراحةً على الزمن، فإن الهاملتونية
+\begin{equation}
+H=\sum_i p_i\dot q_i-L
+\label{eq:hamiltonian-definition}
+\end{equation}
+تكون محفوظة. وهذه هي تحويل ليجاندر للاغرانجيان، وليست قاعدة لتغيير الإشارات بمجرد النظر.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_06.png}
+\caption{كتابة الهاملتونية بوصفها تحويل ليجاندر للاغرانجيان العام.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:22:55.}
+\end{figure}
+
+في مثال الجسيم الواحد،
+\begin{align}
+p&=m\dot x,
+\nonumber\\
+H&=p\dot x-L\\
+&=m\dot x^2
+  -\left(\frac12m\dot x^2-V(x)\right)\\
+&=\frac12m\dot x^2+V(x).
+\label{eq:particle-hamiltonian}
+\end{align}
+وهكذا يكون لاغرانجيان الطاقة الحركية ناقص طاقة الوضع، في حين تكون الهاملتونية الطاقة الحركية زائد طاقة الوضع.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_07.png}
+\caption{حساب الجسيم الذي يبيّن كيف تُستنتج \(H=T+V\) من \(H=p\dot x-L\).}
+\par\smallskip
+\textit{إطار المحاضرة: 00:24:20.}
+\end{figure}
+
+عندما يكون كل اعتماد على السرعة حدًا حركيًا تربيعيًا موجبًا بالصيغة المألوفة، ولا يحتوي الجزء المتبقي على سرعات، يمكن استنتاج الهاملتونية مباشرةً بعكس إشارة الجزء الخالي من السرعة. وسنستخدم هذا الاختصار مرارًا. ولا يكون آمنًا إلا لأن تحويل ليجاندر يأخذ هذه الصورة البسيطة في الأمثلة التي نتناولها.
+
+\section{الحقل نظام ميكانيكي له عدد متصل من الإحداثيات}
+
+لإظهار البنية الميكانيكية لنظرية الحقول، اختر إطارًا عطاليًا واحدًا، وتوقف مؤقتًا عن الإصرار على أن تُظهر كل سطر التغاير اللورنتزي صراحةً. للميكانيكا الكلاسيكية محور زمني وإحداثيات \(q_i(t)\). أما الحقل القياسي فله محور زمني وإحداثيات \(\phi(\mathbf x,t)\). وما كان تسمية متقطعة \(i\) أصبح ببساطة تسمية متصلة \(\mathbf x\):
+\begin{equation}
+q_i(t)\quad\longrightarrow\quad\phi(\mathbf x,t).
+\label{eq:discrete-to-field}
+\end{equation}
+فقيمة الحقل عند كل نقطة مكانية تمثل درجة حرية واحدة. وهنا تدل \(\mathbf x\) على درجة الحرية المقصودة؛ وليست هي نفسها الإحداثي المعمم.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_08.png}
+\caption{شبكة مكانية تُظهر قيمة الحقل عند كل نقطة بوصفها درجة حرية ميكانيكية مستقلة.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:30:15.}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{لماذا لا نكتب الحقل منذ البداية على الصورة
+\(\phi(\mathbf x,t)\)؟}
+\lecturerresponse{هذا هو الترميز الكامل. أما الرمز المؤقت \(\phi(\mathbf x)\) فيحذف وسيطة الزمن المشتركة، تمامًا كما نكتب أحيانًا \(q_i\) مع تذكر أن كل \(q_i\) يعتمد على الزمن. وتخبرنا التسمية \(i\)، أو الآن \(\mathbf x\)، بدرجة الحرية موضع النقاش. \lecturetimestamp{00:32:43}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل قيم الحقل عند النقاط المتجاورة إحداثيات مستقلة فعلًا؟ وما الذي يفرض الاستمرارية؟}
+\lecturerresponse{إنها إحداثيات قانونية مستقلة. ولا تُفرض النعومة بدمج القيم المتجاورة؛ بل تُحدَّد ديناميكيًا. تحتوي الهاملتونية على حد موجب لطاقة التدرج، ولذلك فإن قفزة ثابتة عبر مسافة تتناقص بلا حد تكلّف طاقة متزايدة بلا حد. ومن ثم تكون التهيئات ذات الطاقة المنتهية ملساء في حد المتصل. \lecturetimestamp{00:33:09}}
+\end{classroomqa}
+
+تُظهر المشتقة المكانية بوضوح الاقتران بين درجات الحرية المتجاورة. على شبكة تباعدها \(\epsilon\)،
+\begin{equation}
+\partial_x\phi(x,t)
+  =\lim_{\epsilon\to0}
+   \frac{\phi(x+\epsilon,t)-\phi(x,t)}{\epsilon}.
+\label{eq:field-finite-difference}
+\end{equation}
+تعتمد هذه المشتقة على إحداثيين متجاورين، لكنها لا تتضمن سرعة معممة. وفي القياس الميكانيكي، تنتمي إلى اعتماد لاغرانجيان على الإحداثيات، لا إلى اعتماده على \(\dot q_i\).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_09.png}
+\caption{إعادة بناء المشتقة المكانية بوصفها فرقًا بين قيم الحقل المتجاورة على الشبكة.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:31:40.}
+\end{figure}
+
+يمكن الآن كتابة الفعل بصيغة ميكانيكية صريحة:
+\begin{align}
+S&=\int dt\,L,
+\nonumber\\
+L&=\int d^3x\,
+\mathcal L\!\left(
+\phi,\dot\phi,\boldsymbol{\nabla}\phi
+\right),
+\nonumber\\
+S&=\int dt\,d^3x\,
+\mathcal L\!\left(
+\phi,\dot\phi,\boldsymbol{\nabla}\phi
+\right).
+\label{eq:field-action-split}
+\end{align}
+الحرف اللاتيني المزخرف \(\mathcal L\) هو كثافة لاغرانجيان؛ وتكاملها على الفضاء يعطي لاغرانجيانًا عاديًا يُكامل على الزمن. وفي النظرية الموضعية لا تقترن كل نقطة إلا عبر الحقول ومشتقاتها عند تلك النقطة. إن فصل الزمن عن الفضاء يحجب التغاير اللورنتزي مؤقتًا، لكنه يوضح البنية الميكانيكية.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_10.png}
+\caption{فصل فعل الحقل إلى تكامل زمني وتكامل مكاني لكثافة لاغرانجيان.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:36:40.}
+\end{figure}
+
+\section{الزخم القانوني للحقل وكثافة الهاملتونية}
+
+سرعة إحداثي الحقل هي \(\dot\phi(\mathbf x,t)\): أي معدل تغير الحقل زمنيًا عند نقطة ثابتة. وهي لا تعني انتقالًا من نقطة مكانية إلى أخرى. ولذلك يكون الزخم القانوني المقترن بالحقل حقلًا بحد ذاته،
+\begin{equation}
+\Pi(\mathbf x,t)
+ =\frac{\partial\mathcal L}{\partial\dot\phi(\mathbf x,t)}.
+\label{eq:field-canonical-momentum}
+\end{equation}
+ولعدة حقول \(\phi_a\)، يوجد حقل زخم \(\Pi_a\) لكل واحد منها.
+
+يصبح المجموع المتقطع في تحويل ليجاندر تكاملًا مكانيًا:
+\begin{align}
+H
+ &=\int d^3x\,
+   \left[\Pi\dot\phi-\mathcal L\right]
+  =\int d^3x\,\mathcal H,
+\nonumber\\
+\mathcal H
+ &=\Pi\dot\phi-\mathcal L .
+\label{eq:field-hamiltonian-density}
+\end{align}
+والكمية الموجودة داخل التكامل هي كثافة الطاقة.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_11.png}
+\caption{تحويل ليجاندر للحقل وتفسيره على أنه تكامل لكثافة الطاقة الموضعية.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:42:40.}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{لماذا يمكن استبدال مشتقة لاغرانجيان الكلي بالنسبة إلى \(\dot\phi\) عند نقطة ما بمشتقة الكثافة الموضعية هناك؟}
+\lecturerresponse{تخيّل التكامل المكاني بوصفه مجموعًا متصلًا. ووفق افتراض الموضعية المستخدم هنا، لا تظهر السرعة \(\dot\phi(\mathbf x)\) إلا في الحد الخاص بتلك النقطة نفسها. والاشتقاق بالنسبة إلى تلك السرعة بعينها يزيل سائر الحدود. قد تقرن المشتقات المكانية قيم الحقل المتجاورة، لكنها لا تُدخل مشتقات زمنية عند النقاط المجاورة في هذه النظرية. \lecturetimestamp{00:51:56}}
+\end{classroomqa}
+
+\subsection{الحقل القياسي}
+
+في بعد مكاني واحد، لنأخذ
+\begin{equation}
+\mathcal L
+ =\frac12\dot\phi^2
+  -\frac12(\partial_x\phi)^2
+  -V(\phi).
+\label{eq:scalar-field-lagrangian}
+\end{equation}
+وهذا عرض غير تغايري للكمية القياسية اللورنتزية التي استُخدمت سابقًا: فإشارة الطرح النسبية بين المشتقتين الزمنية والمكانية ناتجة من متريّة مينكوفسكي. والزخم القانوني هو
+\begin{equation}
+\Pi=\dot\phi,
+\label{eq:scalar-pi}
+\end{equation}
+وتصبح الهاملتونية
+\begin{equation}
+H=\int dx\,
+\left[
+\frac12\dot\phi^2
++\frac12(\partial_x\phi)^2
++V(\phi)
+\right].
+\label{eq:scalar-field-hamiltonian}
+\end{equation}
+أُطلق مؤقتًا على الجهد في أثناء الحساب الرمز \(V(x)\)؛ فصحح الطلاب ذلك إلى \(V(\phi)\). ويمكن أن يعتمد على الموضع بصورة غير مباشرة عبر الحقل، لكنه في النظرية الثابتة تحت الانتقال لا يعتمد اعتمادًا خارجيًا مفروضًا على \(x\).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_12.png}
+\caption{كثافة لاغرانجيان الحقل القياسي والزخم المقترن والهاملتونية الموجبة مجتمعة على لوح واحد.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:47:05.}
+\end{figure}
+
+يقوم الجزء كله الذي يخلو من المشتقات الزمنية بدور طاقة الوضع. ويشمل ذلك كلًا من \(V(\phi)\) وطاقة التدرج \(\frac12(\partial_x\phi)^2\). ويمكن أن تكون إشارة لاغرانجيان موجبة أو سالبة؛ أما الطاقة المستقرة فينبغي أن تكون محدودة من الأسفل.
+
+\begin{classroomqa}
+\audiencequestion{هل يجوز أن يكون الجهد \(V(\phi)\) سالبًا؟}
+\lecturerresponse{نعم. إذا كان له حد أدنى منتهٍ، أمكن إضافة ثابت بحيث يصبح حده الأدنى صفرًا، من دون تغيير معادلة الحقل الكلاسيكية. أما الجهد غير المحدود من الأسفل فيصف عدم استقرار: إذ يمكن للحقل أن يخفض طاقته بلا حد. والفراغ المستقر حقل ثابت يقع عند حد أدنى للجهد بعد إزاحته.
+\lecturetimestamp{00:49:03}}
+\end{classroomqa}
+
+أصبح بالإمكان الآن الإجابة كميًا عن سؤال الاستمرارية السابق. فقفزة مقدارها \(\Delta\phi\) عبر تباعد الشبكة \(\epsilon\) تسهم بمقدار
+\begin{equation}
+\frac12(\partial_x\phi)^2
+\sim\frac12\left(\frac{\Delta\phi}{\epsilon}\right)^2.
+\label{eq:gradient-cost}
+\end{equation}
+وعندما \(\epsilon\to0\)، تعطي القفزة الثابتة كثافة طاقة كبيرة بلا حد. لذلك تكبح الطاقة المنتهية التهيئات شديدة التعرج.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_13.png}
+\caption{الإبقاء على صيغة طاقة الحقل القياسي فيما يقارن الرسم على اللوح بين حقل أملس وتغير حاد.}
+\par\smallskip
+\textit{إطار المحاضرة: 00:54:20.}
+\end{figure}
+
+\section{الطاقة الموضعية ومعنى \texorpdfstring{\(T^{00}\)}{T00}}
+
+تُعطى كثافة الطاقة اسمًا موجزًا:
+\begin{equation}
+T^{00}=\mathcal H=\Pi\dot\phi-\mathcal L.
+\label{eq:T00-definition}
+\end{equation}
+ويمثل الصفران السفليان عبارتين منفصلتين. فالطاقة هي المركبة الزمنية \(P^0\) لمتجه الطاقة--الزخم رباعي الأبعاد، والكثافة هي المركبة الزمنية لتيار محفوظ. لذلك فإن \(T^{00}\) هي كثافة المركبة الزمنية للزخم رباعي الأبعاد.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_14.png}
+\caption{كتابة طاقة الحقل موضعيًا والتعرّف عليها بوصفها \(T^{00}\).}
+\par\smallskip
+\textit{إطار المحاضرة: 01:00:00.}
+\end{figure}
+
+الحفظ في نظرية نسبية موضعية لا يقتصر على القول إن عددًا كليًا واحدًا لا يتغير. فلا يمكن للطاقة أن تختفي في المختبر ثم تعاود الظهور عند ألفا قنطورس. ويجب تفسير أي تغير داخل منطقة ما بتدفق يعبر حدودها. وفي الصيغة الموضعية،
+\begin{equation}
+\partial_\mu T^{\mu\nu}=0,
+\label{eq:stress-energy-continuity}
+\end{equation}
+وهكذا يدل المؤشر الأول على الكثافة أو اتجاه التدفق، بينما يدل الثاني على المركبة \(P^\nu\) التي يجري نقلها.
+
+\begin{classroomqa}
+\audiencequestion{هل يعني وصف \(T^{00}\) بأنها كثافة أن الطاقة الكلية تُحسب بتكاملها؟}
+\lecturerresponse{بالضبط:
+\(E=P^0=\int d^3x\,T^{00}\). فالكثافة الموضعية هي المُكامل في تحويل ليجاندر للحقل. ويُوازَن تغيرها عند موضع ما بتيار للطاقة يعبر المواضع المجاورة. \lecturetimestamp{00:59:06}}
+\end{classroomqa}
+
+\section{كثافة الزخم الناشئة من الانتقالات المكانية}
+
+عُد إلى صيغة نوثر، واستبدل الآن المجموع المتقطع بتكامل مكاني. عند إجراء انتقال صغير في الاتجاه \(m\)، يتغير الحقل وفق
+\begin{equation}
+\delta\phi
+  =\phi(\mathbf x)-\phi(\mathbf x-\boldsymbol{\epsilon})
+  =\epsilon^m\partial_m\phi+O(\epsilon^2),
+\label{eq:translated-field-change}
+\end{equation}
+وذلك وفق الاصطلاح السلبي المستخدم على اللوح. ويؤدي عكس الانتقالات الفعالة والسلبية إلى عكس الإشارة الكلية؛ إذ يتحدد مولّد التناظر الفيزيائي بمجرد اختيار هذا الاصطلاح. وبعد إخراج العامل \(\epsilon^m\)، يأخذ زخم نوثر الصورة
+\begin{equation}
+P_m\ \propto\ \int d^3x\,\Pi\,\partial_m\phi.
+\label{eq:scalar-noether-momentum}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_15.png}
+\caption{توزيع الحقل بعد نقله والمشتقة التي تقيس تغيره متناهي الصغر.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:04:20.}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{لماذا لم يُبقَ الانتقال متناهي الصغر \(\epsilon\) في صيغة الزخم؟}
+\lecturerresponse{تُستخرج شحنة نوثر أولًا متناسبةً مع \(\epsilon\). ويُعرَّف الزخم بأنه معامل الانتقال الاعتباطي هذا، ولذلك يُختزل العامل \(\epsilon\). إن ضرب كمية محفوظة بثابت لا يؤثر في حفظها، لكن استخراج المعامل يعطي التطبيع المعياري.
+\lecturetimestamp{01:04:45}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يتحول مقدار الانتقال إلى \(dx\) في التكامل المتصل؟}
+\lecturerresponse{ينشأ المقداران من حدّين مختلفين. فمقياس التكامل \(dx\) ينتج من استبدال المجموع على درجات الحرية الموسومة مكانيًا بتكامل. أما معامل الانتقال \(\epsilon\) فيصف عملية التناظر ويُخرَج من شحنة نوثر المرتبطة بها. كلا المقدارين متناهٍ في الصغر في الاستدلال الوسيط، لكن لكل منهما دور مختلف.
+\lecturetimestamp{01:05:16}}
+\end{classroomqa}
+
+وفق ترميز المحاضرة، تكون كثافة المركبة \(m\) للزخم
+\begin{equation}
+T^{0m}=\Pi\,\partial_m\phi,
+\label{eq:scalar-momentum-density}
+\end{equation}
+مع أخذ اصطلاح إشارة الانتقال في الحسبان. وفي النظرية القياسية \(\Pi=\dot\phi\)، ولذلك تتناسب هذه الكثافة مع
+\(\dot\phi\,\partial_m\phi\).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_16.png}
+\caption{كثافة زخم نوثر \(T^{0m}=\Pi\,\partial_m\phi\) على اللوح.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:07:10.}
+\end{figure}
+
+هذا زخم تحمله موجة بالمعنى الحرفي. ولا ينطبق ثبات الانتقال إلا عند نقل كل شيء: الحقول والجسيمات والمصادر والأجهزة. فامتصاص لوح معلّق بحرية نبضة ضوئية يكسب اللوح ارتدادًا. ويكون هذا الأثر ضئيلًا في الضوء العادي، لكن ليزرًا قويًا بما يكفي يستطيع نقل زخم يضغط هدفًا صغيرًا. والكمية الكلية المحفوظة تخص الجسيمات والحقول معًا.
+
+\subsection{ما الذي يحل محل معادلة نيوتن؟}
+
+معادلة أويلر--لاغرانج للحقل، المستنتجة من المعادلة ~\eqref{eq:scalar-field-lagrangian}، هي
+\begin{equation}
+\ddot\phi-\nabla^2\phi=-\frac{dV}{d\phi}.
+\label{eq:scalar-equation-of-motion}
+\end{equation}
+وهي النظير في نظرية الحقول لقانون نيوتن.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_17.png}
+\caption{عرض معادلة الحقل القياسي إلى جانب هاملتونيته وكثافة زخمه.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:12:55.}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{ما الذي يقابل قانون نيوتن في الحقل؟}
+\lecturerresponse{تؤدي معادلة أويلر--لاغرانج للحقل هذا الدور. وهي هنا معادلة موجية ذات حد القوة \(-V'(\phi)\). ويؤدي دور \(m\ddot x=-V'(x)\) المقدار
+\(\ddot\phi-\nabla^2\phi=-V'(\phi)\).
+\lecturetimestamp{01:11:48}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{كيف نعرف أن لاغرانجيان حقل مقترحًا صحيح؟ وهل يلزم أن نعرف معادلة الحقل مسبقًا؟}
+\lecturerresponse{يمكن السير في أي من الاتجاهين. تاريخيًا، يمكن استنتاج المعادلات من التجربة ثم البحث عن فعل، كما حدث مع نيوتن وماكسويل. أما في النظرية الحديثة، فكثيرًا ما نبدأ بمحتوى الحقل والموضعية والتناظر ومجموعة صغيرة من الحدود المقبولة، ثم نشتق المعادلات ونختبر تنبؤاتها. وقد يصف الحقل القياسي المعروض حقلًا أساسيًا، لكن يمكنه بالقدر نفسه أن يصف الإزاحة المستعرضة لحبل يُشتق فعله المتصل من جسيماته المكوِّنة. \lecturetimestamp{01:12:55}}
+\end{classroomqa}
+
+\section{المجال الكهرومغناطيسي في مقياس العيار الزمني}
+
+تنتمي المركبتان اللتان توصلنا إليهما بالفعل، \(T^{00}\) و\(T^{0m}\)، إلى موتر الطاقة--الزخم. أما مركباته المتبقية فتصف تدفقي الطاقة والزخم. وسيكون هذا الموتر مصدرًا للجاذبية لاحقًا، لكن الكهرومغناطيسية تقدم المثال المباشر.
+
+الإحداثي الكهرومغناطيسي الأساسي هو الجهد الرباعي \(A_\mu\). وتتيح حرية العيار إجراء التحويل
+\begin{equation}
+A_\mu\longrightarrow A'_\mu=A_\mu+\partial_\mu S
+\label{eq:gauge-transformation-lecture10}
+\end{equation}
+من دون تغيير \(F_{\mu\nu}\). اختر \(S\) بحيث يحقق
+\begin{equation}
+\partial_tS=-A_0.
+\label{eq:temporal-gauge-choice}
+\end{equation}
+فعلى سبيل المثال، يمكن تكامل \(A_0\) زمنيًا عند كل نقطة مكانية ثابتة. وعندئذ تنعدم المركبة الزمنية بعد التحويل:
+\begin{equation}
+A'_0=A_0+\partial_tS=0.
+\label{eq:temporal-gauge}
+\end{equation}
+وهذا هو مقياس العيار الزمني. وهو يحذف \(A_0\) من قائمة الإحداثيات الديناميكية، مع بقاء قانون غاوس قيدًا، وبقاء حرية عيار متبقية مستقلة عن الزمن.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_18.png}
+\caption{استخدام حرية العيار لاختيار \(A_0=0\) عبر حل \(\partial_tS=-A_0\).}
+\par\smallskip
+\textit{إطار المحاضرة: 01:20:15.}
+\end{figure}
+
+من الآن فصاعدًا، ليرمز \(\mathbf E\) إلى مجال ماكسويل القياسي. قبل تثبيت العيار،
+\begin{equation}
+E_m=-\partial_tA_m+\partial_mA_0,
+\qquad
+\mathbf B=\boldsymbol{\nabla}\times\mathbf A.
+\label{eq:E-B-general-potential}
+\end{equation}
+وفي مقياس العيار الزمني تختزل هذه العلاقات إلى
+\begin{equation}
+\mathbf E=-\dot{\mathbf A},
+\qquad
+\mathbf B=\boldsymbol{\nabla}\times\mathbf A.
+\label{eq:E-B-temporal-gauge}
+\end{equation}
+تعطي مشتقات \(\mathbf A\) الزمنية المجال الكهربائي، فيما تعطي مشتقاته المكانية المجال المغناطيسي.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_19.png}
+\caption{المجالان الكهربائي والمغناطيسي في مقياس العيار الزمني:
+\(\mathbf E=-\dot{\mathbf A}\) و
+\(\mathbf B=\nabla\times\mathbf A\).}
+\par\smallskip
+\textit{إطار المحاضرة: 01:23:50.}
+\end{figure}
+
+\section{الزخم القانوني والطاقة الكهرومغناطيسيان}
+
+كثافة لاغرانجيان ماكسويل الحر هي
+\begin{equation}
+\mathcal L_{\mathrm{EM}}
+ =-\frac14F_{\mu\nu}F^{\mu\nu}
+ =\frac12\left(\mathbf E^2-\mathbf B^2\right).
+\label{eq:maxwell-lagrangian-energy-lecture}
+\end{equation}
+وفي مقياس العيار الزمني،
+\begin{equation}
+\mathcal L_{\mathrm{EM}}
+ =\frac12\dot{\mathbf A}^{\,2}
+  -\frac12(\boldsymbol{\nabla}\times\mathbf A)^2.
+\label{eq:maxwell-lagrangian-temporal}
+\end{equation}
+وهي تأخذ تمامًا نمط الحقل القياسي: مربعات المشتقات الزمنية ناقص مربعات المشتقات المكانية.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_20.png}
+\caption{إعادة كتابة لاغرانجيان ماكسويل على هيئة لاغرانجيان ميكانيكي حقلي للمركبات المكانية من \(\mathbf A\).}
+\par\smallskip
+\textit{إطار المحاضرة: 01:28:10.}
+\end{figure}
+
+لكل مركبة \(A_m\) زخم قانوني،
+\begin{equation}
+\Pi_m
+ =\frac{\partial\mathcal L_{\mathrm{EM}}}
+        {\partial\dot A_m}
+ =\dot A_m
+ =-E_m.
+\label{eq:em-canonical-momentum}
+\end{equation}
+وهذا مثال ملموس على أهمية الاصطلاح. فوفق اصطلاح المجال الكهربائي المعاكس المستخدم سابقًا، ستتغير الإشارة النهائية المعروضة، مع أن الاشتقاق القانوني نفسه لن يتغير.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_21.png}
+\caption{حقول الزخم القانوني الثلاثة المقترنة بـ\(A_x,A_y,A_z\)، يساوي كل منها المشتقة الزمنية المناظرة، ومن ثم يساوي سالب المجال الكهربائي القياسي.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:30:20.}
+\end{figure}
+
+أصبح اختصار الهاملتونية مبررًا الآن: نعكس إشارة الحد الخالي من المشتقات الزمنية. وتكون كثافة الطاقة الكهرومغناطيسية
+\begin{equation}
+T^{00}_{\mathrm{EM}}
+ =\mathcal H_{\mathrm{EM}}
+ =\frac12\left(\mathbf E^2+\mathbf B^2\right),
+\label{eq:em-energy-density}
+\end{equation}
+وتكون
+\begin{equation}
+H_{\mathrm{EM}}
+ =\int d^3x\,
+\frac12\left(\mathbf E^2+\mathbf B^2\right).
+\label{eq:em-total-energy}
+\end{equation}
+وعلى خلاف كثافة لاغرانجيان، فإن كثافة الطاقة غير سالبة.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_22.png}
+\caption{كثافة الهاملتونية الكهرومغناطيسية الموجبة \(\frac12(\mathbf E^2+\mathbf B^2)\).}
+\par\smallskip
+\textit{إطار المحاضرة: 01:32:00.}
+\end{figure}
+
+في موجة مستوية في الفراغ، \(\mathbf E\perp\mathbf B\)، يكون المجالان متوافقين في الطور، وتتساوى مقاديرهما في وحدات \(c=1\). ومن ثم يتقاسم الإسهامان الكهربائي والمغناطيسي طاقة الموجة بالتساوي:
+\begin{equation}
+u_E=\frac12\mathbf E^2,
+\qquad
+u_B=\frac12\mathbf B^2,
+\qquad
+u_E=u_B.
+\label{eq:plane-wave-energy-halves}
+\end{equation}
+
+\section{اشتقاق الزخم الكهرومغناطيسي}
+
+ينبغي الآن جمع صيغة انتقال نوثر على الحقول الثلاثة \(A_m\). وباختيار إشارة الانتقال بحيث يشير الزخم الفيزيائي في اتجاه انتشار الموجة، تكون المركبة \(n\) هي
+\begin{equation}
+P_n
+ =\int d^3x\,E_m\,\partial_nA_m,
+\label{eq:em-canonical-noether-momentum}
+\end{equation}
+حيث يُجمع على \(m\). وتتوقف المحاضرة عمدًا عند الإشارة: فهي تعتمد على اختيارات المجال الكهربائي والانتقال الفعال أو السلبي السابقة. وستحدد النتيجة الفيزيائية الثابتة تحت تحويلات العيار الإشارة المناسبة.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_23.png}
+\caption{تعميم صيغة نوثر للحقل القياسي على المركبات الثلاث للجهد المتجهي.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:36:40.}
+\end{figure}
+
+ما زال المكامل يتضمن جهد العيار، لا الحقول الفيزيائية وحدها. أضف واطرح \(E_m\partial_mA_n\):
+\begin{align}
+E_m\partial_nA_m
+ &=
+ E_m\left(\partial_nA_m-\partial_mA_n\right)
+ +E_m\partial_mA_n.
+\label{eq:add-subtract-em-momentum}
+\end{align}
+الحد الأول هو مركبة من حاصل الضرب الاتجاهي،
+\begin{equation}
+E_m\left(\partial_nA_m-\partial_mA_n\right)
+  =(\mathbf E\times\mathbf B)_n.
+\label{eq:cross-product-component}
+\end{equation}
+أما الحد الثاني فيُكامل بالأجزاء:
+\begin{align}
+\int d^3x\,E_m\partial_mA_n
+ &=
+\int_{\partial V}d\Sigma_m\,E_mA_n
+-\int d^3x\,A_n\partial_mE_m.
+\label{eq:em-momentum-integration-parts}
+\end{align}
+إذا تناقصت الحقول على نحو يجعل حد السطح منعدمًا، وكانت المنطقة خالية من المصادر بحيث
+\(\boldsymbol{\nabla}\cdot\mathbf E=0\)، فلا يسهم الحد الثاني بشيء.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_24.png}
+\caption{الحد المضاف الذي نُقل بالتكامل بالأجزاء إلى \(\nabla\cdot\mathbf E\).}
+\par\smallskip
+\textit{إطار المحاضرة: 01:40:00.}
+\end{figure}
+
+إذن يكون زخم الحقل الكلي
+\begin{equation}
+\mathbf P_{\mathrm{EM}}
+ =\int d^3x\,\mathbf E\times\mathbf B,
+\qquad
+\mathbf g_{\mathrm{EM}}
+ =\mathbf E\times\mathbf B,
+\label{eq:em-momentum-density}
+\end{equation}
+بوحدات المحاضرة. والمتجه \(\mathbf g_{\mathrm{EM}}\) هو كثافة الزخم الكهرومغناطيسي.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_25.png}
+\caption{اختزال التعبير المعتمد على جهد العيار إلى الزخم الثابت تحت تحويلات العيار \(\int d^3x\,\mathbf E\times\mathbf B\).}
+\par\smallskip
+\textit{إطار المحاضرة: 01:41:10.}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{أين استُخدم الشرط \(\boldsymbol{\nabla}\cdot\mathbf E=0\)، وماذا يحدث إذا وُجدت شحنات؟}
+\lecturerresponse{إنه يزيل حد الحجم بعد التكامل بالأجزاء، ولذلك ينطبق الاشتقاق المعروض الذي يقتصر على الحقل على موجة كهرومغناطيسية حرة. وعند وجود شحنة، لا ينعدم هذا الحد، ويجب إدراج زخم المادة المشحونة. إن ثبات الانتقال وحفظ الزخم يخصان منظومة المادة--والحقل كاملة. \lecturetimestamp{01:41:55}}
+\end{classroomqa}
+
+\subsection{اتجاه زخم الموجة}
+
+في موجة مستوية، تشكل \(\mathbf E\) و\(\mathbf B\) واتجاه الانتشار ثلاثية يمينية. وبعد نصف طول موجي، ينعكس كل من \(\mathbf E\) و\(\mathbf B\):
+\begin{equation}
+(-\mathbf E)\times(-\mathbf B)
+ =\mathbf E\times\mathbf B.
+\label{eq:poynting-sign-reversal}
+\end{equation}
+لذلك تشير كثافة الزخم طوال الاهتزاز إلى اتجاه ثابت واحد، هو اتجاه انتشار الموجة.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_26.png}
+\caption{هندسة الموجة المستوية: ينعكس المجالان الكهربائي والمغناطيسي معًا، فيما يظل حاصل ضربهما الاتجاهي في اتجاه محور الانتشار.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:43:10.}
+\end{figure}
+
+لهذا يكون ضغط الضوء حقيقيًا. فالامتصاص ينقل زخم المجال إلى المادة؛ أما الانعكاس فيعكس زخم الضوء، ويمكنه أن ينقل إلى العاكس ضعف المركبة العمودية.
+
+\section{حيث يلتقي الكمون بالحقول القابلة للرصد}
+
+في ختام المحاضرة، يسأل الحاضرون عن أوجه الصلة بين \(A_\mu\) والحقول القابلة للرصد. وهي تحديدًا
+\begin{align}
+E_n&=-\partial_tA_n+\partial_nA_0,
+\nonumber\\
+B_n&=\epsilon_{nmk}\partial_mA_k.
+\label{eq:potential-field-contact}
+\end{align}
+يثبت مقياس العيار الزمني \(A_0\) عند الصفر، لكنه لا يغيّر الحقول الفيزيائية.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_27.png}
+\caption{العلاقة العامة للمجال الكهربائي، بعد إعادتها عقب حسابات مقياس العيار الزمني، مع لاغرانجيان قياسي تغايري مستذكَر أسفلها.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:45:40.}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{أين بالضبط يلتقي الكمون المتجهي بالحقول الكهربائية والمغناطيسية؟}
+\lecturerresponse{يتألف المجال الكهربائي من المشتقة الزمنية للكمون المكاني والمشتقة المكانية لـ \(A_0\)؛ أما المجال المغناطيسي فهو دوّار الكمون المكاني. وفي مقياس العيار الزمني، تصبح العلاقتان ببساطة
+\(\mathbf E=-\dot{\mathbf A}\) و
+\(\mathbf B=\nabla\times\mathbf A\).
+\lecturetimestamp{01:44:15}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل الكمون أَساسيّ أكثر من \(\mathbf E\) و\(\mathbf B\)؟}
+\lecturerresponse{تُصاغ الفعلية ومبدأ العيار بأكثر صورة طبيعية باستخدام \(A_\mu\)، وهذا ما يجعل الكمون أساسيًا من الناحية البنيوية. ومع ذلك، فإن \(A_\mu\) ليس وحيدًا: فالكمونات المرتبطة بتحويل عياري تمثّل الفيزياء نفسها، والحقول المحلية ثابتة عياريًا. ولا تعارض بين العبارتين؛ إذ ليس من الضروري أن تكون المتغيرات الأساسية قابلة للرصد مباشرةً. \lecturetimestamp{01:46:36}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يستطيع كمون العيار نفسه أن يؤثر بقوة؟}
+\lecturerresponse{لا يمكن لممثل يعتمد على العيار أن يُحدث قوة قابلة للقياس تعتمد على العيار. تقترن المادة المشحونة بالكمون عبر الفعلية، لكن يمكن كتابة قوة لورنتز الكلاسيكية بالكامل بدلالة المجالين الكهربائي والمغناطيسي الثابتين عياريًا.
+\lecturetimestamp{01:47:49}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{إذا كان المجالان الكهربائي والمغناطيسي متعامدين وثابتين، فهل يلزم أن يكون زخمهما صفرًا؟}
+\lecturerresponse{ليس بالضرورة إذا نظرنا إلى المجال وحده:
+\(\mathbf E\times\mathbf B\) قد لا يساوي صفرًا حتى عندما لا يتغير أي من المجالين مع الزمن. في جهاز مغلق وساكن، يشمل حساب الزخم الكامل أيضًا الشحنات والتيارات والحوامل وأي زخم ميكانيكي أو خفي. والجواب الموجز الذي قُدّم في القاعة، ومفاده أن المحصلة الكلية يجب أن تتوازن، هو العبارة الصحيحة عن حفظ الزخم؛ أما جعل إسهام المجال وحده صفرًا فقول أقوى مما ينبغي.
+\lecturetimestamp{01:48:01}}
+\end{classroomqa}
+
+\section{موتر واحد ومعنيان لمتجه بوينتنغ}
+
+ينظّم موتر الطاقة--الزخم جميع الكثافات والتدفقات:
+\begin{align}
+T^{00}&=\text{energy density},\\
+T^{0i}&=\text{\(i\)-momentum density},\\
+T^{i0}&=\text{energy flux in the \(i\)-direction},\\
+T^{ij}&=\text{\(j\)-momentum flux in the \(i\)-direction}.
+\label{eq:stress-energy-components}
+\end{align}
+فعلى سبيل المثال، تمثل \(T^{31}\) مقدار زخم \(x\) الذي يعبر وحدة المساحة، عموديًا على سطح يتجه ناظمه في اتجاه \(z\)، في وحدة الزمن. أما الكتلة المكانية \(T^{ij}\) فهي موتر الإجهاد.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_28.png}
+\caption{تبدأ اللوحة بترتيب مركبات الكثافة والتدفق ضمن موتر الطاقة--الزخم.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:51:10.}
+\end{figure}
+
+في الأنظمة النسبية التي نتناولها، يمكن اختيار موتر الطاقة--الزخم الفيزيائي بحيث يكون متناظرًا:
+\begin{equation}
+T^{\mu\nu}=T^{\nu\mu}.
+\label{eq:stress-energy-symmetry}
+\end{equation}
+وبالتالي،
+\begin{equation}
+T^{0i}=T^{i0}.
+\label{eq:momentum-density-energy-flux}
+\end{equation}
+تساوي كثافة زخم \(i\) تدفق الطاقة في اتجاه \(i\) عندما يكون \(c=1\). وهذا جواب عن سؤال أخير طرحه أحد الحاضرين مستذكرًا ما قيل: فمتجه بوينتنغ هو بالفعل كثافة قدرة.
+
+\begin{classroomqa}
+\audiencequestion{أليس \(\mathbf E\times\mathbf B\) كثافة قدرة، لا كثافة زخم؟}
+\lecturerresponse{إنه كلاهما. فتناظر \(T^{\mu\nu}\) يجعل كثافة الزخم \(T^{0i}\) مساوية لتدفق الطاقة \(T^{i0}\). لذا فإن \(\mathbf S=\mathbf E\times\mathbf B\) تمثل طاقةً تعبر وحدة المساحة في وحدة الزمن، وتمثل أيضًا، في وحدات \(c=1\)، زخمًا في وحدة الحجم. وعند إعادة الوحدات المعتادة، نحصل على \(\mathbf g=\mathbf S/c^2\).
+\lecturetimestamp{01:48:20}}
+\end{classroomqa}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{lecture_10_figure_29.png}
+\caption{علاقة الموتر المتناظر التي تساوي كثافة الزخم بتدفق الطاقة، وقد وُسِمت على اللوحة بمتجه بوينتنغ.}
+\par\smallskip
+\textit{إطار المحاضرة: 01:53:50.}
+\end{figure}
+
+\section{الجسر إلى النسبية العامة}
+
+تختتم المقرّرة بضم الميكانيكا الكلاسيكية ونظرية الحقول والكهرومغناطيسية في بنية واحدة:
+\begin{enumerate}
+\item يعطي ثبات التناظر تحت الإزاحة الزمنية الهاملتوني والطاقة.
+\item يعطي ثبات التناظر تحت الإزاحة المكانية زخم نوثر.
+\item يحوّل استبدال الإحداثيات المتقطعة بحقول مفهرسة مكانيًا المجاميع إلى تكاملات والكميات المحفوظة إلى كثافات محلية.
+\item يكشف تثبيت العيار الإحداثيات الميكانيكية لمجال ماكسويل من دون تغيير الكميات القابلة للرصد.
+\item يعطي هاملتوني ماكسويل
+\(\frac12(\mathbf E^2+\mathbf B^2)\)، بينما تعطي الإزاحات المكانية
+\(\mathbf E\times\mathbf B\).
+\item يوحّد موتر الطاقة--الزخم المتناظر كثافة الطاقة وكثافة الزخم وتدفق الطاقة والإجهاد.
+\end{enumerate}
+
+هذه هي الكمية اللازمة للمرحلة التالية. ففي النسبية العامة، يظهر موتر الطاقة--الزخم مصدرًا في معادلة أينشتاين للمجال. لذلك لم تقتصر المحاضرة الأخيرة على إضافة حساب كهرومغناطيسي؛ بل هيّأت اللغة التي تخبر بها المادة والحقول الزمكان كيف ينحني.

@@ -1,0 +1,546 @@
+\chapter{الموترات وقوة لورنتز النسبية}
+
+ننتقل الليلة من الحقول القياسية إلى الكهرومغناطيسية. أرسى النقاش السابق نمطًا مفيدًا: فعلٌ واحد يصف كيفية تأثير الحقل في الجسيم، وكيفية تأثير الجسيم بدوره في الحقل. سنطبق هذا النمط في نهاية المطاف على الحقل الكهرومغناطيسي، لكننا نحتاج أولًا إلى ترميز يكشف تناظر الحساب بوضوح.
+
+هذا العمل التمهيدي ليس للزينة. فإشارة السالب والصفر وعلامة المساواة والترميز المتجهي، كلٌّ منها يختصر فكرةً كان سيلزم تكرارها بالكلمات. ويفعل ترميز الموترات الشيء نفسه في النسبية. وما إن نضبط المؤشرات العلوية والسفلية، والانكماشات، وقوانين التحويل، حتى تنتظم القوتان الكهربائية والمغناطيسية في معادلة واحدة رباعية الأبعاد.
+
+\section{المتجهات الرباعية والاقتصاد في استخدام المؤشرات}
+
+\subsection{المركبات العلوية والسفلية}
+
+تأخذ المؤشرات اليونانية قيمًا على إحداثيات الزمكان الأربعة كلها، بينما تقتصر المؤشرات اللاتينية على الإحداثيات المكانية الثلاثة: \begin{equation}
+\mu,\nu,\rho,\sigma=0,1,2,3,
+\qquad
+m,n=1,2,3.
+\end{equation}والمتجه الرباعي العام ذو المركبات المتناقضة هو \(A^\mu=(A^0,A^1,A^2,A^3)\). وفق الاصطلاح المستخدم هنا، \begin{equation}
+\eta_{\mu\nu}
+=
+\begin{pmatrix}
+-1&0&0&0\\
+0&1&0&0\\
+0&0&1&0\\
+0&0&0&1
+\end{pmatrix},
+\qquad
+A_\mu=\eta_{\mu\nu}A^\nu .
+\label{eq:sr6-metric-lowering}
+\end{equation}إذًا، يخفض إنزال المؤشر إشارة المركبة الزمنية، ويُبقي المركبات المكانية كما هي: \begin{equation}
+A_0=-A^0,
+\qquad
+A_m=A^m.
+\label{eq:sr6-component-lowering}
+\end{equation}وهذا كل ما تفعله هذه العملية في الزمكان المسطح، وإن كان الترميز نفسه سيكتسب معنى هندسيًا أعمق في النسبية العامة.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_01.png}\caption{متريّة مينكوفسكي وقاعدة المركبات لإنزال مؤشر متجه رباعي.}\lectureframe{00:07:45}\end{figure}
+
+نستخدم اصطلاح جمع أينشتاين عندما يتكرر المؤشر مرةً علويًا ومرةً سفليًا. ولذلك فإن الانكماش \begin{equation}
+A_\mu B^\mu
+=
+-A^0B^0+A^1B^1+A^2B^2+A^3B^3
+\label{eq:sr6-vector-contraction}
+\end{equation}كمية قياسية. وإذا لم يكن الجمع على هذه الصورة، أي بمؤشر متكرر علوي وآخر سفلي، فسنعرض إشارة الجمع صراحةً.--
+
+\subsection{يحمل المؤثر التفاضلي مؤشرًا سفليًا}
+
+تُجمع المؤثرات التفاضلية الأربعة في \begin{equation}
+\partial_\mu
+\equiv
+\frac{\partial}{\partial x^\mu}.
+\end{equation}. وعند تأثيرها في حقل قياسي \(\phi(x)\)، تكوّن المتجه المتغاير \(\partial_\mu\phi\). وأسرع طريقة لرؤية موضع المؤشر هي النظر في إزاحة متناهية الصغر: \begin{equation}
+d\phi
+=
+\frac{\partial\phi}{\partial x^\mu}\,dx^\mu
+=
+\partial_\mu\phi\,dx^\mu.
+\label{eq:sr6-total-differential}
+\end{equation}الطرف الأيسر هو الفرق بين قيمتين قياسيتين عند حدثين متجاورين، ومن ثم فهو كمية قياسية. وبما أن \(dx^\mu\) متجه متناقض، فلا بد أن يكون الجسم المنكمش معه متجهًا متغايرًا.
+
+\begin{classroomqa}\audiencequestion{إذا كان \(x^\mu\) يحمل مؤشرًا علويًا، فلماذا ينتج عن الاشتقاق بالنسبة إلى \(x^\mu\) مؤشر سفلي؟}\lecturerresponse{لأن التغير التفاضلي \(d\phi=\partial_\mu\phi\,dx^\mu\) كمية قياسية. ولا يمكن لإزاحة متناقضة أن تنتج هذه الكمية القياسية إلا بالانكماش مع تدرج متغاير. لذلك يحدّد قانون التحويل موضع مؤشر المشتقة، لا شكل الكسر الطباعي وحده. \lecturetimestamp{00:10:10}}\end{classroomqa}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_02.png}\caption{يبيّن التفاضل القياسي \(d\phi\) أن \(\partial_\mu\phi\) متجه متغاير.}\lectureframe{00:11:05}\end{figure}
+
+وتعطي القاعدة نفسها كمية قياسية أخرى. فإذا كان \(B^\mu(x)\) حقلًا متجهيًا رباعيًّا، فإن \begin{equation}
+\partial_\mu B^\mu
+\label{eq:sr6-four-divergence}
+\end{equation} هو تباعده الرباعي. وهو يجمع المشتقة الزمنية للمركبة الزمنية مع المشتقات المكانية الثلاث لمركبات الحقل المكانية المناظرة.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_03.png}\caption{انكماشان قياسيان: \(A_\mu B^\mu\) والتباعد الرباعي \(\partial_\mu B^\mu(x)\).}\lectureframe{00:14:00}\end{figure}
+
+لكل ذلك نظير في الأبعاد المكانية الثلاثة. ففي الفضاء الإقليدي ثلاثي الأبعاد، تكون المتريّة مصفوفة الوحدة، لذا لا يغيّر رفع المؤشر اللاتيني أو خفضه شيئًا. وبناءً عليه، سننقل المؤشرات المكانية إلى أعلى وأسفل عند الحاجة، مع مواصلة التمييز بعناية بين مؤشرات الزمكان.
+
+\section{تحويلات لورنتز بصيغة المصفوفات}
+
+تُعرَّف الكميات القياسية والمتجهات بالطريقة التي تتحول بها. فالكمية القياسية تحتفظ بالقيمة نفسها، أما المتجه الرباعي المتناقض فيخضع للعلاقة \begin{equation}
+(A^\mu)'=L^\mu{}_\nu A^\nu.
+\label{eq:sr6-vector-transform}
+\end{equation}. المؤشر الظاهر \(\mu\) حرّ، ويظهر في طرفي المعادلة. أما المؤشر المتكرر \(\nu\) فيُجمع عليه ويختفي من معادلة المركبات النهائية.
+
+يشمل \emph{تحويل لورنتز} الدورانات المكانية كما يشمل التعزيزات. ويمكن أن يكون اتجاه التعزيز أي محور؛ كما يمكن تركيب الدورانات والتعزيزات للحصول على تحويل عام. أما الدوران المكاني بحد ذاته فلا يغيّر الإحداثي الزمني.
+
+\begin{classroomqa}\audiencequestion{عندما ندير الفضاء، هل يبقى الزمن دون أي تأثير على الإطلاق؟}\lecturerresponse{نعم. ففي الدوران المكاني المعتاد، لا تتغير المركبة الزمنية. وهذه الدورانات جزء من زمرة لورنتز، إلى جانب التحويلات التي تمزج الزمن بالمكان. \lecturetimestamp{00:16:27}}\end{classroomqa}
+
+لتعزيز سرعته \(v\) على المحور \(x\)، مع \(c=1\)، تكون المصفوفة \begin{equation}
+L^\mu{}_\nu
+=
+\begin{pmatrix}
+\gamma&-\gamma v&0&0\\
+-\gamma v&\gamma&0&0\\
+0&0&1&0\\
+0&0&0&1
+\end{pmatrix},
+\qquad
+\gamma=\frac{1}{\sqrt{1-v^2}}.
+\label{eq:sr6-boost-matrix}
+\end{equation}. والضرب في \((t,x,y,z)^{\mathsf T}\) يعطي \begin{equation}
+\begin{aligned}
+t'&=\gamma(t-vx),\\
+x'&=\gamma(x-vt),\\
+y'&=y,\\
+z'&=z.
+\end{aligned}
+\end{equation}. يضيف المحاضرون الأصفار وعنصري الوحدة عند إكمال المصفوفة على اللوح.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_04.png}\caption{مصفوفة تعزيز باتجاه \(x\) تؤثر في العمود \((t,x,y,z)^{\mathsf T}\).}\lectureframe{00:21:35}\end{figure}
+
+أما الدوران بزاوية \(\theta\) في المستوى \(y\)--\(z\) فمصفوفته \begin{equation}
+R_{yz}(\theta)
+=
+\begin{pmatrix}
+1&0&0&0\\
+0&1&0&0\\
+0&0&\cos\theta&\sin\theta\\
+0&0&-\sin\theta&\cos\theta
+\end{pmatrix}.
+\label{eq:sr6-yz-rotation}
+\end{equation}، ويعطي \begin{equation}
+y'=y\cos\theta+z\sin\theta,
+\qquad
+z'=-y\sin\theta+z\cos\theta,
+\end{equation}، بينما يبقى كل من \(t\) و\(x\) ثابتًا. وتولّد جداءات مصفوفات مثل \eqref{eq:sr6-boost-matrix} و\eqref{eq:sr6-yz-rotation} تحويلات لورنتز أعمّ.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_05.png}\caption{دوران محض في المستوى \(y\)--\(z\)، مع بقاء \(t\) و\(x\) دون تغيير.}\lectureframe{00:23:10}\end{figure}
+
+يتحول المتجه المتغاير بمصفوفة يختلف موضع مؤشرها: \begin{equation}
+(A_\mu)'=M_\mu{}^\nu A_\nu.
+\label{eq:sr6-covector-transform}
+\end{equation}. ويلتفت أحد الحاضرين عند اللوح إلى تكرار مؤقت لمؤشر حر: يجب أن يكون المؤشر غير المجموع عليه \(\mu\) في الطرف الأيسر هو نفسه المؤشر غير المجموع عليه في الطرف الأيمن. وتمثل المصفوفتان التغيير الفيزيائي نفسه في الإطار المرجعي، وترتبطان بالعلاقة \begin{equation}
+M=\eta L\eta,
+\qquad
+\eta^{-1}=\eta.
+\label{eq:sr6-M-L-relation}
+\end{equation}. وتنتج الهوية الأخيرة مباشرةً لأن كل عنصر قطري في \(\eta\) هو معكوس نفسه.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_06.png}\caption{قانونا التحويل للمتجهين المتناقض والمتغاير، ويربط بينهما \(M=\eta L\eta\).}\lectureframe{00:25:20}\end{figure}
+
+باتت الفكرة المحورية متاحة الآن: المتجه الرباعي جسم تتحول مركباته على نحو يوازي تحول إحداثيات الزمكان.
+
+\section{الموترات: تحويل لكل مؤشر}
+
+\subsection{من جداءات المتجهات إلى التعريف}
+
+الكمية القياسية موتر من الرتبة صفر، والمتجه موتر من الرتبة الأولى، والجسم ذو المؤشرين موتر من الرتبة الثانية. لنبدأ بمتجهين ونكوّن \begin{equation}
+T^{\mu\nu}=A^\mu B^\nu.
+\label{eq:sr6-simple-tensor}
+\end{equation}. ولهذا الجسم \(4\times4=16\) مركبة، تتراوح من \(A^0B^0\) و\(A^0B^1\) إلى \(A^3B^3\). والرمز \(T^{\mu\nu}\) يدل على هذه المصفوفة بأكملها، لا على عدد واحد.
+
+يؤدي تحويل كل متجه على حدة إلى \begin{align}
+(A^\mu)'&=L^\mu{}_\sigma A^\sigma,\\
+(B^\nu)'&=L^\nu{}_\tau B^\tau,
+\end{align}، ومن ثم \begin{equation}
+(T^{\mu\nu})'
+=
+L^\mu{}_\sigma L^\nu{}_\tau T^{\sigma\tau}.
+\label{eq:sr6-rank-two-transform}
+\end{equation}. يتلقى كل مؤشر في الموتر مصفوفة لورنتز خاصة به. ويمكن إعادة تسمية المؤشرين الصوريين \(\sigma\) و\(\tau\) كما نشاء، ما دامت كل مجموعة منهما متسقة.
+
+\begin{classroomqa}\audiencequestion{هل يفترض هذا الترتيب من جديد أن المصفوفات ومركبات المتجهات تتبادل؟}\lecturerresponse{هذه أعداد كلاسيكية عادية، وليست مؤثرات كمومية لا تتبادل، لذا فهي تتبادل. وفوق ذلك، تؤثر مصفوفة لورنتز نفسها في المؤشرين كليهما. فلا توجد هنا مشكلة في الترتيب. \lecturetimestamp{00:31:56}}\end{classroomqa}
+
+تمتد القاعدة مباشرةً إلى الرتبة الثالثة: \begin{equation}
+(T^{\mu\nu\lambda})'
+=
+L^\mu{}_\sigma
+L^\nu{}_\tau
+L^\lambda{}_\kappa
+T^{\sigma\tau\kappa},
+\label{eq:sr6-rank-three-transform}
+\end{equation}، وكذلك إلى أي رتبة. وقانون التحويل هذا، لا تحليلٌ بعينه إلى جداءات متجهات، هو تعريف الموتر. فعلى سبيل المثال، \begin{equation}
+A^\mu B^\nu+C^\mu D^\nu
+\end{equation} يظل موترًا، رغم أنه لا يمكن عمومًا كتابته على هيئة جداء واحد لمتجهين.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_07.png}\caption{سُلّم اللوح من جداء المتجهات إلى قوانين تحويل موترين من الرتبتين الثانية والثالثة.}\lectureframe{00:33:20}\end{figure}
+
+\begin{classroomqa}\audiencequestion{ما معنى ضرب موتر من الرتبة الثانية بمصفوفة، مركبةً بمركبة؟}\lecturerresponse{نثبّت مؤشري الخرج ونجمع على المؤشرين الداخليين. فعلى سبيل المثال، \[
+(T^{31})'=L^3{}_\sigma L^1{}_\tau T^{\sigma\tau}.
+\]وبما أن كلًّا من \(\sigma\) و\(\tau\) يأخذ أربع قيم، فإن مركبة الخرج هذه تتضمن ستة عشر حدًا. \lecturetimestamp{00:34:35}}\end{classroomqa}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_08.png}\caption{يبين توسيع المركبة المثبتة \((T^{31})'\) المجموعين المستقلين بوضوح.}\lectureframe{00:35:55}\end{figure}
+
+لمعادلات الموترات ميزة حاسمة. فإذا تساوت مركبات موترين في إطار مرجعي واحد، جعل قانون التحويل الموترين متساويين في كل إطار مرجعي. وبالمثل، إذا انعدمت جميع مركبات موتر في إطار واحد، انعدم الموتر كله في كل إطار. ولا يكفي انعدام مركبة واحدة؛ بل يجب أن تنعدم جميع المركبات. ولهذا تنتقل صحة المعادلة المكتوبة بين موترات من إطار عطالي إلى آخر.
+
+\subsection{رفع مؤشرات الموترات وخفضها}
+
+يُخفض مؤشر الموتر بالطريقة نفسها التي يُخفض بها مؤشر المتجه: \begin{equation}
+T^\mu{}_\nu=T^{\mu\sigma}\eta_{\sigma\nu}.
+\label{eq:sr6-tensor-lowering}
+\end{equation}. وفي المتريّة القطرية الواردة في \eqref{eq:sr6-metric-lowering}، يعطي كل مؤشر زمني يُخفض إشارة سالب واحدة. وبالتالي، \begin{equation}
+T_{00}=T^{00},
+\qquad
+T_{01}=-T^{01}.
+\label{eq:sr6-tensor-component-signs}
+\end{equation}. تتضمن المساواة الأولى تغييرين في الإشارة؛ أما الثانية فتتضمن تغييرًا واحدًا فقط.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_09.png}\caption{مثالان على خفض مؤشري موتر: يعطي وجود مؤشرين زمنيين إشارتَي سالب، بينما يعطي وجود مؤشر زمني واحد إشارة سالب واحدة.}\lectureframe{00:41:00}\end{figure}
+
+\begin{classroomqa}\audiencequestion{ما فائدة الاحتفاظ بالصيغتين المتغايرة والمتناقضة؟ أيتجاوز الأمر اختصار الترميز؟}\lecturerresponse{الفائدة المباشرة في الحساب الحالي هي اختصار الانكماش والتعامل تلقائيًا مع إشارات متريّة مينكوفسكي. وهناك تمييز هندسي أعمق بين المتجهات والمتجهات المرافقة، لكن الأنسب تناوله في النسبية العامة. وفي الزمكان المسطح، تكون قواعد المؤشرات فعالة إلى حد أن المرء يستخدمها مباشرةً عادةً. \lecturetimestamp{00:41:26}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل للموتر دائمًا أربع مركبات، أم أن ذلك خاص بالنسبية؟}\lecturerresponse{يتحدد مجال كل مؤشر ببعد الفضاء. للموتر من الرتبة الأولى في زمكان رباعي الأبعاد أربع مركبات، وللموتر من الرتبة الثانية ست عشرة. وفي الأبعاد الثلاثة، يكون العددان المناظران ثلاثة وتسعة. أما قاعدة الموتر نفسها فلا تعتمد على البعد. \lecturetimestamp{00:42:55}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل يمكن وصف الأجسام المتغايرة والمتناقضة هندسيًا على نحو أعمق؟}\lecturerresponse{نعم، لها تفسير هندسي، لكن الخوض فيه الآن سيؤخر تناول الكهرومغناطيسية أكثر. وفي هذا المقرر تكفي قواعد التحويل والتعامل مع المؤشرات؛ وسيصبح التمييز الهندسي ضروريًا في النسبية العامة. \lecturetimestamp{00:43:51}}\end{classroomqa}
+
+\section{التناظر ومضادّة التناظر وموتر الكهرومغناطيسية}
+
+في موتر عام من الرتبة الثانية، يؤدي تبديل المؤشرين إلى تغيير المركبة: \begin{equation}
+T^{\mu\nu}\neq T^{\nu\mu}.
+\end{equation}. وحقًا، فإن \(A^\mu B^\nu\) و\(A^\nu B^\mu\) مختلفان عمومًا؛ وليس من الضروري أن تتساوى المركبتان المحددتان \(A^0B^1\) و\(A^1B^0\).
+
+هناك حالتان خاصتان مهمتان. يحقق الموتر المتناظر \begin{equation}
+T^{\mu\nu}=T^{\nu\mu},
+\end{equation}، ومن أمثلة التركيبات المتناظرة \begin{equation}
+A^\mu B^\nu+A^\nu B^\mu.
+\end{equation}. أما الموتر المضاد للتناظر فيحقق \begin{equation}
+F^{\mu\nu}=-F^{\nu\mu},
+\label{eq:sr6-antisymmetry}
+\end{equation}، وكذلك التركيب \begin{equation}
+A^\mu B^\nu-A^\nu B^\mu.
+\end{equation}. وبجعل المؤشرين متساويين في \eqref{eq:sr6-antisymmetry} نحصل على \begin{equation}
+F^{00}=-F^{00},
+\qquad
+F^{00}=0,
+\end{equation}، وتزيل الحجة نفسها كل مركبة قطرية. لذلك للموتر المضاد للتناظر من الرتبة \(4\times4\) ست مركبات مستقلة.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_10.png}\caption{مقارنة على اللوح بين موترين من الرتبة الثانية، أحدهما متناظر والآخر مضاد للتناظر.}\lectureframe{00:47:20}\end{figure}
+
+تكفي تلك المركبات الست تحديدًا لتمثيل مركبات الحقل الكهربائي الثلاث ومركبات الحقل المغناطيسي الثلاث. ووفق اصطلاح الإشارات المكتوب على اللوح، \begin{equation}
+F^{\mu\nu}
+=
+\begin{pmatrix}
+0&-E_1&-E_2&-E_3\\
+E_1&0&-B_3&B_2\\
+E_2&B_3&0&-B_1\\
+E_3&-B_2&B_1&0
+\end{pmatrix}.
+\label{eq:sr6-em-field-tensor}
+\end{equation}. يؤدي الانعكاس حول القطر إلى عكس إشارة كل مركبة. ولذلك لا يشكل المجالان الكهربائي والمغناطيسي جسمين نسبيين مستقلين. ويمكن للتعزيز أن يمزج بينهما كما يمزج بين المكان والزمن: فقد يكون الحقل كهربائيًا محضًا في إطار مرجعي، وله مركبة مغناطيسية في إطار آخر.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_11.png}\caption{المصفوفة المضادة للتناظر مكتملة، وعناصرها الستة المستقلة هي \(\mathbf E\) و\(\mathbf B\).}\lectureframe{00:50:20}\end{figure}
+
+يظل اللوح الذي يعرض \eqref{eq:sr6-em-field-tensor} ظاهرًا بينما ينتقل النقاش إلى ديناميكا الجسيمات. ونستخدم الآن الرمز \(A_\mu\) من جديد، لا للمتجه العام في الأمثلة السابقة، بل للجهد الرباعي الكهرومغناطيسي.
+
+\section{فعل الجسيم المشحون}
+
+هناك منطلقان محتملان. يمكننا دراسة ديناميكا الحقل نفسه، وهو ما يقود إلى معادلات ماكسويل، أو دراسة جسيم مشحون يتحرك في حقل مفروض، وهو ما يقود إلى قوة لورنتز. سنبدأ بالجسيم.
+
+عند السرعات المنخفضة، نريد الوصول إلى \begin{equation}
+m\mathbf a
+=
+e\left(\mathbf E+\mathbf v\times\mathbf B\right),
+\label{eq:sr6-nonrel-lorentz-force}
+\end{equation}، مع عامل \(1/c\) مضروبًا في الحد المغناطيسي في صيغة وحدات غاوس. ونضع \(c=1\). ويبدو الحدّان في \eqref{eq:sr6-nonrel-lorentz-force} مختلفين بصيغة المتجهات الثلاثية، لكن النسبية ينبغي أن تكشف أنهما جزءان من جسم واحد.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_12.png}\caption{قوة لورنتز غير النسبية، وهي النتيجة التي ينبغي أن يعيد الفعل الثابت إنتاجها.}\lectureframe{00:54:00}\end{figure}
+
+\subsection{الحركة الحرة وجهد المتجه}
+
+لجسيم نسبي حر، \begin{equation}
+S_{\mathrm{free}}
+=
+-m\int_1^2 d\tau
+=
+\int_{t_1}^{t_2}dt\,
+\left[-m\sqrt{1-\dot{\mathbf x}^{\,2}}\right],
+\label{eq:sr6-free-action}
+\end{equation}، حيث \begin{equation}
+\dot{\mathbf x}^{\,2}
+=
+(\dot x^1)^2+(\dot x^2)^2+(\dot x^3)^2.
+\end{equation}. والكمية بين القوسين المربعين هي لاغرانجيان الجسيم الحر. وقد عُثر سابقًا على زخمه وطاقته؛ ونحتفظ بالفعل ونسأل عن الحد المعتمد على الحقل الذي يمكن إضافته.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_13.png}\caption{الفعل الحر بوصفه زمنًا خاصًا متراكمًا على طول خط عالم.}\lectureframe{00:55:10}\end{figure}
+
+المتغير الكهرومغناطيسي الأساسي هو جهد المتجه الرباعي \(A_\mu(x)\). وسنشتق المجالين الكهربائي والمغناطيسي منه. وعلى قطعة صغيرة من خط العالم \(dx^\mu\)، يكون الانكماش \begin{equation}
+A_\mu(x)\,dx^\mu
+\end{equation} كمية قياسية. ويعطي جمع هذه الزيادات القياسية من نقطة طرفية إلى أخرى تفاعلًا ثابتًا تحت تحويلات لورنتز: \begin{equation}
+S_{\mathrm{int}}
+=
+-e\int_1^2 A_\mu(x)\,dx^\mu.
+\label{eq:sr6-interaction-action}
+\end{equation}. المعامل \(e\) هو الشحنة الكهربائية. وترجع الإشارة الكلية إلى اصطلاح تاريخي للشحنة؛ فتغيير الاصطلاح يغيّر الإشارة المنسوبة إلى \(e\)، لا مضمون النظرية.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_14.png}\caption{قطعة من خط العالم منكمشة مع الجهد الرباعي لتكوين الزيادة القياسية \(A_\mu dx^\mu\).}\lectureframe{00:59:20}\end{figure}
+
+\subsection{الصيغة بدلالة الزمن المعتاد}
+
+لاستخدام معادلات أويلر--لاغرانج المألوفة، نقسم \eqref{eq:sr6-interaction-action} ونضربه في \(dt\). وبما أن \begin{equation}
+\frac{dx^0}{dt}=1,
+\qquad
+\frac{dx^m}{dt}=\dot x^m,
+\end{equation}، يكون الفعل الكامل \begin{equation}
+S
+=
+\int dt\,
+\left[
+-m\sqrt{1-\dot{\mathbf x}^{\,2}}
+-eA_0(x,t)
+-e\dot x^m A_m(x,t)
+\right].
+\label{eq:sr6-complete-particle-action}
+\end{equation}. ومن ثم \begin{equation}
+\boxed{
+L
+=
+-m\sqrt{1-\dot{\mathbf x}^{\,2}}
+-eA_0
+-e\dot x^mA_m
+}.
+\label{eq:sr6-charged-lagrangian}
+\end{equation}. وفي الوقت الحالي، يكون \(A_\mu(x,t)\) حقلًا خارجيًا معلومًا. ونحن نغيّر خط العالم، لا الحقل.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_15.png}\caption{إعادة كتابة اقتران خط العالم الثابت على هيئة لاغرانجيان بدلالة الزمن المعتاد.}\lectureframe{01:05:20}\end{figure}
+
+\section{اشتقاق قوة لورنتز خطوةً خطوة}
+
+لمركبة مكانية \(x^m\)، تُكتب معادلة أويلر--لاغرانج على النحو \begin{equation}
+\frac{d}{dt}\frac{\partial L}{\partial\dot x^m}
+=
+\frac{\partial L}{\partial x^m}.
+\label{eq:sr6-EL}
+\end{equation}. والاشتقاق بالنسبة إلى السرعة يعطي \begin{equation}
+\frac{\partial L}{\partial\dot x^m}
+=
+\frac{m\dot x_m}{\sqrt{1-\dot{\mathbf x}^{\,2}}}
+-eA_m.
+\label{eq:sr6-canonical-momentum}
+\end{equation}. وللأسف، يُستخدم الحرف \(m\) للكتلة وللمؤشر المكاني معًا. ويميّز السياق بينهما: فالحرف الأول \(m\) في \eqref{eq:sr6-canonical-momentum} يدل على الكتلة؛ أما المؤشر السفلي \(m\) فيسمّي إحدى المركبات المكانية الثلاث.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_16.png}\caption{تتضمن مشتقة الزخم حدًا ميكانيكيًا وحدًا لجهد المتجه.}\lectureframe{01:09:20}\end{figure}
+
+\begin{classroomqa}\audiencequestion{هل ينقص محاولة كتابة الطرف الأيسر أول مرة حدٌّ ما؟}\lecturerresponse{نعم. فاشتقاق حد الجسيم الحر وحده يُغفل اعتماد \(-e\dot x^mA_m\) على السرعة. والمشتقة الكاملة هي \(m\dot x_m/\sqrt{1-\dot{\mathbf x}^{\,2}}-eA_m\). وهذا التصحيح أساسي لأن مشتقته الزمنية توفر جزءًا من كلتا القوتين الكهربائية والمغناطيسية. \lecturetimestamp{01:08:18}}\end{classroomqa}
+
+الطرف الأيمن من \eqref{eq:sr6-EL} هو \begin{equation}
+\frac{\partial L}{\partial x^m}
+=
+-e\,\partial_mA_0
+-e\,\dot x^n\partial_mA_n.
+\label{eq:sr6-position-derivative}
+\end{equation}. ولذلك \begin{equation}
+\frac{d}{dt}
+\left(
+\frac{m\dot x_m}{\sqrt{1-\dot{\mathbf x}^{\,2}}}
+-eA_m
+\right)
+=
+-e\,\partial_mA_0
+-e\,\dot x^n\partial_mA_n.
+\label{eq:sr6-EL-expanded}
+\end{equation}
+
+\begin{classroomqa}\audiencequestion{هل جرى في هذا الحساب التبديل بين المركبات المكانية المتغايرة والمتناقضة؟}\lecturerresponse{نعم، رُفعت المؤشرات وخُفضت، لكن الكتلة المكانية الإقليدية من المتريّة هي مصفوفة الوحدة للمؤشرات اللاتينية المكانية. ومن ثم \(x_m=x^m\) و\(A_m=A^m\). وحده المؤشر الزمني يغيّر الإشارة. \lecturetimestamp{01:09:29}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل تُجمع المؤشرات اللاتينية المتكررة أيضًا؟}\lecturerresponse{نعم. يُجمع على المؤشر اللاتيني المتكرر من \(1\) إلى \(3\)؛ وعلى المؤشر اليوناني المتكرر من \(0\) إلى \(3\). أما المؤشر المفرد، مثل \(m\) الذي يسمّي إحدى المعادلات المكانية، فهو حر ولا يُجمع عليه. ورمز الكتلة ليس مؤشرًا. \lecturetimestamp{01:10:00}}\end{classroomqa}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_17.png}\caption{معادلة أويلر--لاغرانج قبل توسيع المشتقة الزمنية الكلية لجهد المتجه.}\lectureframe{01:14:20}\end{figure}
+
+\subsection{قاعدة السلسلة على طول خط العالم المتحرك}
+
+حتى الحقل الذي لا يعتمد صراحةً على الزمن يتغير على طول مسار الجسيم، لأن الجسيم يمر بمواضع مختلفة. والمشتقة الكلية هي \begin{equation}
+\frac{dA_m(x(t),t)}{dt}
+=
+\partial_0A_m+\dot x^n\partial_nA_m.
+\label{eq:sr6-convective-derivative}
+\end{equation}. يمثل الحد الأول الاعتماد الصريح على الزمن؛ أما الثاني فيمثل الاعتماد الضمني على الزمن عبر \(x^n(t)\).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_18.png}\caption{يتغير جهد المتجه صراحةً مع الزمن، وضمنيًا مع حركة الجسيم عبر الفضاء.}\lectureframe{01:17:20}\end{figure}
+
+بالتعويض عن \eqref{eq:sr6-convective-derivative} في \eqref{eq:sr6-EL-expanded} ونقل حدود الحقل إلى الطرف الأيمن، نحصل على \begin{equation}
+\begin{aligned}
+m\frac{d}{dt}
+\left(
+\frac{\dot x_m}{\sqrt{1-\dot{\mathbf x}^{\,2}}}
+\right)
+&=
+e\left(\partial_0A_m-\partial_mA_0\right)
+\\
+&\quad +e\dot x^n
+\left(\partial_nA_m-\partial_mA_n\right).
+\end{aligned}
+\label{eq:sr6-grouped-force}
+\end{equation}. لقد كشف الحساب أخيرًا مبدأ تنظيمه: لا يعتمد القوس الأول على السرعة؛ أما الثاني فيعتمد عليها خطيًا. وهذا هو بالضبط الفصل بين القوتين الكهربائية والمغناطيسية.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_19.png}\caption{حدود القوة مجمعة في جزء كهربائي لا يعتمد على السرعة، وجزء مضاد للتناظر يعتمد عليها.}\lectureframe{01:23:40}\end{figure}
+
+نعرّف مركبات المجال الكهربائي وفق اصطلاح الاشتقاق كما يلي: \begin{equation}
+E_m=\partial_0A_m-\partial_mA_0.
+\label{eq:sr6-electric-from-potential}
+\end{equation}. أما التركيب المكاني المضاد للتناظر \begin{equation}
+C_{mn}
+\equiv
+\partial_nA_m-\partial_mA_n
+\label{eq:sr6-spatial-curl-tensor}
+\end{equation} فيتضمن المركبات الثلاث المستقلة لدوران جهد المتجه. واختير اتجاهه بحيث \begin{equation}
+\dot x^nC_{mn}
+=
+\left(\mathbf v\times\mathbf B\right)_m.
+\end{equation}. ولذلك فإن المعادلة \eqref{eq:sr6-grouped-force} هي صيغة الزخم النسبية للمعادلة \eqref{eq:sr6-nonrel-lorentz-force}. والعامل الواقع تحت المشتقة الزمنية هو الزخم النسبي لكل وحدة كتلة، وليس السرعة النيوتونية وحدها.
+
+يجدر إعادة الاشتقاق يدويًا: ابدأ بـ \eqref{eq:sr6-charged-lagrangian}، واحسب طرفي \eqref{eq:sr6-EL}، وطبّق قاعدة السلسلة، ثم جمّع الحدود بحسب اعتمادها على السرعة. وهذا التمرين تدريب في آن واحد على الميكانيكا التغايرية والتفاضل متعدد المتغيرات والكهرومغناطيسية.
+
+\begin{classroomqa}\audiencequestion{لماذا اختير \(-e\int A_\mu dx^\mu\) بوصفه تفاعلًا كهرومغناطيسيًا؟}\lecturerresponse{تحسم التجربة أمر الاقتران في نهاية المطاف، لكن شرطين بنيويين يجعلان هذا أول مرشح طبيعي. يُبنى الفعل من زيادات محلية على طول المسار، ويجب أن تكون كل زيادة كمية قياسية. والكمية القياسية \(dx^\mu dx_\mu=d\tau^2\) ممثلة بالفعل في الفعل الحر. أما انكماش \(dx^\mu\) مع الحقل \(A_\mu\) فهو أبسط كمية قياسية جديدة تعتمد على الحقل. ويمكن كتابة كميات قياسية أكثر تعقيدًا، كما سيجعل ثبات المقياس الاختيار أدق لاحقًا. \lecturetimestamp{01:25:34}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل يمكن اشتقاق معادلات ماكسويل أيضًا من مبدأ الفعل الأقل؟}\lecturerresponse{نعم. يحكم الفعل الحالي جسيمًا في حقل كهرومغناطيسي معطى. وللحصول على معادلات ماكسويل، يجب أن نضيف الفعل الخاص بالحقل ونغيّر الحقل نفسه، تمامًا كما فعلنا للحقل القياسي. \lecturetimestamp{01:28:58}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{أين يظهر الجمع في معادلة القوة المجمّعة؟}\lecturerresponse{يسمّي المؤشر الحر \(m\) إحدى المعادلات المركبية الثلاث، ولا يُجمع عليه. أما المؤشر المتكرر \(n\) في \(\dot x^n(\partial_nA_m-\partial_mA_n)\) فيُجمع عليه من \(1,2,3\). ولو كُتب هذا الحد من دون ترميز أينشتاين، لظهرت فيه إشارة جمع صريحة \(\sum_{n=1}^{3}\). \lecturetimestamp{01:29:26}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{لماذا نعرّف \(\partial_0A_m-\partial_mA_0\) بأنه المجال الكهربائي بدلًا من افتراض الصيغة المعتادة مسبقًا؟}\lecturerresponse{أنتج الفعل حدًا للقوة يعتمد على الموضع والزمن، ولا يعتمد على سرعة الجسيم. وهذا هو تحديدًا الدور الإجرائي للمجال الكهربائي. أما الحدود المتبقية المضادة للتناظر فتضرب السرعة، ولذلك يكون دورها مغناطيسيًا. ويمكن النظر إلى هذا الحساب على أنه اكتشاف للمجالات انطلاقًا من قانون القوة، لا إدخال لتعريفات منفصلة مسبقًا. \lecturetimestamp{01:31:05}}\end{classroomqa}
+
+\section{قانون القوة بصيغة متغايرة صريحة}
+
+لم يُكتب الطرف الأيسر من \eqref{eq:sr6-grouped-force} بعدُ بصيغة رباعية الأبعاد واضحة. نُدخل السرعة الرباعية \begin{equation}
+u^\mu=\frac{dx^\mu}{d\tau}.
+\label{eq:sr6-four-velocity}
+\end{equation}. وتحقق مركباتها المكانية \begin{equation}
+u^m
+=
+\frac{dx^m}{d\tau}
+=
+\frac{\dot x^m}{\sqrt{1-\dot{\mathbf x}^{\,2}}}.
+\end{equation}. والضرب في \(dt/d\tau\) يحوّل \(d/dt\) إلى \(d/d\tau\): \begin{equation}
+\frac{dt}{d\tau}\frac{d}{dt}
+=
+\frac{d}{d\tau}.
+\end{equation}. ومن ثم يصبح الطرف الأيسر الجزء المكاني من التسارع الخاص، \begin{equation}
+m\frac{d^2x^m}{d\tau^2}.
+\end{equation}
+
+يمكن كتابة الطرف الأيمن من دون فصل الزمن عن المكان: \begin{equation}
+m\frac{d^2x^m}{d\tau^2}
+=
+e\left(\partial_\nu A_m-\partial_mA_\nu\right)
+\frac{dx^\nu}{d\tau}.
+\label{eq:sr6-spatial-covariant-force}
+\end{equation}. وعند \(\nu=0\)، يعيد هذا الحد القوس الكهربائي؛ أما عند \(\nu=1,2,3\)، فيعيد القوس المغناطيسي.
+
+أصبح للطرفين الآن سلوك التحويل الخاص بمتجه رباعي. لذلك فالمعادلات المكانية الثلاث مركبات المعادلة المتجهة الرباعية \begin{equation}
+\boxed{
+m\frac{d^2x^\mu}{d\tau^2}
+=
+e\left(\partial_\nu A^\mu-\partial^\mu A_\nu\right)u^\nu
+}.
+\label{eq:sr6-covariant-force}
+\end{equation}. وإذا عرّفنا \begin{equation}
+F_{\mu\nu}
+\equiv
+\partial_\mu A_\nu-\partial_\nu A_\mu,
+\label{eq:sr6-F-from-A}
+\end{equation}، فإن ترتيب المؤشرات وإشارة التفاعل المستخدمين في هذه المحاضرة يعطيان الصيغة المكافئة الموجزة \begin{equation}
+m\frac{du^\mu}{d\tau}
+=
+-eF^\mu{}_\nu u^\nu.
+\label{eq:sr6-covariant-force-F}
+\end{equation}\editorialnote{توزّع مراجع الكهرومغناطيسية الإشارات بطرائق مختلفة بين إشارة المتريّة وتعريف \(A_\mu\) والشحنة و\(F_{\mu\nu}\). وتحافظ المعادلتان \eqref{eq:sr6-covariant-force} و\eqref{eq:sr6-covariant-force-F} على الإشارة وترتيب المؤشرات الناتجين عن الفعل \(-e\int A_\mu dx^\mu\)؛ أما المضمون الثابت في كل الأطر فهو المشتقة المضادة للتناظر للجهد.}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_20.png}\caption{تجميع المعادلات المكانية الثلاث في معادلة متجه رباعي باستخدام الزمن الخاص.}\lectureframe{01:42:40}\end{figure}
+
+\begin{classroomqa}\audiencequestion{ما الذي يجيز إضافة معادلة رابعة لمركبة الزمن؟ وهل \(d^2x^0/d\tau^2\) يساوي صفرًا ببساطة؟}\lecturerresponse{ليس صفرًا عمومًا: \(x^0=t\)، لكن \(dt/d\tau=\gamma\) يتغير عندما تتغير سرعة الجسيم. والحجة الحاسمة هي التغاير. يضمن الفعل القياسي أن تكون المعادلات ثابتة تحت تحويلات لورنتز؛ وما إن نتبين أن المركبات المكانية معادلة متجه رباعي واحد، حتى تمزجها تحويلات لورنتز بمركبة الزمن. لذا لا بد من ضم المعادلة الرابعة إلى المعادلات الثلاث الأخرى. \lecturetimestamp{01:42:40}}\end{classroomqa}
+
+\subsection{معنى المركبة الرابعة}
+
+المركبات المكانية الثلاث هي الصياغة النسبية للعلاقة \begin{equation}
+\frac{d\mathbf p}{dt}=\mathbf F.
+\end{equation}. والطاقة والزخم نفسيهما مركبتان لمتجه رباعي، لذا لا بد أن تصف المركبة الزمنية توازن الطاقة المناظر. وبصيغة المتجهات الثلاثية، \begin{equation}
+\frac{dK}{dt}=\mathbf F\cdot\mathbf v.
+\label{eq:sr6-work-energy}
+\end{equation}. وهي تسجل معدل الشغل الذي يبذله الحقل على الجسيم. والمساهمة المغناطيسية متعامدة مع \(\mathbf v\) ولا تبذل شغلًا؛ أما المساهمة الكهربائية فتغيّر طاقة الجسيم.
+
+\begin{classroomqa}\audiencequestion{إذا كان التغاير يمدّنا رسميًا بالمعادلة الرابعة، فكيف نعرف أن لها معنى فيزيائيًا؟}\lecturerresponse{تقول المركبات الثلاث الأولى إن القوة تغيّر الزخم. أما الرابعة فتقول إن الشغل يغيّر الطاقة: \(dK/dt=\mathbf F\cdot\mathbf v\). وبما أن الطاقة والزخم يشكلان متجهًا رباعيًّا، فلا بد أن تكون استجابتهما للحقل أيضًا عبارة عن علاقة واحدة ذات أربع مركبات. \lecturetimestamp{01:45:20}}\end{classroomqa}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_21.png}\caption{القانون المكاني \(d\mathbf p/dt=\mathbf F\) ونظيره الزمني، علاقة الشغل--والطاقة.}\lectureframe{01:47:10}\end{figure}
+
+المنهج أهم من الاختصار النهائي. اشترطنا أن يكون الفعل كمية قياسية قبل أن نغيّره. ثم أمكن إعادة تنظيم المعادلات الناتجة في صورة موترات من دون إصلاح تناظرها بعد اشتقاقها. وفي نظرية الحقول الحديثة، يصبح هذا قاعدة تصميم عامة: صُغ لاغرانجيان يحترم تناظرات المسألة.
+
+\section{المحلية وثبات لورنتز والتناظر التالي}
+
+تتكرر ثلاثة مبادئ في نظرية الحقول النسبية. استخدمنا مبدأين منها بالفعل؛ وسنتناول الثالث بعد ذلك.
+
+\subsection{المحلية}
+
+تعني المحلية أن التغير في جسيم أو حقل تحكمه الأحداث التي تقع في جواره المتناهي الصغر في الزمكان. يستجيب الجسيم للحقل المحسوب على خط عالمه، لا لقيمة بعيدة لا صلة لها به. ويستجيب الحقل عند نقطة ما للحقل ومشتقاته في جوار تلك النقطة، لا مباشرةً لقيم اعتباطية بعيدة أو لبيانات مستقبلية.
+
+لذلك تأخذ الفعلية في حالة الحقل الصيغة الموضعية
+\begin{equation}
+S
+=
+\int d^3x\,dt\,
+\mathcal L\!\left(\phi,\partial_\mu\phi\right).
+\label{eq:sr6-local-action}
+\end{equation}
+يضيف التكامل مساهمة من كل نقطة في الزمكان. وتشفّر المشتقات الأولى المقارنة بالنقاط المجاورة، فيما ينتج مبدأ التغاير معادلات تفاضلية. ويمكن تصور جداءات غير موضعية تربط بين الحقول عند نقاط متباعدة كثيرًا، لكن معادلاتها ستجعل الاستجابة هنا تعتمد مباشرة على الظروف هناك. وهذه ليست البنية الموضعية المفروضة. ومن الممكن استخدام فعليات ذات مشتقات أعلى، وهي موضوع جدير بالاهتمام، لكنها ليست لازمة للبناء الحالي.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_22.png}
+\caption{الموضعية معبّرًا عنها بتكامل على الزمكان لكثافة مبنية من الحقول ومشتقاتها عند نقاط قريبة.}
+\lectureframe{01:51:00}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل تمثل \(\partial_\mu\phi\) أربعة مركبات للمشتقة؟}
+\lecturerresponse{نعم. فهي تدل على المشتقة الزمنية والمشتقات المكانية الثلاث للحقل \(\phi\)، مجتمعةً في متجه رباعي تغايري واحد. \lecturetimestamp{01:52:25}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{كيف تُحدَّد كميًا صفة \emph{القرب} في مبدأ الموضعية؟}
+\lecturerresponse{بالمشتقات. فالمشتقة الأولى تقارن الحقل عند نقطة بقيمته عند نقاط مجاورة لها بما لا متناهٍ في الصغر. وتعتمد لاغرانجيان موضعية على الحقول وعدد محدود من مشتقاتها عند نقطة الزمكان نفسها. \lecturetimestamp{01:52:55}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{كيف تُترجم موضعية الحقول إلى حساب الجسيم الذي أُنجز للتو؟}
+\lecturerresponse{تكون لاغرانجيان الجسيم موضعية على طول خط العالم: فهي تعتمد على مواضع متجاورة على خط العالم من خلال السرعة، وعلى الكمون الكهرومغناطيسي المقوَّم عند الموضع الحالي للجسيم. ولا يعتمد تسارع الجسيم هنا مباشرةً على الحقل عند نقطة بعيدة. \lecturetimestamp{01:53:31}}
+\end{classroomqa}
+
+\subsection{ثبات لورنتز}
+
+يتحقق ثبات لورنتز ببناء لاغرانجيان من مقادير قياسية. قد يحلل الراصدون تلك المقادير إلى مركبات زمنية ومكانية مختلفة، لكنهم يتفقون على الفعلية. لذلك تكون للمعادلات الموترية الناتجة عن مبدأ التغاير الصيغة نفسها في كل إطار عطالي.
+
+\subsection{ثبات القياس}
+
+ثبات القياس هو المبدأ المتبقي. يُشار إليه هنا، لكن من دون تعريفه بعد. وفي الخطوة التالية، سيقيّد السمات ذات المعنى الفيزيائي من الكمون الرباعي، وسيوجّه صياغة فعلية الحقل التي تنتج معادلات ماكسويل.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{lecture_06_figure_23.png}
+\caption{المبادئ التنظيمية الثلاثة: الموضعية، وثبات لورنتز، وثبات القياس.}
+\lectureframe{01:55:40}
+\end{figure}
+
+تتكرر هذه المبادئ في النسبية العامة والديناميكا الكهربائية الكمية ونظرية يانغ--ميلز والنموذج المعياري. وتختلف تفاصيل مثل عدد أنواع الجسيمات من نظرية إلى أخرى؛ أما الموضعية والتناظر فيوفران الإطار الأعمق. لذا تتمثل المهمة العملية في إعادة تتبّع حساب أويلر--لاغرانج حتى يمكن تفسير كل مؤشر وكل حد مجمّع. وعندئذٍ يدخل ثبات القياس بوصفه القيد التالي على الفعلية الكهرومغناطيسية نفسها.

@@ -1,0 +1,623 @@
+\chapter{أقواس بواسون، المولدات، والزخم الزاوي}
+
+\lectureoverview{إن قوس بواسون أكثر من مجرد طريقة موجزة لإعادة كتابة معادلات هاملتون. فهو عملية جبرية تولّد التحويلات. فأخذ قوس بواسون مع الهاملتوني يولّد التطور الزمني؛ وأخذه مع الزخم يولّد الإزاحات؛ وأخذه مع الزخم الزاوي يولّد الدورانات. وبهذه اللغة، يصبح التناظر وانحفاظ الكمية قراءتين لقوس واحد منعدم. سنطوّر هذه الفكرة انطلاقًا من المهتز التوافقي، ثم نستخدم جبر الزخم الزاوي لاستخلاص الترنح الجيروسكوبي من دون إدخال زوايا أويلر.}
+
+\section{دالة على مسار هاملتوني}
+
+لتكن
+\[
+  F=F(q_1,\ldots,q_n,p_1,\ldots,p_n)
+\]
+دالة قابلة للاشتقاق بما يكفي على فضاء الطور. ويمكن النظر إليها بطريقتين. أولًا، إنها تسند عددًا إلى كل نقطة في فضاء الطور. وثانيًا، ما إن نختار مسارًا هاملتونيًا حتى تصبح دالة في الزمن، لأن النقطة \((q(t),p(t))\) تتحرك. وعلى طول ذلك المسار،
+\begin{equation}
+  \frac{dF}{dt}
+  =
+  \sum_i\left(
+    \frac{\partial F}{\partial q_i}\dot q_i
+    +\frac{\partial F}{\partial p_i}\dot p_i
+  \right).
+  \label{eq:l8-chain-rule}
+\end{equation}
+تحوّل معادلات هاملتون،
+\begin{equation}
+  \dot q_i=\frac{\partial H}{\partial p_i},
+  \qquad
+  \dot p_i=-\frac{\partial H}{\partial q_i},
+  \label{eq:l8-hamilton-equations}
+\end{equation}
+هذا إلى
+\begin{equation}
+  \frac{dF}{dt}
+  =
+  \sum_i\left(
+    \frac{\partial F}{\partial q_i}
+    \frac{\partial H}{\partial p_i}
+    -
+    \frac{\partial F}{\partial p_i}
+    \frac{\partial H}{\partial q_i}
+  \right).
+  \label{eq:l8-fdot-expanded}
+\end{equation}
+وتظهر الكمية الموجودة في الطرف الأيمن في أرجاء الميكانيكا الكلاسيكية، حتى عندما لا يكون أي من مدخليها هو الهاملتوني. وهذا ما يدفعنا إلى تعريف
+\begin{equation}
+  \boxed{
+  \{F,G\}
+  =
+  \sum_i\left(
+    \frac{\partial F}{\partial q_i}
+    \frac{\partial G}{\partial p_i}
+    -
+    \frac{\partial F}{\partial p_i}
+    \frac{\partial G}{\partial q_i}
+  \right).}
+  \label{eq:l8-poisson-definition}
+\end{equation}
+إذًا، فإن المعادلة~\eqref{eq:l8-fdot-expanded} هي
+\begin{equation}
+  \boxed{\dot F=\{F,H\}.}
+  \label{eq:l8-time-generator}
+\end{equation}
+
+\begin{classroomqa}
+  \audiencequestion{إذا غيّرنا المدخل الثاني من \(H\) إلى دالة اعتباطية
+  \(G\)، فهل يظل القوس هو المشتقة الزمنية لـ\(F\)؟
+  \lecturetimestamp{00:05:45--00:06:15}}
+  \lecturerresponse{لا. يلتقط الحضور نقطة مهمة بينما يجري تعميم الترميز. فالمعادلة~\eqref{eq:l8-poisson-definition}
+  تعرّف \(\{F,G\}\) لأي دالتين في فضاء الطور، لكن
+  \(\dot F=\{F,G\}\) لا تصح إلا عندما يكون \(G\) هو الهاملتوني. أما
+  \(G\) العام فيولّد تحويلًا تفاضليًا مختلفًا.}
+\end{classroomqa}
+
+من المفيد كتابة تغير صغير في الزمن على الصورة
+\begin{equation}
+  \delta_t F=\epsilon\,\{F,H\}.
+  \label{eq:l8-small-time-step}
+\end{equation}
+وهذه الصيغة تمهّد لما سيأتي. فالتطور الزمني فرد واحد من عائلة أوسع من التحويلات التي تولّدها أقواس بواسون.
+
+\section{جبر الأقواس}
+
+يمكن الآن استخدام القوس بوصفه حسابًا تفاضليًا قائمًا بذاته. وتتبع قواعده من الاشتقاق المعتاد:
+\begin{align}
+  \{A,B\}&=-\{B,A\}, \label{eq:l8-antisymmetry}\\
+  \{A+B,C\}&=\{A,C\}+\{B,C\}, \label{eq:l8-additivity}\\
+  \{\lambda A,B\}&=\lambda\{A,B\},
+    \quad \lambda\ \text{constant}, \label{eq:l8-scalar-rule}\\
+  \{AB,C\}&=A\{B,C\}+\{A,C\}B. \label{eq:l8-leibniz}
+\end{align}
+تعبّر هذه الأسطر الأربعة، على التوالي، عن خاصية التضاد، وقابلية الجمع، والخطية بالنسبة إلى الضرب بثابت، وقاعدة لايبنتز.
+تتبادل دوال فضاء الطور الكلاسيكي في الضرب، لذا لا يؤثر موضع العاملين العاديين \(A\) و\(B\) في السطر الأخير. لكن ذلك لن يصح للمؤثرات في ميكانيكا الكم. وتستلزم خاصية التضاد أيضًا أن
+\begin{equation}
+  \{A,A\}=0.
+  \label{eq:l8-self-bracket}
+\end{equation}
+
+بالنسبة إلى الإحداثيات القانونية، تكون الأقواس الأولية
+\begin{equation}
+  \boxed{
+  \{q_i,q_j\}=0,\qquad
+  \{p_i,p_j\}=0,\qquad
+  \{q_i,p_j\}=\delta_{ij}.}
+  \label{eq:l8-canonical-brackets}
+\end{equation}
+وأي دالة تعتمد على \(q_i\) وحده يكون قوسها مع أي دالة أخرى تعتمد على \(q_i\) وحده منعدمًا؛ وينطبق الأمر نفسه على الدوال التي تعتمد على \(p_i\) وحده. ولا يكون القوس غير منعدم إلا عندما يلتقي إحداثي قانوني بزخمه المقترن. ويسجل دلتا كرونيكر في المعادلة~\eqref{eq:l8-canonical-brackets} أن المؤشرات المتطابقة وحدها هي التي تلتقي.
+
+\subsection{المهتز التوافقي اختبارًا}
+
+لننظر في
+\begin{equation}
+  H=\frac{p^2}{2m}+\frac{kq^2}{2}.
+  \label{eq:l8-oscillator-hamiltonian}
+\end{equation}
+سنتعمد الآن الاقتصار على قواعد الأقواس والمعادلة~\eqref{eq:l8-time-generator}. أولًا،
+\begin{align}
+  \dot q
+  &=\{q,H\}\\
+  &=\frac{1}{2m}\{q,p^2\}\\
+  &=\frac{1}{2m}\left(p\{q,p\}+\{q,p\}p\right)\\
+  &=\frac{p}{m}.
+  \label{eq:l8-qdot-oscillator}
+\end{align}
+يختفي حد طاقة الوضع لأن \(\{q,q^2\}=0\). وبالمثل،
+\begin{align}
+  \dot p
+  &=\{p,H\}\\
+  &=\frac{k}{2}\{p,q^2\}\\
+  &=\frac{k}{2}\left(q\{p,q\}+\{p,q\}q\right)\\
+  &=-kq.
+  \label{eq:l8-pdot-oscillator}
+\end{align}
+وتأتي إشارة السالب تحديدًا من خاصية التضاد
+\(\{p,q\}=-\{q,p\}=-1\). وبجمع المعادلتين من الرتبة الأولى نحصل على
+\begin{equation}
+  m\ddot q=-kq.
+  \label{eq:l8-hooke-equation}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_01.png}
+  \caption{هاملتوني المهتز وحسابا القوس اللذان يعطيان \(\dot q=p/m\) و\(\dot p=-kq\).}
+  \lectureframe{00:23:20}
+\end{figure}
+
+خلال الحساب، يبحث الصف عن فعل يعني \emph{أخذ قوس بواسون}، ويستقر مؤقتًا على \emph{بواسَنَة}. وتشير هذه المزحة إلى تحول حقيقي في وجهة النظر: فبعد معرفة الجبر، يمكن التعامل معه مباشرة بدلًا من إعادة اشتقاق كل نتيجة من التعريف.
+
+\begin{classroomqa}
+  \audiencequestion{هل هذا التركيب الرياضي زمرة أم جبر؟ وهل له معكوسات؟ \lecturetimestamp{00:23:48--00:24:16}}
+  \lecturerresponse{ليس زمرة: فعملية القوس لا توفر عنصر الهوية والمعكوسات المطلوبة. تشكل دوال فضاء الطور جبر بواسون: لها جمع وضرب تبادليان عاديان، إلى جانب قوس مضاد للتناظر يحقق قاعدة لايبنتز. وتكمل هوية أخرى، هي هوية ياكوبي، التعريف التجريدي المعتاد، مع أنها لن تُطوّر في هذه المحاضرة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{ما الصلة بين أقواس بواسون والمبدلات الكمومية؟ \lecturetimestamp{00:24:18--00:25:00}}
+  \lecturerresponse{لا تقدم المحاضرة إلا لمحة تمهيدية. فعند الانتقال إلى ميكانيكا الكم، يُستبدل القوس الكلاسيكي تخطيطيًا بـ
+  \[
+    \{A,B\}_{\mathrm{PB}}
+    \longleftrightarrow
+    \frac{1}{i\hbar}[\widehat A,\widehat B].
+  \]
+  وتتطلب هذه المراسلة تحفظات تتعلق بترتيب المؤثرات والتكميم؛ ولا يجري استخدامها هنا بوصفها مبرهنة.}
+\end{classroomqa}
+
+لم يفعل القوس في حالة المهتز سوى إعادة بناء معادلات هاملتون. وتظهر فعاليته الحقيقية عندما تكون المولّدة كمية محفوظة غير \(H\).
+
+\section{استخلاص الزخم الزاوي من التناظر الدوراني}
+
+لنتذكر الصيغة التفاضلية لبناء نويثر التي استُخدمت سابقًا في المقرر. إذا غيّر تناظر مستمر الإحداثيات وفق
+\begin{equation}
+  \delta q_i=\epsilon F_i(q),
+  \label{eq:l8-noether-variation}
+\end{equation}
+فإن كميته المحفوظة، في السياق الذي ندرسه هنا، هي
+\begin{equation}
+  G=\sum_i p_iF_i(q).
+  \label{eq:l8-noether-charge}
+\end{equation}
+ويمكن إسقاط العامل الكلي \(\epsilon\): فضرب كمية محفوظة في عدد ثابت لا يغيّر قانون الانحفاظ.
+
+لنأخذ جسيمًا واحدًا ونديره دورانًا تفاضليًا حول المحور \(z\). ووفق الاتجاه المعتمد في المحاضرة،
+\begin{equation}
+  \delta x=-\epsilon y,\qquad
+  \delta y=\epsilon x,\qquad
+  \delta z=0.
+  \label{eq:l8-z-rotation}
+\end{equation}
+تعطي المعادلة~\eqref{eq:l8-noether-charge}
+\begin{equation}
+  L_z=-p_xy+p_yx=xp_y-yp_x.
+  \label{eq:l8-lz}
+\end{equation}
+وبالتدوير الدوري لـ\(x\) و\(y\) و\(z\)، نحصل على
+\begin{equation}
+  \boxed{\begin{aligned}
+    L_x&=yp_z-zp_y,\\
+    L_y&=zp_x-xp_z,\\
+    L_z&=xp_y-yp_x.
+  \end{aligned}}
+  \label{eq:l8-angular-components}
+\end{equation}
+وهذه هي مركبات
+\begin{equation}
+  \boldsymbol L=\boldsymbol r\times\boldsymbol p.
+  \label{eq:l8-cross-product}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_02.png}
+  \caption{المركبات الديكارتية الثلاث للزخم الزاوي وصيغته الموجزة بالضرب الاتجاهي.}
+  \lectureframe{00:34:00}
+\end{figure}
+
+يولّد الدوران حول متجه وحدة اعتباطي \(\boldsymbol n\) الكمية
+\begin{equation}
+  L_{\boldsymbol n}=\boldsymbol n\cdot\boldsymbol L.
+  \label{eq:l8-arbitrary-axis}
+\end{equation}
+في نظام معزول ذي تناظر دوراني، تُحفظ المركبات الثلاث كلها. أما إذا لم يبقَ تناظر إلا للدورانات حول محور واحد، فلا يضمن الانحفاظ إلا للمركبة على امتداد ذلك المحور.
+
+\section{الزخم الزاوي يولّد الدورانات}
+
+بدلًا من الشروع فورًا في حل مسألة ديناميكا دورانية، لنستكشف ما تفعله \(L_z\) تحت تأثير القوس. باستخدام
+المعادلة~\eqref{eq:l8-lz}،
+\begin{align}
+  \{x,L_z\}
+  &=\{x,xp_y-yp_x\}
+   =-y\{x,p_x\}
+   =-y,\\
+  \{y,L_z\}
+  &=\{y,xp_y-yp_x\}
+   =x\{y,p_y\}
+   =x,\\
+  \{z,L_z\}&=0.
+  \label{eq:l8-position-rotation-brackets}
+\end{align}
+وهذه هي المعاملات نفسها الواردة في
+المعادلة~\eqref{eq:l8-z-rotation}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_03.png}
+  \caption{أقواس الإحداثيات مع \(L_z\): يعيد القوس الدوران التفاضلي لـ\((x,y,z)\).}
+  \lectureframe{00:38:41}
+\end{figure}
+
+والزخم أيضًا متجه، ويعطي الحساب نفسه
+\begin{equation}
+  \begin{aligned}
+    \{p_x,L_z\}&=-p_y,\\
+    \{p_y,L_z\}&=p_x,\\
+    \{p_z,L_z\}&=0.
+  \end{aligned}
+  \label{eq:l8-momentum-rotation-brackets}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_04.png}
+  \caption{يتحول الموضع والزخم وفق النمط المتجهي نفسه تحت الدوران الذي تولّده \(L_z\).}
+  \lectureframe{00:42:08}
+\end{figure}
+
+إذًا، تكون العبارة الهاملتونية العامة
+\begin{equation}
+  \boxed{\delta_G A=\epsilon\{A,G\}.}
+  \label{eq:l8-generator-rule}
+\end{equation}
+كل دالة في فضاء الطور \(G\) تعرّف تحويلًا قانونيًا تفاضليًا من هذا القبيل. فإذا كان \(G=L_z\)، كان التحويل دورانًا. وإذا كان \(G=H\)، كان خطوة صغيرة في الزمن.
+
+\begin{classroomqa}
+  \audiencequestion{تتحدث المحاضرة أحيانًا عن تدوير النظام وأحيانًا عن تدوير الإحداثيات. أي اصطلاح يُستخدم في معادلات الأقواس؟ \lecturetimestamp{00:28:22--00:29:35}}
+  \lecturerresponse{تحسم المعادلة~\eqref{eq:l8-z-rotation} الاصطلاح: إنه الدوران الفعّال التفاضلي
+  \((x,y)\mapsto(x-\epsilon y,y+\epsilon x)\). أما الدوران السلبي للمحاور فيحمل إشارة معاكسة. وبعد تثبيت الاصطلاح، تصبح صيغ الأقواس واضحة لا لبس فيها.}
+\end{classroomqa}
+
+\section{الزخم يولّد الانتقالات}
+
+يكون الانتقال في إحداثي واحد على الصورة
+\begin{equation}
+  \delta q=\epsilon.
+  \label{eq:l8-q-translation}
+\end{equation}
+وهنا \(F(q)=1\) في المعادلة~\eqref{eq:l8-noether-variation}، لذا تكون الكمية المحفوظة المقابلة هي \(p\). وتتنبأ دعوى المولّد بأن
+\begin{equation}
+  \{f(q),p\}=\frac{df}{dq}.
+  \label{eq:l8-translation-derivative}
+\end{equation}
+تثبت المحاضرة ذلك أولًا للقوى باستخدام الاستقراء. والحالة الأساسية هي
+\(\{q,p\}=1\). ولنفترض أن
+\begin{equation}
+  \{q^{n-1},p\}=(n-1)q^{n-2}.
+  \label{eq:l8-induction-hypothesis}
+\end{equation}
+عندئذ تعطي قاعدة الضرب
+\begin{align}
+  \{q^n,p\}
+  &=\{q\,q^{n-1},p\}\\
+  &=q\{q^{n-1},p\}+\{q,p\}q^{n-1}\\
+  &=(n-1)q^{n-1}+q^{n-1}\\
+  &=nq^{n-1}.
+  \label{eq:l8-power-translation}
+\end{align}
+ويمدّ مبدأ الخطية النتيجة إلى كثيرات الحدود وإلى تمثيلات متسلسلات القوى المتقاربة. وبطريقة أعم، يعطي تعريف القوس المعادلة~\eqref{eq:l8-translation-derivative} لكل دالة قابلة للاشتقاق \(f(q)\):
+\begin{equation}
+  \{f(q),p\}
+  =
+  \frac{\partial f}{\partial q}
+  \frac{\partial p}{\partial p}
+  =f'(q).
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_05.png}
+  \caption{نتيجة الانتقال بعد حجة الاستقراء:
+  \(\{F(q),p\}=dF/dq\).}
+  \lectureframe{00:53:18}
+\end{figure}
+
+رأينا الآن ثلاث صور لفكرة واحدة:
+\begin{center}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.37\textwidth}
+                      >{\raggedright\arraybackslash}p{0.55\textwidth}@{}}
+    \toprule
+    المولّد والتحويل & الفعل التفاضلي\\
+    \midrule
+    \(H\)، الانتقال الزمني & \(\delta_tA=\epsilon\{A,H\}\)\\
+    \(p_i\)، الانتقال المكاني & \(\delta A=\epsilon\{A,p_i\}\)\\
+    \(L_i\)، الدوران & \(\delta A=\epsilon\{A,L_i\}\)\\
+    \bottomrule
+  \end{tabular}
+\end{center}
+فالكمية المحفوظة المرتبطة بتناظر مستمر هي أيضًا مولّد ذلك التناظر.
+
+\section{قوس واحد وقراءتان}
+
+لتكن \(G(q,p)\) مولّدًا مقترحًا. إذا كانت محفوظة ولا تعتمد صراحةً على الزمن، فعندئذ
+\begin{equation}
+  \dot G=\{G,H\}=0.
+  \label{eq:l8-g-conserved}
+\end{equation}
+وبحسب خاصية التضاد،
+\begin{equation}
+  \{H,G\}=0.
+  \label{eq:l8-h-invariant}
+\end{equation}
+المعادلتان متكافئتان رياضيًا، لكن قراءتيهما الفيزيائيتين مختلفتان:
+\begin{itemize}
+  \item \(\{G,H\}=0\) تعني أن \(G\) لا تتغير بفعل التطور الزمني الذي يولّده \(H\).
+  \item \(\{H,G\}=0\) تعني أن \(H\) لا تتغير بفعل التحويل الذي يولّده \(G\).
+\end{itemize}
+الأولى قانون انحفاظ، والثانية تناظر للهاملتوني. لقد اختُزلت صلة نويثر إلى صفر واحد.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_06.png}
+  \caption{ترتيبا القوس المنعدم نفسه: انحفاظ \(G\) وثبات \(H\) تحت التحويل الذي تولّده \(G\).}
+  \lectureframe{01:03:05}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{إذا عُرفت كمية محفوظة، فهل يمكن دائمًا استعادة التناظر المرتبط بها؟ \lecturetimestamp{01:01:42--01:02:15}}
+  \lecturerresponse{ضمن هذا السياق الهاملتوني، نعم: خذ قوس كل متغير في فضاء الطور مع \(G\). وتبيّن المجموعة \(\delta_GA=\epsilon\{A,G\}\) كيفية تحوّل المتغيرات. فعلى سبيل المثال، تكشف الأقواس مع \(L_z\) عن دوران حتى إن لم يكن هذا التفسير معروفًا مسبقًا. وقد تبرز مسائل شمولية وحدودية في سياقات أكثر تقدمًا، لكن العبارة المحلية التفاضلية هي المعتمدة هنا.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل تخبرنا معادلات الأقواس تلك بالحركة الفيزيائية المسؤولة عن قانون الانحفاظ؟
+  \lecturetimestamp{00:56:01--00:58:13}}
+  \lecturerresponse{لا. إنها تحدد تحويل التناظر، لا المسار الفعلي. فانحفاظ \(L_z\) يدل على وجود تناظر دوراني؛ لكنه لا يعني أن الجسيم يتحرك في دائرة. فالتطور الزمني الفعلي تولّده \(H\). أما القوس مع مولّد آخر فيصف اتجاهًا آخر للتحويل في فضاء الطور.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل توجد عبارة عامة للتحويل لا تفترض الانحفاظ مسبقًا؟ \lecturetimestamp{01:02:40--01:04:45}}
+  \lecturerresponse{نعم. تعرّف المعادلة~\eqref{eq:l8-generator-rule} تحويلًا متناهي الصغر لكل دالة \(G\)، سواء أكانت محفوظة أم لا. ولا يصبح التحويل تناظرًا إلا عندما يكون الهاملتوني ثابتًا تحته:
+  \(\{H,G\}=0\). وعندئذ، فإن قراءة الشرط نفسه بترتيب معكوس تعني أن \(G\) محفوظة.}
+\end{classroomqa}
+
+\section{جبر الزخم الزاوي}
+
+يتيح لنا الحساب التالي التوقف عن جرّ إحداثيات الجسيم عبر كل مسألة دورانية. لنبدأ بـ
+\[
+  L_x=yp_z-zp_y,\qquad
+  L_z=xp_y-yp_x.
+\]
+في \(\{L_x,L_z\}\)، تنعدم معظم الحدود المتقاطعة لأن مؤشراتها لا تشكّل أزواجًا قانونية. وتعطي التقلصات الباقية
+\begin{align}
+  \{L_x,L_z\}
+  &=\{yp_z-zp_y,xp_y-yp_x\}\\
+  &=xp_z-zp_x\\
+  &=-L_y.
+  \label{eq:l8-lx-lz}
+\end{align}
+ويؤدي عكس الترتيب إلى زوال إشارة السالب. ويعطي التدوير الدوري للإحداثيات
+\begin{equation}
+  \boxed{\begin{aligned}
+    \{L_x,L_y\}&=L_z,\\
+    \{L_y,L_z\}&=L_x,\\
+    \{L_z,L_x\}&=L_y.
+  \end{aligned}}
+  \label{eq:l8-angular-algebra}
+\end{equation}
+وبترميز المؤشرات،
+\begin{equation}
+  \{L_i,L_j\}=\varepsilon_{ijk}L_k.
+  \label{eq:l8-angular-algebra-index}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_07.png}
+  \caption{جبر أقواس بواسون الدوري لمركبات الزخم الزاوي الثلاث.}
+  \lectureframe{01:10:52}
+\end{figure}
+
+كان من الممكن توقّع النتيجة أيضًا. بما أن \(\boldsymbol L\) متجه، فإن أخذ قوس مركبته \(x\) مع \(L_z\) لا بد أن يعطي التغير التفاضلي لتلك المركبة تحت دوران حول \(z\)، أي \(-L_y\). ويؤكد الحساب الصريح هذه الحجة الهندسية. وهذه المعادلات هي أيضًا سوابق كلاسيكية لعلاقات التبادل الكمومية للزخم الزاوي.
+
+\section{جيروسكوب سريع}
+
+لننظر، تطبيقًا لما سبق، في جيروسكوب: دولاب موازنة سريع الدوران يبعد مركزه مسافة ثابتة \(R\) عن محور ارتكاز. وليكن \(\boldsymbol r\) متجهًا من محور الارتكاز إلى مركز الدولاب. يدور الدولاب بسرعة كبيرة حول محوره، بحيث يبقى زخمه الزاوي الغالب مصطفًا مع ذلك الاتجاه. وفي التقريب المستخدم في المحاضرة،
+\begin{equation}
+  \boldsymbol L=\ell\,\boldsymbol r,
+  \qquad
+  L_z=\ell z,
+  \label{eq:l8-L-parallel-r}
+\end{equation}
+حيث تُعامل \(\ell=L/R\) على أنها ثابتة. وتُهمل مبدئيًا العزوم الزاوية الأصغر المرتبطة بالحركة الترنحية أو بحركة المحور.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[scale=0.95,>=Latex]
+    \coordinate (P) at (0,3.2);
+    \coordinate (C) at (3.7,1.55);
+    \draw[->] (0,-0.2) -- (0,4.35) node[above] {\(z\)};
+    \fill (P) circle (1.7pt) node[left] {pivot};
+    \draw[very thick,->] (P) -- (C)
+      node[midway,above right] {\(\boldsymbol r\parallel\boldsymbol L\)};
+    \fill (C) circle (1.7pt);
+    \draw[dashed] (P) -- (0,1.55);
+    \draw[dashed] (0,1.55) -- (C);
+    \node[left] at (0,1.55) {\(z\)};
+    \begin{scope}[shift={(C)},rotate=-24]
+      \draw[very thick] (0,0) ellipse (0.65 and 1.35);
+      \draw[thick] (0,0) ellipse (0.42 and 0.9);
+    \end{scope}
+    \draw[->,thick] (2.15,2.85)
+      arc[start angle=140,end angle=35,radius=1.65];
+  \end{tikzpicture}
+  \caption{تقريب الجيروسكوب السريع. المسافة من محور الارتكاز إلى المركز ثابتة، ويبقى الزخم الزاوي الغالب للدوران مصطفًا مع المحور و\(\boldsymbol r\).}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_08.png}
+  \caption{رسم الدولاب على اللوح مع \(H_{\rm rot}=L^2/(2I)\)، والإلغاء الذي يبرهن انحفاظ \(\boldsymbol L\) في غياب العزم.}
+  \lectureframe{01:18:54}
+\end{figure}
+
+\subsection{من دون جاذبية: لماذا تبقى كل مركبة ثابتة}
+
+بالنسبة إلى الدوّار المحوري التناظر المبسّط،
+\begin{equation}
+  H_{\mathrm{rot}}
+  =\frac{1}{2I}
+  \left(L_x^2+L_y^2+L_z^2\right)
+  =\frac{L^2}{2I}.
+  \label{eq:l8-rotational-hamiltonian}
+\end{equation}
+المعامل هو \(1/(2I)\)، وليس \(I/2\)؛ وقد وردت الزلة على اللوح ثم صُححت. وباستخدام المعادلة~\eqref{eq:l8-angular-algebra}،
+\begin{align}
+  \dot L_x
+  &=\{L_x,H_{\mathrm{rot}}\}\\
+  &=\frac{1}{2I}\left(
+    2L_y\{L_x,L_y\}
+    +2L_z\{L_x,L_z\}
+  \right)\\
+  &=\frac{1}{I}\left(L_yL_z-L_zL_y\right)=0.
+  \label{eq:l8-free-lx}
+\end{align}
+وبالتدوير الدوري،
+\begin{equation}
+  \dot L_x=\dot L_y=\dot L_z=0.
+  \label{eq:l8-free-angular-momentum}
+\end{equation}
+يكون قوس الكمية القياسية \(L^2\) مع كل مركبة \(L_i\) منعدمًا؛ وتسمى هذه الكمية كازيمير في لغة هذا الجبر. وهكذا يحافظ الجيروسكوب الخالي من العزم على مقدار زخمه الزاوي واتجاهه معًا.
+
+\begin{classroomqa}
+  \audiencequestion{هل عزم القصور الذاتي مجرد عدد هنا؟
+  \lecturetimestamp{01:14:23--01:15:05}}
+  \lecturerresponse{نعم، في هذا النموذج المختزل. فهو يشفّر توزيع كتلة الدولاب حول محور دورانه. وللجسم الصلب العام موتر عزم قصور ذاتي وهاملتوني دوراني
+  \(\sum_i L_i^2/(2I_i)\) في محاور رئيسية. اختارت المحاضرة الدوّار المتناظر السريع الأبسط لأن الغاية هي عرض طريقة أقواس بواسون، لا تطوير ديناميكا الجسم الصلب كاملة.}
+\end{classroomqa}
+
+\subsection{الجاذبية وإشارة طاقة الوضع}
+
+لنأخذ الإحداثي الرأسي \(z\) موجبًا إلى أعلى، ولنجعل محور الارتكاز عند الأصل. تكون طاقة وضع الجاذبية لمركز الدولاب
+\begin{equation}
+  V=Mgz.
+  \label{eq:l8-mgz}
+\end{equation}
+وبما أن \(L_z=\ell z\)، فإن
+\begin{equation}
+  V=cL_z,
+  \qquad
+  c=\frac{Mg}{\ell}=\frac{MgR}{L}.
+  \label{eq:l8-potential-lz}
+\end{equation}
+هنا \(c>0\) عندما يُختار \(\boldsymbol L\) موازيًا لـ\(\boldsymbol r\). وإذا دار الدولاب في الاتجاه المعاكس، انعكست العلاقة ذات الإشارة بين \(\boldsymbol L\) و\(\boldsymbol r\)، وكذلك تردد المبادرة ذو الإشارة المقابل.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_09.png}
+  \caption{الهندسة ذات الطول الثابت وراء \(\boldsymbol L=\ell\boldsymbol r\) و\(L_z=\ell z\).}
+  \lectureframe{01:25:38}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_10.png}
+  \caption{تُظهر حالة وسيطة على اللوح \(V=-cL_z\). وتُصحح الإشارة لاحقًا بعد تثبيت \(z\) على أنه متجه إلى أعلى: مع \(\boldsymbol L=\ell\boldsymbol r\) و\(\ell>0\)، تكون النتيجة المتسقة هي \(V=+cL_z\).}
+  \lectureframe{01:22:43}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{لماذا يمكن استبدال الارتفاع بمركبة من الزخم الزاوي؟ وهل الخط المائل محور أم متجه موضع؟
+  \lecturetimestamp{01:22:20--01:25:43}}
+  \lecturerresponse{الأدق أن يُوسم الخط المائل بـ\(\boldsymbol r\)، أي المتجه من محور الارتكاز الثابت إلى مركز الدولاب. وقد يقع محور مادي على امتداده، لكن العلاقة المستخدمة في الحساب هي تقريب الدوران السريع
+  \(\boldsymbol L=\ell\boldsymbol r\). ولذلك تكون مركبتاهما على محور \(z\) متناسبتين. وتغيّر النقاش المباشر التسميات عدة مرات قبل أن يستقر على هذا التمييز.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{ما الافتراضات التي تجعل \(\ell\) ثابتة، وما الذي يفشل إذا أمكن لمركز الدولاب الانزلاق شعاعيًا؟
+  \lecturetimestamp{01:25:43--01:26:38,\allowbreak\ 01:34:22--01:35:00}}
+  \lecturerresponse{يُفترض أن الدوران الغالب أكبر بكثير من الزخم الزاوي المرتبط بالحركة البطيئة، وأن المسافة من محور الارتكاز إلى المركز ثابتة. عندئذ لا يتغير مقدار الدوران إلا قليلًا، ويدور \(\boldsymbol L\) مع \(\boldsymbol r\). وإذا أمكن للمركز الانزلاق شعاعيًا، لما عادت \(z\) متناسبة مع \(L_z\) بمعامل ثابت واحد، وبالتالي لن يصف الهاملتوني المختزل \(V=cL_z\) الحركة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{لماذا تعرض اللوحة أولًا إشارة سالب ثم إشارة موجب؟ وهل يؤثر اتجاه الدوران؟
+  \lecturetimestamp{01:27:13--01:28:15,\allowbreak\ 01:33:09--01:33:21}}
+  \lecturerresponse{الإشارة الأولية خطأ وقع أثناء الكتابة على اللوح، مختلطًا بعدم استقرار اصطلاح المحور. وبمجرد تعريف \(z\) بأنه متجه إلى أعلى، تزداد \(V=Mgz\) مع الارتفاع. وإذا كان \(\boldsymbol L=\ell\boldsymbol r\) مع \(\ell>0\)، نتج عن ذلك \(V=+cL_z\). ويعكس عكس الدوران التناسب ذي الإشارة واتجاه المبادرة، لكنه لا يبرر اختيار إشارة اعتباطية.}
+\end{classroomqa}
+
+\subsection{استخلاص المبادرة من ثلاث معادلات قصيرة}
+
+الهاملتوني المختزل الكامل هو
+\begin{equation}
+  H=
+  \frac{1}{2I}\left(L_x^2+L_y^2+L_z^2\right)+cL_z.
+  \label{eq:l8-full-gyro-hamiltonian}
+\end{equation}
+وقد بيّنا من قبل أن \(L^2\) قوسها منعدم مع كل \(L_i\). ولا يسهم إلا الحد الخطي:
+\begin{align}
+  \dot L_z&=\{L_z,H\}=0,\\
+  \dot L_x&=\{L_x,H\}=c\{L_x,L_z\}=-cL_y,\\
+  \dot L_y&=\{L_y,H\}=c\{L_y,L_z\}=cL_x.
+  \label{eq:l8-precession-equations}
+\end{align}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_08_figure_11.png}
+  \caption{المعادلات النهائية للمركبات: تبقى \(L_z\) ثابتة، بينما تدور \(L_x\) و\(L_y\) إحداهما إلى الأخرى.}
+  \lectureframe{01:30:35}
+\end{figure}
+
+المركبة الرأسية ومقدار المركبة الأفقية ثابتان:
+\begin{equation}
+  \frac{d}{dt}(L_x^2+L_y^2)
+  =2L_x(-cL_y)+2L_y(cL_x)=0.
+\end{equation}
+وبجمع المركبتين الأفقيتين،
+\begin{equation}
+  L_+=L_x+iL_y,
+  \qquad
+  \dot L_+=icL_+,
+\end{equation}
+نحصل على
+\begin{equation}
+  L_+(t)=L_+(0)e^{ict}.
+  \label{eq:l8-precession-solution}
+\end{equation}
+وهكذا يبادر متجه الزخم الزاوي حول المحور الرأسي بسرعة زاوية \(|c|=MgR/L\). وتبقى زاوية ميله ثابتة في هذه الحركة المنتظمة المثالية.
+
+\begin{classroomqa}
+  \audiencequestion{هل أُهمل حد الطاقة الدورانية عند كتابة معادلات المبادرة؟
+  \lecturetimestamp{01:35:01--01:35:49}}
+  \lecturerresponse{لا. فهو جزء من الهاملتوني الكامل كما في المعادلة~\eqref{eq:l8-full-gyro-hamiltonian}. لكنه يسهم بصفر في \(\dot L_i\) لأن \(\{L_i,L^2\}=0\)، وهو إلغاء سبق إثباته في حساب الحالة الخالية من العزم. ويجعل سؤال الطالب هذه الخطوة الضمنية صريحة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل المبادرة المنتظمة حالة اتزان؟ وماذا يحدث بعد دفعة صغيرة؟ \lecturetimestamp{01:32:38--01:33:08}}
+  \lecturerresponse{الأدق أن تُسمى حركة مستقرة أو ساكنة، لا اتزانًا ساكنًا. فالدفعة الصغيرة تضيف عمومًا ترنحًا، أي تذبذبًا في زاوية الميل. ويكون هذا التذبذب صغيرًا في عجلة سريعة الدوران جدًا، ولذلك لا يحتفظ العلاج المختزل إلا بمبادرة شبه منتظمة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل تتطلب المبادرة مسندًا أو محورًا ماديًا؟
+  \lecturetimestamp{01:31:49--01:32:38,\allowbreak\ 01:33:49--01:35:00}}
+  \lecturerresponse{يفترض هذا النموذج الميكانيكي ثبات المسافة بين محور الارتكاز والمركز، لذا لا بد من وجود قيد يوفر المسند. أما النتيجة الجبرية الأعمق فنطاقها أوسع: كلما احتوى الهاملتوني على حد خطي في إحدى مركبات الزخم الزاوي، أنتج جبر الأقواس نفسه مبادرة. ولا يلزم أن يكون المصدر المجهري للزخم الزاوي عجلة مادية على محور.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل هذه هي المبادرة نفسها التي تحدث لزخم الإلكترون أو النواة المغزلي في مجال مغناطيسي، أم لمدار كوكب؟
+  \lecturetimestamp{01:35:50--01:37:00}}
+  \lecturerresponse{للعزم المغناطيسي المقترن بمجال مغناطيسي هاملتوني خطي في مركبة من الزخم المغزلي، ولذلك يخضع لجبر الزخم الزاوي نفسه. وتقوم مبادرة الزخم المغزلي النووي على الرنين المغناطيسي النووي. أما مبادرة حضيض مدار كوكبي فهي ظاهرة مختلفة تصادف أنها تشترك في كلمة \emph{المبادرة}؛ وليست الحساب نفسه.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل الجيروسكوب المثبت جانبيًا هو في جوهره الجسم نفسه الذي يسمى البلبل الدوّار؟ \lecturetimestamp{01:37:02--01:37:23}}
+  \lecturerresponse{نعم. فالاختلاف في معظمه هندسي في التسمية: عندما يمتد محور الدوران جانبيًا من مسنده، يُقال عادةً جيروسكوب؛ وعندما يكون شبه رأسي، يُقال بلبل دوّار. وبنية الزخم الزاوي والعزم واحدة.}
+\end{classroomqa}
+
+\section{ما الذي أنجزه الحساب}
+
+لم نُدخل زوايا أويلر، ولم نتتبع إحداثيات كل جزء من العجلة. وما إن عُرف
+\[
+  \{L_i,L_j\}=\varepsilon_{ijk}L_k
+\]
+حتى تبعت معادلات المتغيرات موضع الاهتمام مباشرةً. وهذا هو المقصود من إظهار قوة الطريقة. فقد بيّن المهتز أن أقواس بواسون تستطيع إعادة إنتاج ديناميكا مألوفة. وأظهر الزخم الزاوي أنها تفعل أكثر من ذلك بكثير:
+\begin{itemize}
+  \item الكمية المحفوظة تولّد التناظر التفاضلي المرتبط بها؛
+  \item انحفاظ \(G\) وثبات \(H\) هما قراءتان لـ\(\{G,H\}=0\)؛
+  \item يمكن لجبر المرصودات أن ينغلق على نفسه، مما يتيح حل الديناميكا من دون الرجوع إلى الإحداثيات المجهرية؛
+  \item الهاملتوني الخطي في إحدى مركبات الزخم الزاوي يولّد مبادرة حول ذلك المحور.
+\end{itemize}
+تتوقف المحاضرة قبل معادلات أويلر الكاملة لجسم صلب عام. وقد اكتمل استنتاجها الأضيق بالفعل: فالمولدات المناسبة وجبر بواسون الخاص بها يكشفان التناظر والحركة باقتصاد مدهش.

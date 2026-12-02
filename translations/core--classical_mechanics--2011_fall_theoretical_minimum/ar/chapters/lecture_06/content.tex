@@ -1,0 +1,520 @@
+\chapter{الأنظمة المقيّدة والحركة الهاملتونية}
+
+\lectureoverview{يوضح نظامان مقيّدان سبب الفاعلية الكبيرة للميكانيكا اللاغرانجية: فبمجرد اختيار إحداثيات مناسبة، نحصل على معادلات الحركة وقوانين الانحفاظ من دون حساب صريح لقوى القيود. وتقود الأمثلة نفسها بعد ذلك إلى الميكانيكا الهاملتونية، حيث تشكّل الإحداثيات والزخوم فضاء الطور، ويتحول المهتز التوافقي إلى دوران صلب، وتحل معادلتَا هاملتون من الرتبة الأولى محل كل معادلة أويلر--لاغرانج من الرتبة الثانية.}
+
+\section{ما معنى حل مسألة ميكانيكية}
+
+الغرض المباشر من طريقة لاغرانج عملي. يمكن معالجة إسفين ينزلق على أرضية وبندول مزدوج، كلٌّ على حدة، بقوانين نيوتن، لكن القوى العمودية المجهولة والشدود تجعل تتبّع الحسابات مزعجًا بسرعة. وما إن تُعرف قواعد الميكانيكا اللاغرانجية حتى تتحول المسألتان نفسيهما إلى سلسلة من الخطوات المنضبطة:
+\begin{enumerate}
+  \item اختيار إحداثيات مستقلة تحدد هيئة النظام في لحظة معينة؛
+  \item التعبير عن طاقتي الحركة والوضع بدلالة تلك الإحداثيات؛
+  \item تشكيل \(L=T-V\) وتطبيق معادلات أويلر--لاغرانج.
+\end{enumerate}
+
+للغرض الحالي، تكون المسألة \emph{محلولة} بمجرد كتابة معادلات الحركة كتابة صحيحة. وقد نرغب مع ذلك في إيجاد مسار بصيغة مغلقة، لكن هذا سؤال منفصل. ويمكن تكامل المعادلات التفاضلية غير الخطية عدديًا بعد استكمال وصف النظام الميكانيكي. فكثيرًا ما لا يكون الجزء الصعب هو التكامل، بل إيجاد متغيرات تستوعب القيود من دون إدخال قوى مجهولة زائدة.
+
+\section{جسيم ينزلق على إسفين متحرك}
+
+لننظر في إسفين كتلته \(M\)، مقيّد بالانزلاق من دون احتكاك على مستوى أفقي. وجسيم نقطي كتلته \(m\) مقيّد بالبقاء على الوجه المائل. للنظام درجتا حرية: تحدد إحداهما موضع الإسفين، وتحدد الأخرى موضع الجسيم على الإسفين.
+
+لنعرّف
+\begin{equation}
+  \begin{aligned}
+    X&=\text{horizontal position of the wedge corner},\\
+    x&=\text{horizontal displacement of the particle}\\[-0.2em]
+     &\phantom{={}}\text{from that corner}.
+  \end{aligned}
+  \label{eq:l6-wedge-coordinates}
+\end{equation}
+إذن، الإحداثي الأفقي المطلق للجسيم هو \(X+x\). وهذا الاختيار ليس وحيدًا؛ إذ يمكننا بدلًا منه استخدام المسافة على طول المنحدر أو الإحداثي الأفقي المطلق للجسيم. ويصح أي زوج مستقل غير زائد يحدد الهيئات نفسها، وإن كانت بعض الأزواج تُظهر بنية المسألة بوضوح أكبر من غيرها.
+
+عند ثبات زاوية الميل \(\beta\)، لا يكون الإزاح الرأسي \(y\) إحداثيًا مستقلًا:
+\begin{equation}
+  y=x\tan\beta,
+  \qquad
+  \dot y=\dot x\tan\beta.
+  \label{eq:l6-wedge-constraint}
+\end{equation}
+سنقتصر على الحالة \(\beta=45^\circ\)، بحيث \(y=x\) و
+\(\dot y=\dot x\). وهذا التبسيط يزيل العوامل المثلثية من دون أن يغيّر مغزى المثال.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.84\textwidth]{lecture_06_figure_06.png}
+  \caption{الإسفين المتحرك، والجسيم المقيّد، ومركبتا السرعة الأفقية والرأسية المستخدمتان في مثال \(45^\circ\).}
+  \lectureframe{00:10:25}
+\end{figure}
+
+طاقة حركة الإسفين هي
+\begin{equation}
+  T_{M}=\frac{M}{2}\dot X^2.
+  \label{eq:l6-wedge-kinetic}
+\end{equation}
+أما السرعة الأفقية للجسيم فهي \(\dot X+\dot x\)، وسرعته الرأسية هي \(\dot x\). ومن ثم تكون طاقة حركته
+\begin{equation}
+  T_m=\frac{m}{2}\left[(\dot X+\dot x)^2+\dot x^2\right].
+  \label{eq:l6-particle-kinetic}
+\end{equation}
+وباختيار \(x=0\) مرجعًا لطاقة وضع الثقالة، نحصل على \(V=mgx\). لذلك
+\begin{equation}
+  L=\frac{M}{2}\dot X^2
+    +\frac{m}{2}\left[(\dot X+\dot x)^2+\dot x^2\right]
+    -mgx.
+  \label{eq:l6-wedge-lagrangian}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.86\textwidth]{lecture_06_figure_07.png}
+  \caption{هندسة الإسفين، و\(V=mgx\)، ومساهمتا طاقتي الحركة مجتمعتين على اللوح.}
+  \lectureframe{00:14:15}
+\end{figure}
+
+\subsection{يُعرَّف الزخم القانوني بواسطة لاغرانجيان}
+
+تُعرَّف الزخوم القانونية بواسطة لاغرانجيان، لا بالتخمين انطلاقًا من سرعة جسيم واحد:
+\begin{align}
+  p_X&=\frac{\partial L}{\partial\dot X}
+      =M\dot X+m(\dot X+\dot x),
+      \label{eq:l6-wedge-pX}\\
+  p_x&=\frac{\partial L}{\partial\dot x}
+      =m(\dot X+\dot x)+m\dot x.
+      \label{eq:l6-wedge-px}
+\end{align}
+التعبير الأول هو الزخم الأفقي الكلي المعتاد: إذ يسهم الإسفين بمقدار \(M\dot X\)، ويسهم الجسيم بمقدار \(m(\dot X+\dot x)\). ويظهر هذا التعبير هنا بوصفه الزخم المرافق للإحداثي \(X\).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.86\textwidth]{lecture_06_figure_08.png}
+  \caption{الزخوم القانونية المرافقة لإحداثي الإسفين \(X\) وإحداثي الجسيم النسبي \(x\).}
+  \lectureframe{00:18:05}
+\end{figure}
+
+لا يعتمد لاغرانجيان صراحةً على \(X\). ويؤثر الانتقال الأفقي للجهاز كله كما يلي:
+\begin{equation}
+  \delta X=\epsilon,
+  \qquad
+  \delta x=0.
+  \label{eq:l6-wedge-translation}
+\end{equation}
+ومن ثم تعطي قاعدة التناظر اللانهائي الصغر العامة
+\begin{equation}
+  \delta q_i=\epsilon f_i(q),
+  \qquad
+  Q=\sum_i p_i f_i
+  \label{eq:l6-noether-rule}
+\end{equation}
+العلاقة \(Q=p_X\). وبصورة مكافئة، يكون \(X\) إحداثيًا دوريًا، و
+\begin{equation}
+  \dot p_X=\frac{\partial L}{\partial X}=0.
+  \label{eq:l6-wedge-conservation}
+\end{equation}
+
+لا يوجد تناظر مماثل للانتقال الرأسي. فلا يُسمح للإسفين بالحركة رأسيًا، كما أن تغيير ارتفاع الجسيم يغيّر طاقة وضع الثقالة. الزخم الأفقي محفوظ، أما الزخم الرأسي لهذا النظام المقيّد فليس محفوظًا.
+
+معادلة أويلر--لاغرانج للإحداثي النسبي هي
+\begin{equation}
+  \dot p_x=\frac{\partial L}{\partial x}=-mg.
+  \label{eq:l6-wedge-force}
+\end{equation}
+استلزم هذا السطر تصحيح إشارة على اللوح. والطريقة الموثوقة هي البدء من \(L=T-V\): بما أن \(V=mgx\)، فإن مشتقة لاغرانجيان هي \(-mg\). وكون \(x\) قد عُرّف إزاحةً أفقية لا يزيل تأثير الثقالة من معادلته، لأن القيد يربط تلك الإزاحة الأفقية بالارتفاع الرأسي \(y=x\).
+
+لم تظهر أي قوة عمودية أو قوة رد فعل. فهذه القوى تأخذ القيم اللازمة للمحافظة على القيود. كانت طريقة نيوتن ستُدخلها وتوجدها إلى جانب التسارعات؛ أما الإحداثيات المعممة فقد جعلتها غير لازمة.
+
+\section{البندول المزدوج وفن اختيار الإحداثيات}
+
+لنعلّق الآن كتلتين وحديتَي الكتلة بقضيبين عديمي الكتلة، طول كل منهما وحدة واحدة. يصنع القضيب الأول زاوية \(\theta\) مع الاتجاه الرأسي نحو الأسفل. ولدرجة الحرية الثانية خياران: يمكن استخدام زاوية مطلقة ثانية \(\phi\)، أو الزاوية النسبية \(\alpha\) بين القضيبين.
+
+الزاوية النسبية خيار أوضح دلالة. لنوقف تأثير الثقالة مؤقتًا. يؤدي الدوران الصلب للجهاز بأكمله إلى تغيير اتجاهه المطلق، لا الزاوية بين القضيبين:
+\begin{equation}
+  \theta\longrightarrow\theta+\epsilon,
+  \qquad
+  \alpha\longrightarrow\alpha.
+  \label{eq:l6-double-rotation}
+\end{equation}
+بهذا الاختيار يؤثر التناظر الدوراني في إحداثي واحد فقط. وهذا لا يجعل أنظمة الإحداثيات الأخرى خاطئة، بل يجعل التناظر، وبالتالي الكمية المحفوظة، أسهل ملاحظة.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_06_figure_09.png}
+  \caption{البندول المزدوج، حيث \(\theta\) هي الزاوية المطلقة الأولى، و\(\alpha\) زاوية القضيب الثاني بالنسبة إلى الأول.}
+  \lectureframe{00:29:20}
+\end{figure}
+
+لإيجاد طاقة الحركة، نستخدم الإحداثيات الديكارتية أدواتٍ مؤقتة لتنظيم الحساب. وباعتبار الإحداثي الرأسي موجبًا نحو الأسفل، يكون موضع الثقل الأول
+\begin{equation}
+  x_1=\sin\theta,
+  \qquad
+  y_1=\cos\theta,
+  \label{eq:l6-bob-one-position}
+\end{equation}
+ومن ثم
+\begin{equation}
+  \dot x_1=\dot\theta\cos\theta,
+  \qquad
+  \dot y_1=-\dot\theta\sin\theta,
+  \qquad
+  \dot x_1^2+\dot y_1^2=\dot\theta^2.
+  \label{eq:l6-bob-one-velocity}
+\end{equation}
+أما موضع الثقل الثاني فهو
+\begin{align}
+  x_2&=\sin\theta+\sin(\theta+\alpha),\\
+  y_2&=\cos\theta+\cos(\theta+\alpha),
+  \label{eq:l6-bob-two-position}
+\end{align}
+وعلى سبيل المثال،
+\begin{equation}
+  \dot x_2=\dot\theta\cos\theta
+  +(\dot\theta+\dot\alpha)\cos(\theta+\alpha),
+  \label{eq:l6-bob-two-xvelocity}
+\end{equation}
+ويناظر ذلك تعبير مماثل لـ \(\dot y_2\).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.88\textwidth]{lecture_06_figure_10.png}
+  \caption{إحداثيات ديكارتية مساعدة للثقلين. تُستخدم لحساب السرعات، ولا تُضاف بوصفها درجات حرية أخرى.}
+  \lectureframe{00:35:25}
+\end{figure}
+
+بجمع طاقتي الحركة نحصل على النتيجة المتسقة أدناه. وينتج الحد المتقاطع من
+\begin{equation*}
+  \cos A\cos B+\sin A\sin B=\cos(A-B).
+\end{equation*}
+\begin{equation}
+  T=\dot\theta^2
+    +\frac12(\dot\theta+\dot\alpha)^2
+    +\dot\theta(\dot\theta+\dot\alpha)\cos\alpha.
+  \label{eq:l6-double-kinetic}
+\end{equation}
+
+\begin{classroomqa}
+  \audiencequestion{هل يتضمن هذا التعبير بالفعل طاقة حركة الثقلين كليهما؟ وهل فُقد منه عامل النصف؟
+  \lecturetimestamp{00:38:06--00:38:27}}
+  \lecturerresponse{إنه يتضمن طاقة حركتهما معًا، وينتج من
+  \(\tfrac12(\dot x_1^2+\dot y_1^2+\dot x_2^2+\dot y_2^2)\).
+  تسهم الكميتان المتساويتان معًا في الحد الأول \(\dot\theta^2\)؛ ولا يوجد عامل مفقود.}
+\end{classroomqa}
+
+في غياب الثقالة، لا يعتمد \(L=T\) صراحةً على \(\theta\). لذلك
+\begin{equation}
+  \dot p_\theta=\frac{\partial L}{\partial\theta}=0,
+  \label{eq:l6-double-angular-conservation}
+\end{equation}
+ويكون \(p_\theta\) الزخم الزاوي الكلي. لاحظ المعنى الدقيق للقول إن \(\theta\) لا يظهر: إن \(\dot\theta\) يظهر بالتأكيد، لكن الإحداثي غير المشتق لا يظهر.
+
+تؤدي إعادة الثقالة إلى كسر التناظر الدوراني العام. وبحسب اصطلاح الاتجاه الرأسي نحو الأسفل المذكور أعلاه، يكون أحد الخيارات الملائمة لمستوى الصفر
+\begin{equation}
+  V=-g(y_1+y_2)
+   =-g\left[2\cos\theta+\cos(\theta+\alpha)\right].
+  \label{eq:l6-double-potential}
+\end{equation}
+ولا يغيّر الثابت المضاف شيئًا. المهم أن \(\theta\) يظهر الآن صراحةً، لذلك لم يعد الزخم المرافق له محفوظًا. وتبقى الطاقة محفوظة لأن لاغرانجيان لا يعتمد صراحةً على الزمن.
+
+\begin{classroomqa}
+  \audiencequestion{هل ينبغي أن يكون ما على اللوح
+  \(\dot\theta-\dot\alpha\) أم
+  \(\dot\theta+\dot\alpha\)؟
+  \lecturetimestamp{00:43:00--00:43:54}}
+  \lecturerresponse{يتطلب اصطلاح الاتجاه المستخدم هنا الإشارة الموجبة. وهذا هو الاصطلاح في المعادلة~\eqref{eq:l6-bob-two-position}، وقد استُخدم في طاقة الحركة في المعادلة~\eqref{eq:l6-double-kinetic}. إن عكس تعريف الاتجاه الموجب لـ \(\alpha\) يغيّر الإشارات المقابلة، لكن يجب عندئذ تغيير كل موضع تظهر فيه على نحو متسق. وقد خلط اللوح بين الاصطلاحين.}
+\end{classroomqa}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.84\textwidth]{lecture_06_figure_02.png}
+  \caption{حساب البندول في غياب الثقالة، و\(\dot p_\theta=\partial L/\partial\theta\). يحافظ السطر العلوي على الاصطلاح المحلي المتضارب الإشارات الذي نوقش في السؤال؛ أما الصيغة الموحّدة فهي المعادلة~\eqref{eq:l6-double-kinetic}.}
+  \lectureframe{00:45:50}
+\end{figure}
+
+بعد معرفة \(T\) و\(V\)، نحصل على المعادلات المتبقية بالتفاضل. وقد اختفى مرة أخرى شد القضيبين والقوى التي تفرض ثبات طولهما بفضل اختيار الإحداثيات.
+
+\subsection{ما الذي يعنيه الانحفاظ وما الذي لا يعنيه}
+
+\begin{classroomqa}
+  \audiencequestion{هل يمكن استنتاج فوضوية البندول المزدوج مباشرةً من معادلاته؟
+  \lecturetimestamp{00:44:57--00:45:25}}
+  \lecturerresponse{غالبًا لا يمكن ذلك بمجرد النظر إليها. فقد ينتقل النظام من سلوك منتظم إلى سلوك فوضوي عند تغير المعلمات أو الطاقات. ويتطلب هذا الموضوع بنيةً تتجاوز المظهر الخام للمعادلات، وسنتناوله لاحقًا.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{في نظام محافظ، هل تساوي كل كمية \(\dot p_i\) صفرًا؟
+  \lecturetimestamp{00:45:25--00:46:24}}
+  \lecturerresponse{لا. المعادلة العامة هي
+  \(\dot p_i=\partial L/\partial q_i\). ولا تنعدم هذه الكمية إلا إذا كان \(q_i\) دوريًا. والإحداثي الدوري حالة بسيطة على نحو خاص، إذ يُختار فيها تمثيل التناظر بحيث يزيح إحداثيًا واحدًا ويبقي الإحداثيات الأخرى ثابتة.}
+\end{classroomqa}
+
+إذا كان الهدف الوحيد هو التطور العددي، فسيظل نظام الإحداثيات غير الملائم صالحًا؛ لكنه يؤدي فحسب إلى معادلات أطول. أما فائدة النظام المختار بذكاء فهي مفهومية: إذ يظهر الزخم المحفوظ قبل حل المعادلات.
+
+\begin{classroomqa}
+  \audiencequestion{في غياب الثقالة، هل يتصرف البندول المزدوج ببساطة البندول الحر المفرد؟
+  \lecturetimestamp{00:47:02--00:47:35}}
+  \lecturerresponse{يدور دوّار حر مفرد بانتظام، لأن زخمه الزاوي الوحيد يحدد حركته. أما البندول المزدوج فيمكن أن ينفذ حركة نسبية شديدة التعقيد مع بقاء الزخم الزاوي الكلي محفوظًا. فإذا كانت السرعتان الزاويتان الابتدائيتان منعدمتين بقي ساكنًا؛ وإلا تفاعل جزآه.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل تكون \(\dot\theta\) و\(\dot\alpha\) ثابتتين كلٌّ على حدة في غياب الثقالة؟
+  \lecturetimestamp{00:47:36--00:52:42}}
+  \lecturerresponse{لا. يعني الانحفاظ أن \(\dot p_\theta=0\)، لا أن \(\ddot\theta=0\) أو \(\ddot\alpha=0\). ويحتوي تعبير \(p_\theta=\partial L/\partial\dot\theta\) على السرعتين الزاويتين كلتيهما، ويعتمد على \(\alpha\). وتنقل القضبان عزومًا، مما يتيح للثقلين تبادل الزخم الزاوي والطاقة. وهذا شبيه بكتلتين موصولتين بنابض: فالزخم الكلي وسرعة مركز الكتلة ثابتان، بينما تتذبذب السرعتان الفرديتان. والنظير الدوراني هو تركيب جماعي محدد، وليس أيًّا من الزاويتين بمفردها.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل تنتقل القوى التي تتبادل الزخم الزاوي عبر القضبان؟
+  \lecturetimestamp{00:52:43--00:53:34}}
+  \lecturerresponse{نعم. فقد لا يمر اتجاه القوة المنقولة على طول قضيب بنقطة ارتكاز الحركة الأخرى، ومن ثم يمكنها أن تؤثر بعزم. والعزم هو ببساطة النزعة الدورانية للقوة، وهو هنا يسبب تسارعات زاوية فردية غير منعدمة.}
+\end{classroomqa}
+
+\section{الهاملتوني بوصفه صياغة ثالثة}
+
+الهاملتوني هو الطاقة، لكن هذه ليست إلا دلالته الأولى. فهو أيضًا أساس صياغة ثالثة للميكانيكا. تستخدم معادلات نيوتن القوى والتسارعات، ويعطي مبدأ الفعل الساكن معادلات أويلر--لاغرانج. والميكانيكا الهاملتونية مكافئة للصياغة الأخيرة في الأنظمة المنتظمة، لكن متغيراتها وهندستها مختلفتان.
+
+بدلًا من \(q_i\) و\(\dot q_i\)، نستخدم \(q_i\) وزخومها المرافقة \(p_i\). تتطلب حالة نظام ذي \(n\) درجات حرية \(2n\) عددًا في كل من الوصفين: المواضع والسرعات، أو المواضع والزخوم. والصلة بينهما هي
+\begin{equation}
+  p_i=\frac{\partial L}{\partial\dot q_i}.
+  \label{eq:l6-legendre-map}
+\end{equation}
+وعندما يمكن عكس هذه العلاقات لإيجاد السرعات
+\(\dot q_i(q,p)\)، نعرّف
+\begin{equation}
+  H(q,p)=\sum_i p_i\dot q_i-L(q,\dot q).
+  \label{eq:l6-hamiltonian-definition}
+\end{equation}
+وعندئذ تُحذف السرعات في الطرف الأيمن ويُستعاض عنها بـ \(q\) و\(p\). وهذا القابلية للعكس هي افتراض تحويل ليجاندر المنتظم. أما اللاغرانجيات المفردة فتتطلب نظرية أعم للقيود، ولا تعالجها هذه الصياغة التمهيدية.
+
+\subsection{قابلية العكس قبل حساب التفاضل}
+
+تذكّر مجموعة منتهية من الحالات المجردة تصل بينها أسهم. قد تفشل قاعدة حتمية مع ذلك في أن تكون قابلة للعكس إذا تدفقت حالتان سابقتان إلى حالة لاحقة واحدة. فالمستقبل وحيد، لكن الماضي ليس كذلك. وعكس اتجاه جميع الأسهم يعطي عيبًا معاكسًا: تتشعب حالة واحدة إلى عدة حالات مستقبلية. في الصورة الأولى تتلاقى الأسهم، وفي الثانية تتباعد.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.86\textwidth]{lecture_06_figure_11.png}
+  \caption{خرائط حالات مجردة تبيّن الفرق بين الدورات القابلة للعكس وبين التقارب والتباعد الممنوعين.}
+  \lectureframe{00:56:20}
+\end{figure}
+
+سيوفر التدفق الهاملتوني النظير المستمر لهذه العبارة. فقد تتحرك سحابة من نقاط فضاء الطور وتتشوه، لكنها لا يمكن أن تكتسب مصرفًا يبدد الفروق بين الحالات، ولا منبعًا يولّد مستقبلات متعددة من حالة واحدة. سنؤجل البرهان؛ أما الآن فتمهّد الرسوم لفهم الهندسة.
+
+\begin{classroomqa}
+  \audiencequestion{هل ينبغي تفسير مخطط الحالات المجردة على أنه جسم يتحرك في مجال ثقالة؟
+  \lecturetimestamp{00:58:02--00:58:35}}
+  \lecturerresponse{لا. فالنقاط حالات مجردة فحسب، والأسهم تحدد قاعدة لتغيير الحالة. ولم يُسند إلى الرسم أي معنى مكاني أو ثقالـي.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{كيف نميّز خريطة حالات متقاربة ممنوعة عن ثقب أسود؟
+  \lecturetimestamp{00:58:40--00:59:28}}
+  \lecturerresponse{بصعوبة وبقدر كبير من الدقة. إنه سؤال وجيه، لكن الإجابة الصحيحة تتطلب وصفًا دقيقًا للحالة الكاملة وتطورها الكمي الثقالي. ولا يكفي المخطط التمهيدي لحسمه.}
+\end{classroomqa}
+
+\section{مهتز مصاغ بما يلائم فضاء الطور}
+
+قبل اشتقاق المعادلات العامة، لننظر في مهتز توافقي مكتوب بمتغيرات مختارة لتلائم الغرض عمدًا:
+\begin{equation}
+  L=\frac{1}{2\omega}\dot q^2-\frac{\omega}{2}q^2.
+  \label{eq:l6-rescaled-lagrangian}
+\end{equation}
+زخمه المرافق هو
+\begin{equation}
+  p=\frac{\partial L}{\partial\dot q}=\frac{\dot q}{\omega},
+  \qquad
+  \dot q=\omega p.
+  \label{eq:l6-rescaled-momentum}
+\end{equation}
+وبالتعويض في المعادلة~\eqref{eq:l6-hamiltonian-definition} نحصل على
+\begin{align}
+  H&=p\dot q-L\\
+   &=\omega p^2-\frac{\omega p^2}{2}+\frac{\omega q^2}{2}
+    =\frac{\omega}{2}(p^2+q^2).
+  \label{eq:l6-oscillator-hamiltonian}
+\end{align}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.86\textwidth]{lecture_06_figure_12.png}
+  \caption{تحويل ليجاندر للمهتز المصاغ بالمتغيرات الملائمة، والهاملتوني المتناظر \(H=\tfrac{\omega}{2}(p^2+q^2)\).}
+  \lectureframe{01:08:20}
+\end{figure}
+
+يشكل فضاء \(q\) و\(p\) فضاء الطور. ودرجة حرية واحدة تعطي مستوى ثنائي الأبعاد، ودرجتا حرية تعطيان فضاء طور رباعي الأبعاد. عند طاقة ثابتة للمهتز،
+\begin{equation}
+  p^2+q^2=\frac{2H}{\omega},
+  \label{eq:l6-energy-circle}
+\end{equation}
+لذلك يبقى المسار على دائرة. ويحصر انحفاظ الطاقة الحركة في أحد هذه المنحنيات.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_06_figure_13.png}
+  \caption{دوائر متداخلة ذات طاقة ثابتة في مستوى طور المهتز، مع \(q\) أفقيًا و\(p\) رأسيًا.}
+  \lectureframe{01:13:20}
+\end{figure}
+
+\section{اشتقاق معادلتي هاملتون}
+
+الاشتقاق تمرين في التفاضل لدالة متعددة المتغيرات. إذا كان \(F(q,p)\)، فإن
+\begin{equation}
+  \delta F=\sum_i\left(
+  \frac{\partial F}{\partial q_i}\delta q_i
+  +\frac{\partial F}{\partial p_i}\delta p_i\right).
+  \label{eq:l6-total-differential}
+\end{equation}
+ويمكن قراءة المعاملات في كلا الاتجاهين: معامل \(\delta q_i\) هو \(\partial F/\partial q_i\)، ومعامل \(\delta p_i\) هو \(\partial F/\partial p_i\).
+
+لنغيّر الآن التعبير التعريفي لـ \(H\):
+\begin{align}
+  \delta H
+  &=\sum_i\left(\dot q_i\,\delta p_i
+       +p_i\,\delta\dot q_i\right)-\delta L\\
+  &=\sum_i\left(\dot q_i\,\delta p_i
+       +p_i\,\delta\dot q_i
+       -\frac{\partial L}{\partial q_i}\delta q_i
+       -\frac{\partial L}{\partial\dot q_i}\delta\dot q_i\right).
+  \label{eq:l6-vary-hamiltonian}
+\end{align}
+وبما أن \(\partial L/\partial\dot q_i=p_i\)، فإن الحدين
+\(\delta\dot q_i\) يتلاشيان أحدهما مع الآخر. وتعطي معادلات أويلر--لاغرانج العلاقة \(\partial L/\partial q_i=\dot p_i\)، فيتبقى
+\begin{equation}
+  \delta H=\sum_i\left(\dot q_i\,\delta p_i
+                     -\dot p_i\,\delta q_i\right).
+  \label{eq:l6-reduced-variation}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.86\textwidth]{lecture_06_figure_14.png}
+  \caption{توسيع قاعدة اشتقاق الجداء لـ \(\delta H\) قبل أن يتلاشى الحدّان \(p_i\,\delta\dot q_i\).}
+  \lectureframe{01:18:40}
+\end{figure}
+
+بمقارنة المعادلة~\eqref{eq:l6-reduced-variation} بالتفاضل العام الوارد في المعادلة~\eqref{eq:l6-total-differential}، تعطي المعاملات المستقلة معادلتي هاملتون:
+\begin{equation}
+  \boxed{
+  \dot q_i=\frac{\partial H}{\partial p_i},
+  \qquad
+  \dot p_i=-\frac{\partial H}{\partial q_i}.}
+  \label{eq:l6-hamilton-equations}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_06_figure_03.png}
+  \caption{تعريف الهاملتوني وتغيّره والمعادلات القانونية المؤطّرة.}
+  \lectureframe{01:22:18}
+\end{figure}
+
+لـ \(n\) إحداثيات، هذه معادلات من الرتبة الأولى عددها \(2n\). أما صياغة أويلر--لاغرانج فتعطي معادلات من الرتبة الثانية عددها \(n\). ومقدار البيانات الابتدائية والمحتوى الفيزيائي متماثلان.
+
+\section{حركة المهتز بوصفها دورانًا صلبًا}
+
+بتطبيق المعادلة~\eqref{eq:l6-hamilton-equations} على المعادلة~\eqref{eq:l6-oscillator-hamiltonian} نحصل على
+\begin{equation}
+  \dot q=\omega p,
+  \qquad
+  \dot p=-\omega q.
+  \label{eq:l6-oscillator-first-order}
+\end{equation}
+وبتفاضل المعادلة الأولى واستخدام الثانية،
+\begin{equation}
+  \ddot q=\omega\dot p=-\omega^2q.
+  \label{eq:l6-oscillator-second-order}
+\end{equation}
+وهكذا فإن معادلتي الرتبة الأولى هما بالضبط معادلة المهتز المعتادة من الرتبة الثانية، مقترنتين بتعريف الزخم.
+
+في فضاء الطور، يكون متجه السرعة عند \((q,p)\) هو
+\((\dot q,\dot p)=(\omega p,-\omega q)\)، وهو مماس لدائرة الطاقة. وتدور كل أنصاف الأقطار بالسرعة الزاوية نفسها \(\omega\). ويمكن تصور المستوى كله كدوّارة صلبة أو كمائع تخيلي غير قابل للانضغاط. تدور نقاطه، ولا تنضغط إلى مصرف أو تتطاير مبتعدةً عن منبع.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.86\textwidth]{lecture_06_figure_04.png}
+  \caption{سحابة من النقاط الابتدائية موزعة على مسارات متداخلة في فضاء الطور. تحرك الحركة الهاملتونية السحابة بدلًا من أن تطويها على حالة مفضلة.}
+  \lectureframe{01:39:27}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.90\textwidth]{lecture_06_figure_05.png}
+  \caption{المخطط الطوري للمهتز إلى جانب معادلة أويلر--لاغرانج المكافئة
+  \(\ddot q/\omega=-\omega q\).}
+  \lectureframe{01:42:10}
+\end{figure}
+
+تتمثل الخطوة التالية في تحويل تشبيه المائع إلى مبرهنة: ليس في التدفق الهاملتوني تقارب محلي ولا تباعد محلي. وتصل هذه النتيجة الميكانيكا المستمرة مجددًا بخرائط الحالات القابلة للعكس التي تناولناها في بداية المقرر.
+
+\section{أسئلة تكشف أثر اختيار الإحداثيات}
+
+\begin{classroomqa}
+  \audiencequestion{هل افتراض إمكان حل السرعات بدلالة \(q\) و\(p\) مبرهنة أم خاصية تجريبية للأنظمة الفيزيائية؟
+  \lecturetimestamp{01:29:08--01:29:45}}
+  \lecturerresponse{ضمن هذا العرض التمهيدي، هو انتظام تجريبي له دافع أعمق من ميكانيكا الكم. وبصياغة أدق، يجب أن تكون مصفوفة يعقوبي المعادلة~\eqref{eq:l6-legendre-map} بالنسبة إلى السرعات غير مفردة. وتتضمن الميكانيكا الحديثة أيضًا لاغرانجيات مفردة مهمة، ولا سيما في الأنظمة المقيّدة وأنظمة القياس، لكن صيغتها الهاملتونية تحتاج إلى أدوات إضافية للتعامل مع القيود.}
+\end{classroomqa}
+
+يوضح اعتراض يتعلق بالوحدات سبب كتابة المهتز بالصيغة غير المألوفة في المعادلة~\eqref{eq:l6-rescaled-lagrangian}. لنبدأ بدلًا من ذلك بالإحداثي المعتاد \(x\):
+\begin{equation}
+  L=\frac{m}{2}\dot x^2-\frac{k}{2}x^2,
+  \qquad
+  \omega=\sqrt{\frac{k}{m}}.
+  \label{eq:l6-ordinary-oscillator}
+\end{equation}
+لنختر
+\begin{equation}
+  q=(km)^{1/4}x.
+  \label{eq:l6-oscillator-rescaling}
+\end{equation}
+عندئذ \(q^2=\sqrt{km}\,x^2\) و
+\(\dot q^2=\sqrt{km}\,\dot x^2\)، وبذلك تتحول المعادلة~\eqref{eq:l6-ordinary-oscillator} تمامًا إلى المعادلة~\eqref{eq:l6-rescaled-lagrangian}. إن \(q\) الجديد إحداثي معمم ملائم، وليس طولًا، وزخمه المرافق \(p\) ليس الزخم الميكانيكي المعتاد \(p_x=m\dot x\).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.86\textwidth]{lecture_06_figure_15.png}
+  \caption{إعادة التحجيم البُعدي من إحداثي المهتز المعتاد \(x\) إلى الإحداثي الملائم \(q=(km)^{1/4}x\).}
+  \lectureframe{01:36:10}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{كيف تكون أبعاد \(\omega p=\dot q\) متسقة، ولماذا اختيرت هذه المتغيرات؟
+  \lecturetimestamp{01:29:46--01:39:22}}
+  \lecturerresponse{ليس مطلوبًا أن تكون أبعاد الرمز \(q\) أبعاد طول، ولا أن تكون أبعاد زخمه المرافق \(p\) هي أبعاد \(m\dot x\). وتحافظ إعادة التحجيم في المعادلة~\eqref{eq:l6-oscillator-rescaling} على أبعاد لاغرانجيان، وتجعل \(q\) و\(p\) يظهران بتناظر في \(H\). بالمتغيرات الأصلية،
+  \[
+    H=\frac{p_x^2}{2m}+\frac{kx^2}{2},
+  \]
+تكون منحنيات الطاقة الثابتة في المستوى \((x,p_x)\) إهليلجات. أما في المستوى الملائم \((q,p)\) فتكون دوائر. وقد اختيرت إعادة التحجيم لإظهار هذا التناظر.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{كيف يمكن أن تكون معادلات هاملتون من الرتبة الأولى، وعددها \(2n\)، مكافئة لمعادلات لاغرانج من الرتبة الثانية، وعددها \(n\)؟
+  \lecturetimestamp{01:39:24--01:42:30}}
+  \lecturerresponse{بالنسبة إلى المهتز، نفاضل \(\dot q=\omega p\) ونعوّض \(\dot p=-\omega q\)؛ فيصبح الزوج
+  \(\ddot q=-\omega^2q\). وإذا بدأنا مباشرةً من لاغرانجيان، نحصل على
+  \[
+    \frac{d}{dt}\left(\frac{\dot q}{\omega}\right)
+      =-\omega q,
+  \]
+وهي المعادلة نفسها من الرتبة الثانية. ويمكن النظر إلى إحدى معادلتي هاملتون على أنها تعرّف الزخم بدلالة السرعة، فيما تطوّر الأخرى ذلك الزخم.}
+\end{classroomqa}
+
+\section{أهمية فضاء الطور وطاقة الوضع}
+
+\begin{classroomqa}
+  \audiencequestion{هل تعني قوة الصياغة الهاملتونية أن فضاء الطور تمثيل هندسي أفضل من فضاء التشكيل؟
+  \lecturetimestamp{01:42:33--01:44:38}}
+  \lecturerresponse{لكل منهما غرض مختلف. ويُظهر فضاء الطور الدورات، وسطوح الطاقة الثابتة، وغياب التقارب أو التباعد بوضوح استثنائي. وقد يكون فضاء التشكيل أنسب لأسئلة أخرى. والسبب الأعمق لتأكيد \(H\) هو أنه يصبح عنصرًا محوريًا وأكثر حدسية في ميكانيكا الكم، وهي أحد فروع الفيزياء الحديثة التي تتجه إليها هذه الميكانيكا.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل ينبغي اعتبار طاقة الوضع تكاملًا للقوة؟
+  \lecturetimestamp{01:44:40--01:45:45}}
+  \lecturerresponse{يصح هذا القول للقوى المحافظة، مع مراعاة إشارة مناسبة وثابت إضافي. لكن الأجدى هو اعتبار طاقة الوضع الكمية الأساسية، واشتقاق القوة المعممة منها:
+  \[
+    F_i=-\frac{\partial V}{\partial q_i}.
+  \]
+وهذا بالضبط الحد الذي يظهر في
+  \(\dot p_i=\partial L/\partial q_i\) عندما يكون \(L=T-V\) ولا تعتمد طاقة الحركة صراحةً على \(q_i\).}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{ما المسائل الرائدة التي يُراد لهذا المسار نحو الفيزياء الحديثة أن يسلط الضوء عليها؟
+  \lecturetimestamp{01:45:46--01:47:47}}
+  \lecturerresponse{يقود المسار إلى الجاذبية الكمومية وعلم الكونيات؛ وفيزياء الجسيمات الأولية، بما فيها قطاع هيغز والنيوترينوات؛ والنسبية؛ ونظرية الأوتار؛ ونظرية الحقول الكمومية. وتتمثل المسألة النظرية الدائمة في جمع هذه الأجزاء ضمن بنية واحدة متماسكة، ولا سيما التوفيق بين ميكانيكا الكم والجاذبية، وبين علم الكونيات وفيزياء الجسيمات. وكان هذا وصفًا للمسائل الرائدة كما بدت في 2011، لا ادعاءً بأن حلها كان معروفًا آنذاك.}
+\end{classroomqa}
+
+تنتظم الآن الأمثلة المقيّدة والمهتز في صورة واحدة. تزيل الإحداثيات المعممة القوى غير الضرورية. ويحدد التناظر الزخوم القانونية المحفوظة. ويستبدل تحويل ليجاندر السرعات بالزخوم، وتحول معادلات هاملتون الديناميكا إلى تدفق في فضاء الطور. ويكون هذا التدفق دورانًا صلبًا للمهتز؛ أما في النظام العام فستوفر هندسته المعنى الدقيق المستمر للحركة القابلة للعكس.

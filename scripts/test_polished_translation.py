@@ -217,6 +217,24 @@ class TranslationTests(unittest.TestCase):
         self.assertEqual(p.layout_repairs(cosmology, 'es', 'chapters/lecture_08/content.tex', heading),
                          '\\enlargethispage{1pt}\n' + heading)
 
+    def test_arabic_page_layout_repairs_are_source_anchored(self):
+        books = {book['id']: book for book in p.read(p.MANIFEST)['books']}
+        special = books['core--special_relativity--2012_spring_theoretical_minimum']
+        rel = 'chapters/lecture_05/content.tex'
+        heading = r'\subsection{الضرب الداخلي لمينكوفسكي}'
+        self.assertEqual(p.layout_repairs(special, 'ar', rel, heading),
+                         '\\clearpage\n' + heading)
+        with self.assertRaisesRegex(ValueError, 'layout anchor changed'):
+            p.layout_repairs(special, 'ar', rel, heading + heading)
+
+        statistical = books['core--statistical_mechanics--2013_spring_theoretical_minimum']
+        rel = 'chapters/lecture_06/content.tex'
+        heading = ('\\begin{figure}[t]\n\\centering\n'
+                   '\\includegraphics[width=0.90\\textwidth]{lecture_06_figure_09.png}')
+        self.assertEqual(p.layout_repairs(statistical, 'ar', rel, heading),
+                         '\\clearpage\n' + heading)
+        self.assertEqual(p.layout_repairs(statistical, 'en', rel, heading), heading)
+
     def test_vietnamese_special_relativity_layout_repair_preserves_qa(self):
         book = {'id': 'core--special_relativity--2012_spring_theoretical_minimum'}
         rel = 'chapters/lecture_09/content.tex'

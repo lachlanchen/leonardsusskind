@@ -1,0 +1,534 @@
+\chapter{التناظر وقوانين الحفظ}
+
+\lectureoverview{الفعل السكوني ومعادلات أويلر--لاغرانج هما نصف جوهر الميكانيكا الكلاسيكية؛ أما النصف الآخر فهو صياغة هاملتون. نطوّر هنا النصف الأول بما يكفي لكشف نمط عميق: كل تناظر مستمر للاغرانجي يولّد كمية محفوظة. سنكتشف هذا النمط في الانتقالات والدورانات، ونبرهنه لتحويل عام متناهي الصغر، ثم نفحص بعناية المواضع التي تنطبق فيها الحجة والمواضع التي لا تنطبق فيها.}
+
+\section{الحد الأدنى من الرياضيات اللازمة لتفسير الفيزياء}
+
+قد تبدو العلامات الموجودة على اللوح شبيهة بعض الشيء بمعادلة شرودنغر، لكن هذا ليس موضوع محاضرة الليلة. موضوعنا هو التناظر والحفظ. ولا سبيل أمينًا إلى تفسير الصلة بينهما من دون معادلات. هذه المعادلات بسيطة؛ وما يهم هو ترتيبها بحيث تتضح البنية. قد تسمّي مجلة Scientific American النتيجة، لكننا نريد هنا الحد الأدنى من الرياضيات اللازمة لاشتقاقها بالطريقة التي يتبعها الفيزيائيون.
+
+لنُدخل وسيطًا صغيرًا \(\epsilon\). نحتفظ بالحدود المتناسبة مع \(\epsilon\) ونهمل \(O(\epsilon^2)\). هذا اختصار لحجة حدّية، وليس ادعاءً بأن مربع عدد حقيقي غير صفري يساوي صفرًا حرفيًا. لدالة عادية \(f(x,y)\)، \begin{equation}
+  \delta f
+  =\frac{\partial f}{\partial x}\,\delta x
+   +\frac{\partial f}{\partial y}\,\delta y
+   +O(\epsilon^2),
+  \label{eq:first-variation-f}
+\end{equation} حيث إن كلاً من \(\delta x\) و\(\delta y\) متناسب مع \(\epsilon\). الرمز \(\delta f\) يعني التغيّر في \(f\)، لا حاصل ضرب عدد يسمّى \(\delta\) في \(f\). وتحقق النقطة السكونية العلاقة \begin{equation}
+  \delta f=0
+  \qquad\hbox{to first order.}
+  \label{eq:stationary-f}
+\end{equation}
+
+بالنسبة إلى مسار ميكانيكي \(q_i(t)\)، تكون الكمية المناظرة هي الفعل \begin{equation}
+  S[q]=\int_{t_1}^{t_2}L(q,\dot q,t)\,dt.
+  \label{eq:action-l4}
+\end{equation}. ويؤدي تغيير المسار مع تثبيت طرفيه إلى \begin{equation}
+  \delta S
+  =\int_{t_1}^{t_2}dt\,
+   \sum_i\left(
+     \frac{\partial L}{\partial q_i}\,\delta q_i
+     +\frac{\partial L}{\partial\dot q_i}\,\delta\dot q_i
+   \right).
+  \label{eq:action-variation-l4}
+\end{equation}. ينشأ الحدان لأن تغيير المسار يغيّر موضعه وسرعته معًا. ويحوّل التكامل بالأجزاء، مع العلاقة \(\delta q_i(t_1)=\delta q_i(t_2)=0\)، الشرط \(\delta S=0\) إلى \begin{equation}
+  \frac{d}{dt}\left(\frac{\partial L}{\partial\dot q_i}\right)
+  -\frac{\partial L}{\partial q_i}=0.
+  \label{eq:el-l4}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_04_figure_05.png}
+  \caption{معادلة أويلر--لاغرانج المستذكرة بوصفها نقطة الانطلاق لدراسة التناظر والحفظ.}
+  \lectureframe{00:09:00}
+\end{figure}
+
+التعبير الدقيق هو \emph{الفعل السكوني}، وليس بالضرورة الفعل الأصغر. سنعود إلى هذا التمييز قرب النهاية.
+
+\section{الإحداثيات المعممة والزخم المقترن}
+
+لغة المواضع الديكارتية أضيق من أن تصف الميكانيكا العامة. فقد تكون الإحداثيات مواضع جسيمات أو زوايا أو متغيرات جماعية أو سعات حقول، ولذلك نسميها \(q_i\). واللاغرانجي وصف مكثف للديناميك. فحتى النموذج المعياري، إذا كُتب من دون ترميز شديد الاختصار، يشغل صفحة تقريبًا؛ أما كتابة معادلة حركة منفصلة لكل مركبة حقل فتتطلب صفحات أكثر بكثير. وتجمع الدالة الواحدة \(L\) كل ذلك.
+
+الزخم المقترن بـ\(q_i\) هو \begin{equation}
+  p_i=\frac{\partial L}{\partial\dot q_i}.
+  \label{eq:canonical-momentum-l4}
+\end{equation}. ولهذا تُسمّى الإحداثيات المعممة تقليديًا إحداثيات \(q\)، وتُسمّى الزخوم المناظرة زخوم \(p\)؛ ومن هنا جاءت تسميتا \(p\) و\(q\). وبهذا الترميز تصبح المعادلة ~\eqref{eq:el-l4} هي \begin{equation}
+  \dot p_i=\frac{\partial L}{\partial q_i}.
+  \label{eq:momentum-el-l4}
+\end{equation}
+
+بالنسبة إلى جسيم مألوف يتحرك في بُعد واحد، \begin{equation}
+  L=\frac{m\dot x^2}{2}-V(x),
+  \qquad
+  \frac{\partial L}{\partial\dot x}=m\dot x,
+  \label{eq:particle-momentum-l4}
+\end{equation} ومن ثم يكون الزخم المقترن هو الزخم المعتاد.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.72\textwidth]{lecture_04_figure_02.png}
+  \caption{اللاغرانجي، أي الطاقة الحركية ناقص طاقة الوضع، المستخدم لبيان أن الزخم المقترن يساوي \(m\dot x\).}
+  \lectureframe{00:14:48}
+\end{figure}
+
+إذا لم يظهر \(q_i\) في \(L\)، فعندئذ \(\dot p_i=0\). وهذا هو المسار المألوف إلى قانون حفظ عبر إحداثي دوري. لكن الصلة الحقيقية أعم، ومن المفيد اكتشافها في أمثلة قبل البرهنة عليها.
+
+\section{اكتشاف قوانين الحفظ قبل تفسيرها}
+
+\subsection{إحداثيان وجهد يعتمد على المسافة الفاصلة}
+
+لنجعل الكتلتين تساويان واحدًا، ونأخذ \begin{equation}
+  L=\frac{\dot q_1^{\,2}+\dot q_2^{\,2}}{2}-V(q_1-q_2).
+  \label{eq:separation-lagrangian}
+\end{equation}. يمكن تصور جسيمين على خط مستقيم، ويعتمد تفاعلهما على المسافة الفاصلة بينهما.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_04_figure_03.png}
+  \caption{لاغرانجي الإحداثيين وبداية معادلة الزخم الأولى.}
+  \lectureframe{00:18:56}
+\end{figure}
+
+إذا رمزنا إلى الاشتقاق بالنسبة إلى وسيط \(V\) بالرمز \(V'\)، فإن \begin{align}
+  \dot p_1&=-V'(q_1-q_2),
+  \notag\\
+  \dot p_2&=+V'(q_1-q_2).
+  \label{eq:separation-momentum-equations}
+\end{align}. وتنعكس إشارة المعادلة الثانية لأن زيادة \(q_2\) تنقص \(q_1-q_2\).
+
+\begin{classroomqa}
+  \audiencequestion{هل ينبغي أن تتضمن معادلة الزخم الأولى \(V'\)، ومن أين تأتي إشارتها السالبة؟
+  \lecturetimestamp{00:20:52--00:21:35}}
+  \lecturerresponse{تنص معادلة أويلر--لاغرانج على \(\dot p_1=\partial L/\partial q_1\)، لا على أن اللاغرانجي يساوي صفرًا. وبما أن \(L=T-V\)، فإن الاشتقاق بالنسبة إلى \(q_1\) يعطي \(-V'\). أما الاشتقاق بالنسبة إلى \(q_2\) فيضيف إشارة سالبة أخرى بسبب \(q_1-q_2\)، لذا تكون إشارة المعادلة الثانية \(+V'\).}
+\end{classroomqa}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_04_figure_04.png}
+  \caption{المشتقة التي تتوقف إشارتها على الترتيب في معادلة \(p_1\)؛ أما معادلة \(p_2\) فتأخذ الإشارة المعاكسة.}
+  \lectureframe{00:20:41}
+\end{figure}
+
+بجمع المعادلتين ~\eqref{eq:separation-momentum-equations} نحصل على \begin{equation}
+  \frac{d}{dt}(p_1+p_2)=0.
+  \label{eq:total-p-conserved}
+\end{equation}. لقد وجدنا كمية محفوظة، لكننا لم نفسر بعد سبب وجودها.
+
+\subsection{تركيب خطي أقل وضوحًا}
+
+لنفرض الآن \begin{equation}
+  L=\frac{\dot q_1^{\,2}+\dot q_2^{\,2}}{2}
+    -V(Aq_1+Bq_2),
+  \label{eq:ab-lagrangian}
+\end{equation}، حيث إن \(A\) و\(B\) ثابتان. عندئذ \begin{align}
+  \dot p_1&=-A\,V'(Aq_1+Bq_2),
+  \notag\\
+  \dot p_2&=-B\,V'(Aq_1+Bq_2).
+  \label{eq:ab-momentum-equations}
+\end{align}. وبضرب المعادلة الأولى في \(B\) والثانية في \(A\)، ثم طرح إحداهما من الأخرى، يزول حد القوة: \begin{equation}
+  \frac{d}{dt}(Bp_1-Ap_2)=0.
+  \label{eq:ab-conserved}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_04_figure_06.png}
+  \caption{معادلتا الزخم الموزونتان اللتان تلغي حدود القوة فيهما في \(Bp_1-Ap_2\).}
+  \lectureframe{00:24:20}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{من أين يمكن أن تأتي ثوابت مثل \(A\) و\(B\) من الناحية الفيزيائية؟
+  \lecturetimestamp{00:25:09--00:30:15}}
+  \lecturerresponse{لنتأمل جسيمين كتلتهما \(m\) و\(M\): \[
+    L=\frac{m\dot X^2}{2}+\frac{M\dot Y^2}{2}-V(X-Y).
+  \]. أعد قياس المتغيرات بحيث \(Q_1=\sqrt m\,X\) و\(Q_2=\sqrt M\,Y\). عندئذ يصبح حد الطاقة الحركية \((\dot Q_1^2+\dot Q_2^2)/2\)، في حين يعتمد جهد الطاقة على \(Q_1/\sqrt m-Q_2/\sqrt M\). وهكذا تتحول الكتلتان غير المتساويتين طبيعيًا إلى معاملين في تركيب خطي. واستبدال \(Q_2\) بـ\(-Q_2\) يغيّر الإشارة السالبة الظاهرة إلى موجبة، من دون أن يغيّر حد الطاقة الحركية التربيعي.}
+\end{classroomqa}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_04_figure_07.png}
+  \caption{تُبسّط الإحداثيات الموزونة بالكتلة الطاقة الحركية، وتنقل عوامل الكتلة إلى طاقة الوضع.}
+  \lectureframe{00:28:40}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{هل يبيّن هذا أن كمية محفوظة قد توجد من دون إحداثي دوري؟
+  \lecturetimestamp{00:31:13--00:31:58}}
+  \lecturerresponse{لا يوجد إحداثي دوري \emph{واضح} في المتغيرات كما كُتبت. وقد يكشف تغيير المتغيرات عن إحداثي من هذا النوع، لكن البحث عنه ليس المنظور المفيد هنا. ستحدد حجة التناظر التركيب المحفوظ مباشرةً.}
+\end{classroomqa}
+
+\section{ما المقصود بالتناظر}
+
+\subsection{الانتقالات}
+
+لنبدأ بجسيم حر كتلته وحدة واحدة، \begin{equation}
+  L=\frac{\dot q^2}{2}.
+  \label{eq:free-unit-l4}
+\end{equation}. أزِح كل نقطة من تاريخه بالمقدار الثابت نفسه: \begin{equation}
+  q'(t)=q(t)+\epsilon.
+  \label{eq:free-translation}
+\end{equation}. وبما أن \(\epsilon\) لا يعتمد على الزمن، فإن \(\dot q'=\dot q\)، وبالتالي \(\delta L=0\). وهذا الثبات هو تناظر الانتقال.
+
+هناك صورتان متكافئتان. في الوصف السلبي، نزيح مبدأ الإحداثيات مع إبقاء الجسم ثابتًا. وفي الوصف الفعّال، نُبقي المحاور ثابتة ونحرّك الجسم. وسيكون الوصف الفعّال أقل إرباكًا: نحرّك التشكيل الفيزيائي ونسأل هل يلاحظ \(L\) ذلك.
+
+بالنسبة إلى المعادلة ~\eqref{eq:separation-lagrangian}، نُجري انتقالًا على الإحداثيين كليهما: \begin{equation}
+  \delta q_1=\epsilon,
+  \qquad
+  \delta q_2=\epsilon.
+  \label{eq:common-translation}
+\end{equation}. لا تتغير السرعتان، ولا يتغير \(q_1-q_2\).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_04_figure_08.png}
+  \caption{يُبقي الانتقال المشترك المسافة الفاصلة بين إحداثيين ثابتة.}
+  \lectureframe{00:35:30}
+\end{figure}
+
+بالنسبة إلى المعادلة ~\eqref{eq:ab-lagrangian}، نستخدم التحويل الأقل وضوحًا \begin{equation}
+  \delta q_1=B\epsilon,
+  \qquad
+  \delta q_2=-A\epsilon.
+  \label{eq:ab-transformation}
+\end{equation}. ومرة أخرى لا تتغير السرعتان، في حين إن \begin{equation}
+  \delta(Aq_1+Bq_2)=AB\epsilon-BA\epsilon=0.
+  \label{eq:ab-invariant-argument}
+\end{equation}. لذلك يُعد هذا التحويل تناظرًا.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.80\textwidth]{lecture_04_figure_09.png}
+  \caption{الانتقال غير المتماثل الذي يُبقي \(Aq_1+Bq_2\) ثابتًا.}
+  \lectureframe{00:40:20}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{هل ترمز المعاملات إلى الكتل، بحيث تصبح الكمية المحفوظة زخم مركز الكتلة المعتاد؟
+  \lecturetimestamp{00:42:25--00:42:45}}
+  \lecturerresponse{نعم. في المتغيرات الموزونة بالكتلة يبدو التناظر والتركيب المحفوظ غير متماثلين. وعند التحويل مجددًا إلى \(X\) و\(Y\)، نستعيد الانتقال المتزامن المعتاد والزخم الكلي.}
+\end{classroomqa}
+
+\subsection{الدورانات}
+
+لنتأمل جسيمًا واحدًا في المستوى، \begin{equation}
+  L=\frac{m}{2}(\dot x^2+\dot y^2)-V(x^2+y^2).
+  \label{eq:central-lagrangian-l4}
+\end{equation}. هذا جهد مركزي. نقارن نظامي إحداثيات ثابتين، أحدهما مدوّر بالنسبة إلى الآخر؛ فالمحاور لا تدور مع الزمن. وباعتماد اتجاه موحّد، \begin{align}
+  x'&=x\cos\theta+y\sin\theta,
+  \notag\\
+  y'&=-x\sin\theta+y\cos\theta.
+  \label{eq:finite-rotation-l4}
+\end{align}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_04_figure_10.png}
+  \caption{لاغرانجي جهد مركزي وإطاران ديكارتيان ثابتان تربط بينهما دورة.}
+  \lectureframe{00:45:40}
+\end{figure}
+
+لنضع \(\theta=\epsilon\) ونحتفظ بالحدود من الرتبة الأولى: \begin{equation}
+  \cos\epsilon=1+O(\epsilon^2),
+  \qquad
+  \sin\epsilon=\epsilon+O(\epsilon^3).
+  \label{eq:small-angle-l4}
+\end{equation}. ويكون الدوران المتناهي الصغر \begin{align}
+  \delta x&=y\epsilon,
+  &\delta y&=-x\epsilon,
+  \notag\\
+  \delta\dot x&=\dot y\epsilon,
+  &\delta\dot y&=-\dot x\epsilon.
+  \label{eq:infinitesimal-rotation-l4}
+\end{align}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_04_figure_11.png}
+  \caption{دوران الإحداثيات والسرعات المتناهي الصغر.}
+  \lectureframe{00:49:50}
+\end{figure}
+
+بخلاف الانتقال، يعتمد مقدار تغيّر \(x\) على \(y\)، ويعتمد مقدار تغيّر \(y\) على \(x\). ومع ذلك، \begin{align}
+  \delta(x^2+y^2)
+  &=2x\,\delta x+2y\,\delta y=0,
+  \notag\\
+  \delta(\dot x^2+\dot y^2)
+  &=2\dot x\,\delta\dot x+2\dot y\,\delta\dot y=0.
+  \label{eq:rotation-invariants-l4}
+\end{align}. يظل كل من حدي طاقة الوضع والطاقة الحركية ثابتًا.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_04_figure_12.png}
+  \caption{الإلغاء من الرتبة الأولى الذي يبرهن ثبات مربع نصف القطر تحت الدوران.}
+  \lectureframe{00:53:20}
+\end{figure}
+
+\section{مبرهنة الحفظ العامة}
+
+تتشابه أمثلة الانتقال والدوران في صيغة واحدة. لنأخذ تحويلًا مستمرًا متناهي الصغر \begin{equation}
+  \delta q_i=\epsilon f_i(q),
+  \qquad
+  \delta\dot q_i=\frac{d}{dt}\delta q_i,
+  \label{eq:general-infinitesimal-symmetry}
+\end{equation}، حيث إن \(\epsilon\) مستقل عن الزمن، وقد يعتمد \(f_i\) على الإحداثيات كلها.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_04_figure_13.png}
+  \caption{حقل إزاحة متناهي الصغر عام \(\delta q_i=\epsilon f_i(q)\).}
+  \lectureframe{00:56:00}
+\end{figure}
+
+التغيّر من الرتبة الأولى في اللاغرانجي هو \begin{equation}
+  \delta L
+  =\sum_i\left(
+    \frac{\partial L}{\partial q_i}\delta q_i
+    +\frac{\partial L}{\partial\dot q_i}\delta\dot q_i
+  \right).
+  \label{eq:delta-l-general}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.84\textwidth]{lecture_04_figure_14.png}
+  \caption{مساهمتان في \(\delta L\): تغيّر الإحداثيات وتغيّر السرعات.}
+  \lectureframe{01:02:30}
+\end{figure}
+
+لنقصر اهتمامنا الآن على مسار فيزيائي، بحيث تتحقق معادلات أويلر--لاغرانج. وباستخدام \begin{equation}
+  \frac{\partial L}{\partial\dot q_i}=p_i,
+  \qquad
+  \frac{\partial L}{\partial q_i}=\dot p_i,
+  \label{eq:el-substitution-l4}
+\end{equation} نجد \begin{align}
+  \delta L
+  &=\sum_i\left(\dot p_i\,\delta q_i
+                +p_i\,\delta\dot q_i\right)
+  \notag\\
+  &=\frac{d}{dt}\sum_i p_i\delta q_i
+  =\epsilon\frac{d}{dt}\sum_i p_i f_i(q).
+  \label{eq:noether-derivation-l4}
+\end{align}. والخطوة المحورية ليست سوى قاعدة اشتقاق حاصل الضرب.
+
+إذا كان التحويل تناظرًا، فإن \(\delta L=0\). وبما أن \(\epsilon\) عامل ثابت اعتباطي، نحصل على \begin{equation}
+  \boxed{
+  \frac{d\mathcal Q}{dt}=0,
+  \qquad
+  \mathcal Q=\sum_i p_i f_i(q)}
+  .
+  \label{eq:noether-charge-l4}
+\end{equation}. وهذا هو جوهر مبرهنة نوثر في الميكانيكا الكلاسيكية للتناظرات النقطية الدقيقة المستقلة عن الزمن.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.84\textwidth]{lecture_04_figure_15.png}
+  \caption{خطوة قاعدة اشتقاق حاصل الضرب التي تحوّل ثبات \(L\) إلى كمية محفوظة.}
+  \lectureframe{01:05:00}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{في \(f_i(q)\)، هل يحمل \(q\) فهرسًا آخر؟
+  \lecturetimestamp{01:06:57--01:07:31}}
+  \lecturerresponse{يرمز \(q\) غير المفهرس إلى مجموعة الإحداثيات كلها \((q_1,q_2,\ldots)\). وقد تعتمد كل مركبة \(f_i\) على تلك الإحداثيات جميعًا. ففي الدوران، مثلًا، \(f_x=y\) و\(f_y=-x\).}
+\end{classroomqa}
+
+لم تعد الأمثلة تبدو مصادفات. ففي الانتقال المشترك يكون \(f_1=f_2=1\)، ومن ثم \begin{equation}
+  \mathcal Q=p_1+p_2.
+  \label{eq:noether-common-p}
+\end{equation}. وفي الانتقال غير المتماثل يكون \(f_1=B\) و\(f_2=-A\)، ومن ثم \begin{equation}
+  \mathcal Q=Bp_1-Ap_2.
+  \label{eq:noether-ab-p}
+\end{equation}. أما في الدوران، فلدينا \(f_x=y\) و\(f_y=-x\): \begin{equation}
+  \mathcal Q=p_xy-p_yx.
+  \label{eq:rotation-charge-sign}
+\end{equation}. وهذه، مع اختلاف الإشارة بحسب اتجاه الدوران، هي كمية الزخم الزاوي \begin{equation}
+  J=xp_y-yp_x.
+  \label{eq:angular-momentum-l4}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_04_figure_16.png}
+  \caption{شحنة نوثر الدورانية، وهي تساوي الزخم الزاوي في المستوى مع اختلاف الإشارة بحسب الاتجاه.}
+  \lectureframe{01:11:00}
+\end{figure}
+
+عند وجود جسيمات متفاعلة كثيرة، نُديرها كلها معًا. عندئذ يحفظ التناظر مجموع عزومها الزاوية، لا الزخم الزاوي لكل جسيم على حدة.
+
+\section{أسئلة حول فروض المبرهنة}
+
+\begin{classroomqa}
+  \audiencequestion{هل يؤدي استخدام مجموعة محاور دوّارة إلى اعتماد \(\delta L\) على الزمن صراحةً؟
+  \lecturetimestamp{01:12:57--01:13:57}}
+  \lecturerresponse{نعم. يفترض البرهان المذكور أن معامل التناظر مستقل عن الزمن: أي إنه انتقال ثابت أو دوران ثابت. أما التحويل الذي يعتمد معامله على الزمن فينتج حدودًا إضافية، ويستلزم معالجة أعم.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل يمثّل الحرف الكبير \(Q\) في صيغة اللوح التحويل نفسه؟
+  \lecturetimestamp{01:14:02--01:15:58}}
+  \lecturerresponse{لا. للأسف، يتطابق هذا الترميز مع ترميز الإحداثيات \(q_i\). التحويل هو \(\delta q_i=\epsilon f_i(q)\)؛ والكمية المحفوظة الناتجة هي \(\mathcal Q=\sum_i p_i f_i\). ويبيّن المعامل \(f_i\) كيفية تحرك الإحداثي ذي الفهرس \(i\) تحت تأثير التناظر.}
+\end{classroomqa}
+
+ينشأ حفظ الطاقة أيضًا عن تناظر، لكنه تناظر مختلف: الانتقال في الزمن، أو عدم اعتماد الوصف على موضع اختيار مبدأ الزمن. سنؤجل هذه الحالة وصياغة هاملتون.
+
+\begin{classroomqa}
+  \audiencequestion{هل يمكن استيعاب الحركة الفعلية في نظام إحداثيات متغيّر، بحيث لا تصبح الميكانيكا سوى تحويلات إحداثية؟
+  \lecturetimestamp{01:17:43--01:20:01}}
+  \lecturerresponse{يمكن اختيار إحداثيات تساير حركة معينة، لكن التحويل عندئذ يعتمد على الحالة الابتدائية وعلى المسار. أما تحويل التناظر المستخدم هنا فثابت، ولا يعتمد على أي حل يتبعه النظام. وتمثَّل الحركة نفسها على نحو أنسب في الفضاء الموحّد للإحداثيات والزخوم.}
+\end{classroomqa}
+
+\section{المهتز التوافقي في فضاء الطور}
+
+إذا جعلنا الكتلة وثابت النابض يساويان واحدًا، نحصل على \begin{equation}
+  L=\frac{\dot q^2}{2}-\frac{q^2}{2}.
+  \label{eq:oscillator-l4}
+\end{equation}. ويعطي الزخم المقترن ومعادلة الحركة \begin{equation}
+  p=\dot q,
+  \qquad
+  \dot p=-q,
+  \label{eq:oscillator-first-order-l4}
+\end{equation}، أو \begin{equation}
+  \dot q=p,
+  \qquad
+  \dot p=-q.
+  \label{eq:oscillator-phase-flow}
+\end{equation}. تصف هذه المعادلات حركة دائرية منتظمة في مستوى \(q\)-\(p\). أما اهتزاز الجسم ذهابًا وإيابًا في الفضاء الحقيقي فهو إسقاط تلك الدائرة على محور \(q\): تبلغ السرعة أقصاها عند \(q=0\) وتنعدم عند نقطتي الانعكاس.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_04_figure_17.png}
+  \caption{معادلات المهتز التوافقي ومداره الدائري في فضاء \(q\)-\(p\).}
+  \lectureframe{01:25:30}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{هل تسير دائرة فضاء الطور باتجاه عقارب الساعة؟
+  \lecturetimestamp{01:25:47--01:27:15}}
+  \lecturerresponse{نعم، إذا كان \(p\) أفقيًا و\(q\) رأسيًا. فعند القيمة العظمى الموجبة لـ\(q\)، يكون \(\dot p=-q<0\)، ولذلك تتجه الحركة إلى الأسفل. وإذا عكسنا موضع المحورين انعكس الاتجاه المرئي، وهذا يفسر سهولة تذكّر الاصطلاح على نحو خاطئ.}
+\end{classroomqa}
+
+يشبه الزوج الوارد في المعادلة ~\eqref{eq:oscillator-phase-flow} معادلتي هاملتون بالفعل، لكنه اشتُق بالكامل ضمن ميكانيكا لاغرانج.
+
+\section{التناظرات المستمرة والمنفصلة}
+
+\begin{classroomqa}
+  \audiencequestion{هل يجب التعبير عن التناظر بتحويل ديكارتي متناهي الصغر؟
+  \lecturetimestamp{01:27:48--01:30:31}}
+  \lecturerresponse{الإحداثيات الديكارتية ليست إلا أداة ملائمة؛ أما الشرط الجوهري لهذا البرهان فهو الاستمرارية. فبعض التناظرات لا صيغة متناهية الصغر لها. ففي جهد زوجي، يرسل الانعكاس \(q\mapsto -q\) و\(\dot q\mapsto-\dot q\) مع إبقاء \(L\) ثابتًا، لكن لا يمكن تركيب انعكاس من انعكاسات متناهية الصغر اعتباطًا. لذلك لا ينتج عن هذا الاشتقاق الكلاسيكي مقدار محفوظ مرتبط به.}
+\end{classroomqa}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_04_figure_18.png}
+  \caption{يظل الجهد الزوجي ثابتًا تحت الانعكاس المنفصل \(q\mapsto -q\).}
+  \lectureframe{01:29:30}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{إذا كانت الكمية المحفوظة \(\mathcal Q\) غير صفرية، فهل يدل ذلك على أن التحويل لم يكن تناظرًا؟
+  \lecturetimestamp{01:30:40--01:31:30}}
+  \lecturerresponse{لا. يمكن أن تأخذ الكمية المحفوظة أي قيمة ثابتة. والاختبار المعني هو \(\dot{\mathcal Q}\). فإذا لم تكن الكمية المشتقة من تحويل مقترح محفوظة، فهذا يعني أن التحويل المقترح لم يكن تناظرًا وفق فروض البرهان.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{ما دام الانعكاس يُبقي اللاغرانجي ثابتًا، فلماذا لا ينتج عنه قانون حفظ؟
+  \lecturetimestamp{01:31:34--01:32:27}}
+  \lecturerresponse{يمكن ملاحظة الثبات وحده، لكن الاشتقاق مرّ عبر إزاحة من الرتبة الأولى وقاعدة اشتقاق حاصل الضرب. ينقل الانعكاس النظام من جانب فضاء التشكيل إلى الجانب الآخر بخطوة منفصلة واحدة. وفي غياب مولّد متناهي الصغر \(f_i\)، لا يوجد ما تعتمد عليه الصيغة \(\mathcal Q=\sum_i p_i f_i\).}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{ما اسم الخاصية التي تعني أن التحويل يمكن تركيبه من تحويلات متناهية الصغر اعتباطًا؟
+  \lecturetimestamp{01:32:36--01:33:23}}
+  \lecturerresponse{إنها خاصية \emph{التناظر المستمر}. الانتقال والدوران مستمران؛ أما الانعكاس فهو \emph{تناظر منفصل}.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{إذا كوّنت خطوات متناهية الصغر كثيرة تحويلًا منتهيًا، فهل يمكن أن تتراكم أخطاء \(O(\epsilon^2)\) المهملة؟
+  \lecturetimestamp{01:33:23--01:36:10}}
+  \lecturerresponse{يجب أن يتحقق ثبات الكمية تحت التحويل المتناهي الصغر عند كل نقطة نصل إليها على امتداد التحويل، لا عند نقطة البداية وحدها. نقسّم فترة معامل منتهية إلى \(N\) خطوة، حجم كل منها \(\epsilon\): فتكون الإزاحة المتراكمة من الرتبة الأولى \(N\epsilon\)، بينما يتراكم حدّ الباقي المحلي \(O(\epsilon^2)\) على النحو الآتي: \(N\epsilon^2=(N\epsilon)\epsilon\to0\). وهذه البنية التي تنتقل من المحلي إلى المنتهي هي ما تصوغه مجموعات التحويلات المستمرة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل تتحقق التناظرات المنفصلة فعليًا في الأنظمة الكلاسيكية؟
+  \lecturetimestamp{01:36:32--01:37:25}}
+  \lecturerresponse{بالتأكيد. فالمهتز التوافقي نفسه له الجهد الزوجي \(V(q)\propto q^2\)، ولذلك يظل ثابتًا تحت \(q\mapsto -q\). وهناك أمثلة كثيرة من هذا القبيل؛ والمقصود فقط أن هذا الثبات المنفصل لا يعطي شحنة نوثر كلاسيكية جديدة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{لكن إذا كانت التحويلات المستمرة والمنفصلة تُبقي \(L\) ثابتًا، أليس هذا هو الشرط نفسه؟
+  \lecturetimestamp{01:37:37--01:39:18}}
+  \lecturerresponse{إنها العبارة المنتهية نفسها عن الثبات، لكنها ليست المعطى الرياضي نفسه لهذا البرهان. فالبرهان يحتاج إلى تغيّر من الرتبة الأولى. وبالنسبة إلى الانعكاس، لا معنى لـ«الرتبة الأولى»، ولذلك لا يمكن حتى بدء سلسلة المعادلات المؤدية إلى شحنة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{ما الصلة التاريخية بين ذلك ومبرهنة نوثر؟
+  \lecturetimestamp{01:39:26--01:40:42}}
+  \lecturerresponse{هذا جزء محدود من مبرهنة إيمي نوثر الأعم بكثير. كانت روابط محددة بين التناظرات والكميات المحفوظة معروفة قبل ذلك، لكن نوثر وضعتها في إطار موحّد بالغ العمومية في أوائل القرن العشرين. ولم يُقابل إسهامها الرياضي المهم بمعاملة أكاديمية منصفة.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل ما زالت الميكانيكا الكلاسيكية موضوعًا نشطًا للبحث؟
+  \lecturetimestamp{01:40:47--01:42:37}}
+  \lecturerresponse{نعم. فالمبرهنة الأولية المستخدمة هنا قديمة، لكن الديناميك غير الخطية والأنظمة القابلة للتكامل والفوضى والموائع والميكانيكا الهندسية تظل موضوعات ثرية. كما يتجاوز مبدأ التناظر بكثير نطاق ميكانيكا الجسيمات الكلاسيكية.}
+\end{classroomqa}
+
+\section{لماذا مبدأ الفعل مهم}
+
+\begin{classroomqa}
+  \audiencequestion{هل يوجد سبب حدسي يجعل التناظر يقتضي الحفظ؟
+  \lecturetimestamp{01:42:49--01:47:57}}
+  \lecturerresponse{ليس انطلاقًا من التناظر وحده. لنتأمل مقاومة لزجة، \[
+    m\ddot x=-c\dot x.
+  \]. المعادلة ثابتة تحت التحويل \(x\mapsto x+\epsilon\)، لكن مع \(p=m\dot x\)، \[
+    \dot p=-\frac{c}{m}p,
+    \qquad
+    p(t)=p(0)e^{-ct/m},
+  \]، ومن ثم يتناقص الزخم. هذه معادلة فعّالة لنظام جزئي، وليست قانون فعل سكوني أساسيًا يصف \(x\) وحده. فإذا ضممنا جزيئات المائع وبقية النظام المغلق، حُفظ الزخم الكلي. ترتبط علاقة التناظر بالحفظ عبر مبدأ الفعل اللاغرانجي، لا بمجرد هيئة معادلة تفاضلية.}
+\end{classroomqa}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.65\textwidth]{lecture_04_figure_19.png}
+  \caption{مقاومة لزجة ثابتة تحت الانتقال، مع أن زخم الجسيم المختزل يتناقص.}
+  \lectureframe{01:44:30}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{هل يمكن تحديد متى لا يكون المسار الفيزيائي مسارًا يصغّر الفعل؟
+  \lecturetimestamp{01:48:08--01:51:38}}
+  \lecturerresponse{حالة الحد الأدنى الحقيقي استثنائية؛ فالفعل يكون عمومًا على هيئة نقطة سرج في فضاء المسارات. بالنسبة إلى المهتز ذي الوحدة، \[
+    S[q]=\frac12\int(\dot q^2-q^2)\,dt.
+  \]. يزيد تشوّه ضيق وسريع التغير مساهمة \(\dot q^2\) الموجبة. أما التشوّه الواسع الذي يبقى مزاحًا قليلًا مدة طويلة، فقد يجعل مساهمة \(-q^2\) السالبة هي الغالبة ويخفض الفعل. لذلك يكون للمسار السكوني نفسه اتجاهات يزداد فيها الفعل وأخرى ينقص فيها. وتكشف ميكانيكا الكم، من منظور تكامل المسار، الأصل الأعمق للسكون؛ لكننا نؤجل تلك الحجة.}
+\end{classroomqa}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.80\textwidth]{lecture_04_figure_20.png}
+  \caption{يوضح مسار مجاور واسع للمهتز لماذا يكون الفعل السكوني عادةً نقطة سرج لا نقطة حد أدنى.}
+  \lectureframe{01:50:20}
+\end{figure}
+
+\begin{classroomqa}
+  \audiencequestion{هل توجد مطابقة واحد لواحد بين التناظرات المستمرة وقوانين الحفظ؟
+  \lecturetimestamp{01:51:44--01:52:43}}
+  \lecturerresponse{ضمن إطار التغاير، وبعد تحديد الحالات المكافئة أو التافهة، فهذا التصور صحيح في جوهره. فلكل تناظر مستمر شحنة، ويمكن عمومًا ردّ الكميات المحفوظة إلى تناظرات. لكن الصياغات الدقيقة تتطلب مؤهلات تقنية، لذلك ينبغي عدم استخدام العبارة العامة بلا احتراس.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل يجب أن يمتلك كل لاغرانجي تناظرًا غير تافه؟
+  \lecturetimestamp{01:52:43--01:53:23}}
+  \lecturerresponse{لا. اختيرت الأمثلة بحيث يكون لها تناظرات. وقد لا يكون لاغرانجي عام ثابتًا تحت أي تحويل مكاني مقترح.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{هل ينبغي في نهاية المطاف فهم التناظر بوصفه حركة فعلية أم تغييرًا سلبيًا للإحداثيات؟
+  \lecturetimestamp{01:53:25--01:55:08}}
+  \lecturerresponse{يمكن جعل الوصفين متكافئين، لكن الوصف الفعّال أوضح هنا. حرّك النظام الفيزيائي كله واسأل هل يتغير اللاغرانجي. أما في الوصف السلبي، فينبغي القول إن \emph{صيغة} اللاغرانجي لا تتغير عندما يتحرك إطار الإحداثيات.}
+\end{classroomqa}
+
+\begin{classroomqa}
+  \audiencequestion{ما الموضوع التالي؟
+  \lecturetimestamp{01:55:10--01:55:35}}
+  \lecturerresponse{حفظ الطاقة وأصله في تناظر الانتقال الزمني، ثم صياغة هاملتون.}
+\end{classroomqa}

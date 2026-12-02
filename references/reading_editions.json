@@ -585,7 +585,8 @@
         "zh-Hant": "經典力學",
         "ko": "고전역학",
         "vi": "Cơ học cổ điển",
-        "ru": "Классическая механика"
+        "ru": "Классическая механика",
+        "ar": "الميكانيكا الكلاسيكية"
       },
       "bunkoId": "physics-classical-mechanics",
       "editions": {
@@ -628,6 +629,10 @@
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--classical_mechanics--2011_fall_theoretical_minimum/ru/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--classical_mechanics--2011_fall_theoretical_minimum/ar/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
         }
       }
     },
@@ -643,7 +648,8 @@
         "zh-Hant": "量子力學",
         "ko": "양자역학",
         "vi": "Cơ học lượng tử",
-        "ru": "Квантовая механика"
+        "ru": "Квантовая механика",
+        "ar": "ميكانيكا الكم"
       },
       "bunkoId": "physics-quantum-mechanics",
       "editions": {
@@ -686,6 +692,10 @@
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--quantum_mechanics--2012_winter_theoretical_minimum_alt_title/ru/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--quantum_mechanics--2012_winter_theoretical_minimum_alt_title/ar/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
         }
       }
     },
@@ -701,7 +711,8 @@
         "zh-Hant": "狹義相對論",
         "ko": "특수상대성이론",
         "vi": "Thuyết tương đối hẹp",
-        "ru": "Специальная теория относительности"
+        "ru": "Специальная теория относительности",
+        "ar": "النسبية الخاصة"
       },
       "bunkoId": "physics-special-relativity",
       "editions": {
@@ -743,6 +754,10 @@
         },
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--special_relativity--2012_spring_theoretical_minimum/ru/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--special_relativity--2012_spring_theoretical_minimum/ar/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
         }
       }
@@ -822,7 +837,8 @@
         "zh-Hant": "統計力學",
         "ko": "통계역학",
         "vi": "Cơ học thống kê",
-        "ru": "Статистическая механика"
+        "ru": "Статистическая механика",
+        "ar": "الميكانيكا الإحصائية"
       },
       "bunkoId": "physics-statistical-mechanics",
       "editions": {
@@ -865,6 +881,10 @@
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--statistical_mechanics--2013_spring_theoretical_minimum/ru/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--statistical_mechanics--2013_spring_theoretical_minimum/ar/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
         }
       }
     },
@@ -880,7 +900,8 @@
         "zh-Hant": "宇宙學",
         "ko": "우주론",
         "vi": "Vũ trụ học",
-        "ru": "Космология"
+        "ru": "Космология",
+        "ar": "علم الكونيات"
       },
       "bunkoId": "physics-cosmology",
       "editions": {
@@ -922,6 +943,10 @@
         },
         "ru": {
           "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--cosmology--2013_winter_theoretical_minimum/ru/book.pdf",
+          "layout": "a5-1.2-dimensions-v2"
+        },
+        "ar": {
+          "pdf": "https://raw.githubusercontent.com/lachlanchen/leonardsusskind/main/translations/core--cosmology--2013_winter_theoretical_minimum/ar/book.pdf",
           "layout": "a5-1.2-dimensions-v2"
         }
       }

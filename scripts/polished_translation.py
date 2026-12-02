@@ -1550,6 +1550,17 @@ def layout_repairs(book, lang, rel, text):
                   '\\audiencequestion{Не потерялся ли знак минус, когда взаимодействие')
         # Printed page 145 needs 0.579 pt more depth alongside the timestamp footnote.
         replacements.append((anchor, '\\enlargethispage{1pt}\n' + anchor))
+    if (book['id'] == 'core--special_relativity--2012_spring_theoretical_minimum'
+            and lang == 'ar' and rel == 'chapters/lecture_05/content.tex'):
+        anchor = '\\subsection{الضرب الداخلي لمينكوفسكي}'
+        # Start this subsection on a fresh page to clear the measured footer overflow.
+        replacements.append((anchor, '\\clearpage\n' + anchor))
+    if (book['id'] == 'core--statistical_mechanics--2013_spring_theoretical_minimum'
+            and lang == 'ar' and rel == 'chapters/lecture_06/content.tex'):
+        anchor = ('\\begin{figure}[t]\n\\centering\n'
+                  '\\includegraphics[width=0.90\\textwidth]{lecture_06_figure_09.png}')
+        # Printed page 115 is crowded by this large figure and its following discussion.
+        replacements.append((anchor, '\\clearpage\n' + anchor))
     if book['id'] == 'supplementary--quantum_entanglement--2006_fall_part_3' and lang == 'ru':
         if rel == 'chapters/lecture_06/content.tex':
             anchor = 'Сопротивлялся ли Эйнштейн пространственно-временной формулировке'

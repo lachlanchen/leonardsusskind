@@ -1,0 +1,495 @@
+\chapter{الفعل الساكن ومعادلة أويلر--لاغرانج}
+
+\lectureoverview{يحجب الاسم المألوف \emph{مبدأ الفعل الأقل} النقطة الجوهرية: يجعل المسار الفيزيائي الفعلَ ساكنًا، لكنه لا يلزم أن يصغّره. سنبني هذه العبارة انطلاقًا من الاتزان المألوف، ثم نعمّمها من النقاط إلى الدوال بأكملها، ونشتق معادلة أويلر--لاغرانج بتقطيع مسار، ونستعيد معادلات نيوتن. وبعد ذلك ستبيّن الإحداثيات الدوّارة والقطبية لماذا تتجاوز صياغة لاغرانج مجرد تغيير في الرموز.}
+
+\section{ساكن، وليس بالضرورة الأقل}
+
+كلمة \emph{الأقل} هي الجزء المضلل في الاسم التقليدي. فالمسار الكلاسيكي لا يجعل الفعل دائمًا في حده الأدنى؛ بل قد يجعله في حده الأقصى أو عند نقطة سرجية في فضاء المسارات الممكنة. والمبدأ الصحيح هو أن الفعل \emph{ساكن}: أي إن تغيره من الرتبة الأولى يساوي صفرًا.
+
+لنبدأ بالسؤال الأبسط عن الاتزان. الجسيم الذي يبقى ساكنًا لا يتسارع، لذا يجب أن تنعدم محصلة القوة المؤثرة فيه. وبالنسبة إلى قوة مشتقة من كمون أحادي البعد، \begin{equation}
+  F(x)=-\frac{dV}{dx},
+  \label{eq:force-from-v}
+\end{equation} يكون شرط الاتزان \begin{equation}
+  \frac{dV}{dx}=0.
+  \label{eq:stationary-v-one}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.74\textwidth]{lecture_03_figure_02.png}
+  \caption{شرط الاتزان في بعد واحد: تنعدم القوة حيث يكون الكمون ساكنًا.}
+  \lectureframe{00:02:51}
+\end{figure}
+
+لنزح الجسيم الآن بمقدار صغير \(\delta x\). إلى الرتبة الأولى، \begin{equation}
+  \delta V
+  =V(x+\delta x)-V(x)
+  =\frac{dV}{dx}\,\delta x+O(\delta x^2).
+  \label{eq:first-variation-one}
+\end{equation} عند الاتزان ينعدم الحد الخطي لأي من إشارتي \(\delta x\): \begin{equation}
+  \delta V=0
+  \qquad\hbox{to first order.}
+  \label{eq:delta-v-zero-one}
+\end{equation} لا يعني ذلك أن \(V\) لا يتغير إطلاقًا بعد إزاحة محدودة، بل يعني أن التغير الرائد تربيعي أو من رتبة أعلى. ويحقق كل من الحد الأدنى والحد الأقصى هذا الشرط.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[scale=0.95,>=Latex]
+    \draw[->] (-0.2,0) -- (3.35,0) node[right] {$x$};
+    \draw[->] (0,-0.2) -- (0,2.25) node[above] {$V$};
+    \draw[blue!65!black,thick,smooth]
+      plot coordinates {(0.2,1.85) (0.75,0.85) (1.55,0.35)
+                        (2.35,0.85) (3.0,1.85)};
+    \fill[red!65!black] (1.55,0.35) circle (2pt);
+    \node at (1.55,-0.34) {minimum};
+    \begin{scope}[xshift=4.25cm]
+      \draw[->] (-0.2,0) -- (3.35,0) node[right] {$x$};
+      \draw[->] (0,-0.2) -- (0,2.25) node[above] {$V$};
+      \draw[blue!65!black,thick,smooth]
+        plot coordinates {(0.2,0.35) (0.75,1.25) (1.55,1.85)
+                          (2.35,1.25) (3.0,0.35)};
+      \fill[red!65!black] (1.55,1.85) circle (2pt);
+      \node at (1.55,-0.34) {maximum};
+    \end{scope}
+  \end{tikzpicture}
+  \caption{يحدد السكون المشتقة الأولى، لكنه لا يحدد ما إذا كانت النقطة حدًا أدنى أم حدًا أقصى.}
+  \label{fig:min-max-stationary}
+\end{figure}
+
+بالنسبة إلى إحداثيات كثيرة \(q_i\)، يكون التغير الأول \begin{equation}
+  \delta V
+  =\sum_i\frac{\partial V}{\partial q_i}\,\delta q_i.
+  \label{eq:first-variation-many}
+\end{equation} إذا وجب أن ينعدم هذا التغير لكل إزاحة لانهائية الصغر مستقلة \(\delta q_i\)، فلا بد أن ينعدم كل معامل: \begin{equation}
+  \frac{\partial V}{\partial q_i}=0
+  \qquad\hbox{for every }i.
+  \label{eq:stationary-v-many}
+\end{equation}
+
+من الأفضل تخيل كمون ثنائي البعد على هيئة تضاريس ذات تلال، لا مسار أفعوانية. فقد تكون النقطة الساكنة قاع وادٍ، أو قمة تل، أو نقطة سرجية. عند النقطة السرجية، تؤدي الحركة في اتجاه إلى الصعود في البداية، بينما تؤدي الحركة في اتجاه آخر إلى الهبوط. لذلك قد يكون السلوك الاستعادي مستقرًا في اتجاه وغير مستقر في اتجاه آخر، مع أن جميع المشتقات الأولى تنعدم عند النقطة نفسها.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_03_figure_06.png}
+  \caption{تكون النقطة السرجية ساكنة في جميع الاتجاهات من الرتبة الأولى، مع أن الإزاحات القريبة منها ترتفع على محور وتهبط على محور آخر.}
+  \lectureframe{00:08:20}
+\end{figure}
+
+في فضاء ذي إحداثيات كثيرة، تكون النقاط السرجية أشيع من نقاط الحدين الأقصى والأدنى الخالصتين. لذلك تظل كلمة \emph{ساكن} هي الأدق. ويلخص الشرط \begin{equation}
+  \delta V=0
+  \label{eq:equilibrium-variation}
+\end{equation} الاتزان من دون افتراض مسبق بشأن السلوك من الرتبة الثانية.
+
+\section{من النقاط إلى الدوال}
+
+تهتم الميكانيكا بالحركات الكاملة، لا بنقاط اتزان منفردة. فالمسار دالة مثل \(x(t)\)، أو مجموعة دوال \((x(t),y(t),z(t))\). وتُسمّى المسألة الرياضية التي نجعل فيها كمية ما ساكنة بتغيير دالة كاملة \emph{حساب التغايرات}. وقبل تطبيقه على الحركة، لننظر في ثلاثة أمثلة أبسط.
+
+\subsection{أقصر المنحنيات والجيوديسيات}
+
+لنثبت نقطتين في المستوى، ولنمثّل منحنى يصل بينهما بالدالة \(y(x)\). على قطعة قصيرة، \begin{equation}
+  ds=\sqrt{dx^2+dy^2}
+  =dx\sqrt{1+\left(\frac{dy}{dx}\right)^2},
+  \label{eq:line-element}
+\end{equation} حيث تفترض الصيغة الأخيرة \(dx>0\). ويعطي الدالي \begin{equation}
+  S[y]=\int_{x_0}^{x_1}
+  \sqrt{1+y'(x)^2}\,dx.
+  \label{eq:arc-length-functional}
+\end{equation} الطول الكلي. وتشير الأقواس المربعة إلى أن \(S\) يأخذ دالة كاملة مدخلًا له. ويتحدد الخط المستقيم بالشرط \begin{equation}
+  \delta S=0
+  \label{eq:stationary-length}
+\end{equation} عند إجراء تغييرات صغيرة على المنحنى مع تثبيت طرفيه.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_03_figure_07.png}
+  \caption{منحنى افتراضي يصل بين طرفين ثابتين. وطوله مجموع أطوال الوترين متناهيي الصغر \(ds\).}
+  \lectureframe{00:13:36}
+\end{figure}
+
+يمكن طرح السؤال نفسه على سطح منحنٍ. ويوفر شد حبل بين وتدين تصورًا فيزيائيًا لأقصر مسار مقيّد. ويُسمّى المنحنى الذي يكون طوله ساكنًا من هذا النوع \emph{جيوديسيًا}. وهو خط مستقيم في مستوى مستوٍ، لكنه لا يكون كذلك عمومًا على كرة أو سطح ذي تضاريس متموجة.
+
+\subsection{مبدأ فيرما}
+
+لا يلزم أن يتبع شعاع ضوئي في وسط تتغير سرعته باختلاف الموضع \(c(x,y)\) أقصر مسار مكاني. فالزمن اللازم لقطع قطعة صغيرة هو المسافة مقسومة على السرعة الموضعية، ومن ثم \begin{equation}
+  T[y]
+  =\int_{x_0}^{x_1}
+  \frac{\sqrt{1+y'(x)^2}}{c(x,y)}\,dx.
+  \label{eq:fermat-functional}
+\end{equation} يقتضي مبدأ فيرما أن \begin{equation}
+  \delta T=0.
+  \label{eq:fermat-stationary}
+\end{equation} عندما تكون \(c\) ثابتة، تعود المسألة إلى مسألة أقصر مسافة. أما في وسط متغير معامل الانكسار، فيوازن المسار الأسرع بين المسافة وسرعة الانتشار الموضعية.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.80\textwidth]{lecture_03_figure_08.png}
+  \caption{دالي الزمن الأدنى لشعاع في وسط تعتمد فيه سرعة الضوء الموضعية على الموضع.}
+  \lectureframe{00:22:50}
+\end{figure}
+
+تستحضر مزحة عابرة الادعاء الذي ظهر آنذاك بأن النيوترينوات تحركت بسرعة غير مألوفة في إيطاليا. ثم تعود الحجة الفيزيائية فورًا إلى المثال الموثوق: تتغير سرعة الضوء العادي في المادة تبعًا لمعامل الانكسار.
+
+\subsection{سلسلة معلّقة}
+
+تستقر سلسلة مثبتة عند نقطتين على شكل منحنى السلسلة المعلّقة. وتسهم كل قطعة صغيرة منها في طاقة الوضع الثقالية، لذا يكون كمونها الكلي نفسه تكاملًا على طول السلسلة. ومرة أخرى، الطرفان ثابتان، والشكل المجهول دالة، ولا بد أن يكون التكامل ساكنًا.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_03_figure_03.png}
+  \caption{سلسلة معلّقة بين دعامتين ثابتتين. ويتحدد شكلها الساكن بطاقة الوضع الثقالية الكلية.}
+  \lectureframe{00:30:41}
+\end{figure}
+
+لهذه الأمثلة بنية واحدة: طرفان ثابتان، ودالة تصل بينهما، وتكامل ينعدم تغيره الأول. واختزال هذا الشرط الكلي إلى معادلة تفاضلية هو المقصود بحل مسألة التغاير.
+
+\section{الميكانيكا بوصفها مسألة قيم حدية}
+
+غالبًا ما يُرسم المسار والزمن على المحور الأفقي لأن \(t\) هو المتغير المستقل. ومع ذلك، ثمة عرف راسخ في الفيزياء يقضي برسم الزمن متجهًا إلى الأعلى. وتستعيد ملاحظة جانبية تجارب رتّب فيها أشخاص صورًا من مرحلة الشباب إلى الشيخوخة وفق اتجاهات ترتبط بأنظمة كتابتهم: فمال قرّاء اللغات المكتوبة من اليسار إلى اليمين إلى ترتيبها من اليسار إلى اليمين، ومال قرّاء اللغات المكتوبة من اليمين إلى اليسار إلى ترتيبها بالعكس، ورتّبها من اعتادوا الكتابة عموديًا ترتيبًا عموديًا. وتخلص المزحة إلى أن الفيزيائيين هم من يصرّون على أن الزمن يتدفق إلى الأعلى. سنستخدم هنا المحور الأفقي المألوف \(t\) لأنه يجعل قراءة \(x(t)\) كرسم بياني طبيعية.
+
+في صياغة مسألة القيم الابتدائية، تكون المعطيات عند \(t_0\) هي \begin{equation}
+  x(t_0)=x_0,
+  \qquad
+  \dot x(t_0)=v_0.
+  \label{eq:initial-value-data}
+\end{equation}، ثم تحدد معادلة نيوتن المدار اللاحق. أما صياغة التغاير فتطرح مسألة مختلفة: حدّد حدثين طرفيين، \begin{equation}
+  x(t_0)=x_0,
+  \qquad
+  x(t_1)=x_1,
+  \label{eq:boundary-value-data}
+\end{equation}، ثم عيّن المسار الفيزيائي بينهما. فلا تُعطى السرعة الابتدائية بعد الآن، بل تصبح جزءًا من الحل.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_03_figure_09.png}
+  \caption{مسار ميكانيكي \(x(t)\). يمكن تحديد الموضع والميل عند أحد الطرفين، أو تحديد الموضعين عند زمنَي الطرفين.}
+  \lectureframe{00:27:41}
+\end{figure}
+
+الكمية المطلوب جعلها ساكنة هي \emph{الفعل}، \begin{equation}
+  A[x]=\int_{t_0}^{t_1}L(x,\dot x,t)\,dt.
+  \label{eq:action-one}
+\end{equation} حيث يكون integrand \(L\) هو \emph{لاغرانجيان}. وقد يعتمد على الموضع والسرعة والزمن صراحةً. ومبدأ الفعل هو \begin{equation}
+  \delta A=0
+  \label{eq:stationary-action}
+\end{equation} لجميع التغييرات الصغيرة في المسار التي تحقق \begin{equation}
+  \delta x(t_0)=\delta x(t_1)=0.
+  \label{eq:fixed-endpoint-variations}
+\end{equation}. وشرط الطرفين أساسي: فنحن نقارن مسارات متجاورة تصل بين الحدثين نفسيهما.
+
+\section{اشتقاق متقطع لمعادلة أويلر--لاغرانج}
+
+الفعل دالي يعتمد على عدد لا نهائي من قيم المسار. ولجعل تغيره ملموسًا، نقسم الفترة الزمنية إلى خطوات طولها \(\epsilon\)، \begin{equation}
+  t_n=t_0+n\epsilon,
+  \qquad
+  x_n=x(t_n),
+  \label{eq:discrete-times}
+\end{equation} ونقرّب السرعة في الفترة ذات الرقم \(n\) بالعلاقة \begin{equation}
+  v_n=\frac{x_{n+1}-x_n}{\epsilon}.
+  \label{eq:discrete-velocity}
+\end{equation}. ويصبح التكامل مجموعًا عاديًا \begin{equation}
+  A_\epsilon
+  =\sum_{n=0}^{N-1}
+  \epsilon L\left(x_n,\frac{x_{n+1}-x_n}{\epsilon}\right).
+  \label{eq:discrete-action}
+\end{equation}. ونستخدم الرمز \(n\) للدلالة على شريحة الزمن، لكي يبقى الرمز \(i\) متاحًا لاحقًا للإحداثيات المكانية والجسيمات.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_03_figure_10.png}
+  \caption{استُبدل المسار بسلسلة من شرائح زمنية. ويؤثر تغيير ارتفاع نقطة داخلية واحدة في القطعتين المجاورتين لها فقط.}
+  \lectureframe{00:38:30}
+\end{figure}
+
+غيّر نقطة داخلية واحدة \(x_n\)، مع إبقاء كل \(x_k\) أخرى ثابتة. ولا يعتمد على \(x_n\) سوى حدين في المجموع: \begin{align}
+  A_\epsilon\big|_{x_n}
+  &=
+  \epsilon L\left(x_n,\frac{x_{n+1}-x_n}{\epsilon}\right)
+  \notag\\
+  &\quad+
+  \epsilon L\left(x_{n-1},
+                  \frac{x_n-x_{n-1}}{\epsilon}\right).
+  \label{eq:two-neighbor-terms}
+\end{align} ويعطي الاشتقاق \begin{align}
+  0=\frac{\partial A_\epsilon}{\partial x_n}
+  &=
+  \epsilon\frac{\partial L_n}{\partial x_n}
+  -\frac{\partial L_n}{\partial v_n}
+  +\frac{\partial L_{n-1}}{\partial v_{n-1}}.
+  \label{eq:discrete-el-variation}
+\end{align} وللإشارتين المتعاكستين أصل هندسي بسيط: فرفع \(x_n\) يزيد ميل الفترة التي تسبقها ويقلل ميل الفترة التي تليها.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.74\textwidth]{lecture_03_figure_04.png}
+  \caption{مساهمة الاشتقاق المباشر بالنسبة إلى الموضع ومساهمتا الاشتقاق بالنسبة إلى السرعة في الفترتين المتجاورتين ضمن التغير المتقطع.}
+  \lectureframe{00:45:26}
+\end{figure}
+
+أعد ترتيب المعادلة ~\eqref{eq:discrete-el-variation}: \begin{equation}
+  \frac{1}{\epsilon}
+  \left(
+    \frac{\partial L_n}{\partial v_n}
+    -\frac{\partial L_{n-1}}{\partial v_{n-1}}
+  \right)
+  =
+  \frac{\partial L_n}{\partial x_n}.
+  \label{eq:discrete-el}
+\end{equation} الطرف الأيسر خارج قسمة الفروق بين قيمتين متجاورتين. وعندما \(\epsilon\to0\)، يصبح الخط المكسّر مسارًا أملسًا، ويتحول خارج القسمة إلى مشتقة زمنية: \begin{equation}
+  \boxed{
+  \frac{d}{dt}\left(\frac{\partial L}{\partial\dot x}\right)
+  =
+  \frac{\partial L}{\partial x}}
+  .
+  \label{eq:euler-lagrange-one}
+\end{equation} وهذه هي معادلة أويلر--لاغرانج.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.78\textwidth]{lecture_03_figure_11.png}
+  \caption{معادلة أويلر--لاغرانج مكتملة، مستنتجة من سكون الفعل عند كل شريحة زمنية داخلية.}
+  \lectureframe{00:49:25}
+\end{figure}
+
+ما إن يُحدَّد \(L\) حتى تعمل المعادلة ~\eqref{eq:euler-lagrange-one} كآلة: اشتق الدالة المعطاة، فتحصل الآلة على معادلة تفاضلية للمسار.
+
+\begin{classroomqa}\audiencequestion{هل تصح نتيجة أويلر--لاغرانج لأي دالة في \(x\) و\(\dot x\)؟\lecturetimestamp{00:49:37--00:50:24}}\lecturerresponse{نعم، بشرط توافر الانتظام اللازم لإجراء الاشتقاقات. ومثال طول القوس له الصيغة نفسها تمامًا بعد اعتبار متغيره المستقل \(x\) مؤديًا دور \(t\)، ودالته المجهولة \(y(x)\) مؤدية دور \(x(t)\). وله معادلة أويلر--لاغرانج حلول على هيئة خطوط مستقيمة.}\end{classroomqa}
+
+\section{اشتقاق معادلات نيوتن من لاغرانجيان}
+
+لجسيم يتحرك على خط في كمون \(V(x)\)، نأخذ \begin{equation}
+  L(x,\dot x)=T-V
+  =\frac12m\dot x^2-V(x).
+  \label{eq:lagrangian-tv-one}
+\end{equation}. وقد تبدو إشارة السالب غريبة لأن الطاقة الكلية هي \(T+V\). لكن لاغرانجيان النظام ليس طاقته. والاختبار هو ما إذا كانت آلة أويلر--لاغرانج تستعيد الحركة الصحيحة. ونمتنع عن تصويت ساخر على إشارة الحد: فالإجابة يجب التحقق منها، لا انتخابها.
+
+أولًا، \begin{equation}
+  \frac{\partial L}{\partial\dot x}=m\dot x.
+  \label{eq:conjugate-momentum-one}
+\end{equation} وهذا هو الزخم. وبصورة أعم، يُعرّف الزخم المقترن بأي إحداثي \(q\) بالعلاقة \begin{equation}
+  p_q=\frac{\partial L}{\partial\dot q}.
+  \label{eq:conjugate-momentum-general}
+\end{equation} وبأخذ المشتقة الزمنية للمعادلة ~\eqref{eq:conjugate-momentum-one} نحصل على \(m\ddot x\)، بينما \begin{equation}
+  \frac{\partial L}{\partial x}
+  =-\frac{dV}{dx}.
+  \label{eq:lagrangian-position-derivative}
+\end{equation} ومن ثم تكون معادلة أويلر--لاغرانج \begin{equation}
+  m\ddot x=-\frac{dV}{dx}=F(x),
+  \label{eq:newton-from-action}
+\end{equation}، وهي قانون نيوتن الثاني.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.80\textwidth]{lecture_03_figure_05.png}
+  \caption{الطاقة الحركية وطاقة الوضع و\(L=T-V\)، وصيغة مركبات معادلة نيوتن المستعادة، كل ذلك على لوح واحد.}
+  \lectureframe{00:57:52}
+\end{figure}
+
+بالنسبة إلى إحداثيات كثيرة \(q_i\)، \begin{equation}
+  L(\mathbf q,\dot{\mathbf q})
+  =\sum_i\frac12m_i\dot q_i^{\,2}-V(q_1,q_2,\ldots),
+  \label{eq:lagrangian-tv-many}
+\end{equation} وتوجد معادلة واحدة لكل إحداثي: \begin{equation}
+  \frac{d}{dt}\left(\frac{\partial L}{\partial\dot q_i}\right)
+  =\frac{\partial L}{\partial q_i}
+  \quad\Longrightarrow\quad
+  m_i\ddot q_i=-\frac{\partial V}{\partial q_i}=F_i.
+  \label{eq:euler-lagrange-many}
+\end{equation} يظل المسار منحنى واحدًا، لكنه يمتد الآن في فضاء تهيئة عالي الأبعاد.
+
+\begin{classroomqa}\audiencequestion{هل أجرينا العمل بالعكس انطلاقًا من قانون نيوتن، وصغنا داليًا عمدًا يعيد إنتاج النتيجة؟\lecturetimestamp{00:58:07--01:00:04}}\lecturerresponse{ليست هذه النظرة المثمرة. فلاغرانجيان هو الوصف الموجز للنظام الفيزيائي: إذ تجمع دالة واحدة للإحداثيات والسرعات جميع معادلات حركته. وفي النظريات الجديدة، يقترح الفيزيائيون عادةً فعلًا ثم يشتقون المعادلات، بدلًا من تخمين كل معادلة على حدة.}\end{classroomqa}
+
+هذه الصياغة الموجزة إحدى المزايا، وحرية اختيار الإحداثيات ميزة أخرى. فكون الخط أقصر مسار لا يعتمد على وصف المستوى بإحداثيات ديكارتية أو قطبية أو منحنية. وبالمثل، لا يعتمد سكون الفعل على الإحداثيات، حتى وإن تغيرت صيغة \(L\) ومعادلات المركبات الناتجة.
+
+\section{جسيم حر كما يُرى من دوّارة}
+
+لتكن \((x,y)\) إحداثيات ديكارتية قصورية، ولتكن \((X,Y)\) إحداثيات تدور بانتظام بسرعة زاوية \(\omega\). وبحسب الاتجاه المعتمد هنا، \begin{align}
+  x&=X\cos\omega t+Y\sin\omega t,
+  \notag\\
+  y&=-X\sin\omega t+Y\cos\omega t.
+  \label{eq:rotating-coordinate-map}
+\end{align} وتساوي الزاوية بين الإطارين \(\omega t\).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_03_figure_12.png}
+  \caption{محاور ديكارتية قصورية وأخرى دوارة بانتظام. وتُعطى النقطة نفسها إحداثيات دوارة تعتمد على الزمن.}
+  \lectureframe{01:06:05}
+\end{figure}
+
+يكون لاغرانجيان الجسيم الحر في الإطار القصوري \begin{equation}
+  L_{\mathrm{in}}
+  =\frac{m}{2}\left(\dot x^2+\dot y^2\right).
+  \label{eq:free-inertial-lagrangian}
+\end{equation}. اشتق المعادلة ~\eqref{eq:rotating-coordinate-map} واستخدم العلاقة \(\sin^2\omega t+\cos^2\omega t=1\). فتتجمع الحدود المثلثية لتعطي \begin{align}
+  \dot x^2+\dot y^2
+  &=
+  \dot X^2+\dot Y^2\\
+  &\quad+\omega^2(X^2+Y^2)\\
+  &\quad+2\omega(Y\dot X-X\dot Y).
+  \label{eq:rotating-speed}
+\end{align} ومن ثم \begin{align}
+  L_{\mathrm{rot}}
+  &=
+  \frac{m}{2}(\dot X^2+\dot Y^2)\\
+  &\quad+\frac{m\omega^2}{2}(X^2+Y^2)\\
+  &\quad+m\omega(Y\dot X-X\dot Y).
+  \label{eq:rotating-lagrangian}
+\end{align}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.84\textwidth]{lecture_03_figure_13.png}
+  \caption{لاغرانجيان الجسيم الحر بعد التحويل: طاقة حركية عادية، وحد تربيعي نابذ مركزي، وحد خطي في السرعة.}
+  \lectureframe{01:12:16}
+\end{figure}
+
+لهذا الحد الإحداثي التربيعي الصيغة \(-V_{\mathrm{fict}}\)، حيث \begin{equation}
+  V_{\mathrm{fict}}
+  =-\frac{m\omega^2}{2}(X^2+Y^2).
+  \label{eq:centrifugal-potential}
+\end{equation}. وهو يتناقص كلما اتجهنا إلى الخارج، لذا ينتج عنه القوة النابذة المركزية \(m\omega^2(X,Y)\).
+
+الحد الأخير في المعادلة ~\eqref{eq:rotating-lagrangian} خطي في كل من الإحداثيات والسرعات. وتؤدي معادلة أويلر--لاغرانج إلى \begin{align}
+  m\ddot X&=m\omega^2X-2m\omega\dot Y,
+  \notag\\
+  m\ddot Y&=m\omega^2Y+2m\omega\dot X.
+  \label{eq:rotating-equations}
+\end{align} الحدود المتناسبة مع \(\omega^2\) هي حدود القوة النابذة المركزية، أما الحدود المتناسبة مع السرعة فهي حدود كوريوليس. وبالصيغة المتجهة في المستوى الدوّار، \begin{equation}
+  \mathbf F_{\mathrm{C}}
+  =-2m\,\boldsymbol\omega\times\mathbf v_{\mathrm{rot}},
+  \label{eq:coriolis-vector}
+\end{equation} مع تعديل الإشارات إذا اعتُمد اصطلاح الاتجاه المعاكس.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.84\textwidth]{lecture_03_figure_14.png}
+  \caption{معادلات الإطار الدوّار؛ فالحدود المتناسبة مع الإحداثيات تعطي تسارعًا نابذًا مركزيًا، بينما تعطي الحدود المتضمنة جداءً متقاطعًا للسرعات تسارع كوريوليس.}
+  \lectureframe{01:20:20}
+\end{figure}
+
+ليس المقصود أن الجبر يختفي، بل إن تحويلًا إحداثيًا واحدًا لدالة قياسية واحدة يولّد المعادلتين المترابطتين وكلتا القوتين الوهميتين.
+
+\begin{classroomqa}\audiencequestion{هل تعمل هذه الطريقة مع إحداثيات منحنية كيفما كانت؟\lecturetimestamp{01:22:01--01:22:17}}\lecturerresponse{نعم. فقد تكون الإحداثيات الجديدة منحنية، بل قد تعتمد صراحةً على الزمن، كما في الإحداثيات الدوّارة. أعد كتابة الفعل بالمتغيرات الجديدة، وطبّق قاعدة أويلر--لاغرانج نفسها.}\end{classroomqa}
+
+\section{الإحداثيات القطبية والزاوية الدورية}
+
+في الإحداثيات القطبية المعتادة، \begin{equation}
+  x=r\cos\theta,
+  \qquad
+  y=r\sin\theta.
+  \label{eq:polar-map}
+\end{equation} ويمكن لكل من \(r\) و\(\theta\) أن يتغير مع الزمن. ويعطي اشتقاق الإحداثيين وجمع مربعيهما \begin{equation}
+  \dot x^2+\dot y^2
+  =\dot r^2+r^2\dot\theta^2.
+  \label{eq:polar-speed}
+\end{equation}. وبالنسبة إلى كمون مركزي \(V(r)\)، يكون \begin{equation}
+  L
+  =\frac{m}{2}\left(\dot r^2+r^2\dot\theta^2\right)-V(r).
+  \label{eq:polar-lagrangian}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.80\textwidth]{lecture_03_figure_15.png}
+  \caption{الهندسة القطبية وتحليل الطاقة الحركية إلى حركة شعاعية وزاوية.}
+  \lectureframe{01:23:30}
+\end{figure}
+
+معادلة الحركة الشعاعية هي \begin{equation}
+  m\ddot r
+  =mr\dot\theta^2-\frac{dV}{dr}.
+  \label{eq:radial-equation}
+\end{equation}. والحد الأول هو المساهمة النابذة المركزية المتجهة إلى الخارج، والمرتبطة بالحركة الزاوية للجسيم نفسه.
+
+أما بالنسبة إلى الزاوية، \begin{equation}
+  \frac{d}{dt}\left(\frac{\partial L}{\partial\dot\theta}\right)
+  =\frac{\partial L}{\partial\theta}=0,
+  \label{eq:theta-el}
+\end{equation} لأن الكمون المركزي لا يعتمد صراحةً على \(\theta\). ومن ثم \begin{equation}
+  \frac{d}{dt}\left(mr^2\dot\theta\right)=0,
+  \qquad
+  mr^2\dot\theta=\ell,
+  \label{eq:angular-momentum}
+\end{equation} حيث إن \(\ell\) هو الزخم الزاوي المحفوظ.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_03_figure_16.png}
+  \caption{معادلة أويلر--لاغرانج الزاوية طرفها الأيمن يساوي صفرًا، فتُظهر انحفاظ \(mr^2\dot\theta\)}
+  \lectureframe{01:29:25}
+\end{figure}
+
+تعطي المعادلة الزاوية \begin{equation}
+  \dot\theta=\frac{\ell}{mr^2}.
+  \label{eq:theta-dot-angular-momentum}
+\end{equation}. وبالتعويض في المعادلة ~\eqref{eq:radial-equation}، لا يبقى إلا معادلة واحدة لـ\(r\): \begin{equation}
+  m\ddot r
+  =\frac{\ell^2}{mr^3}-\frac{dV}{dr}.
+  \label{eq:effective-radial-equation}
+\end{equation}
+
+يُسمّى اصطلاحًا كل إحداثي غائب عن \(L\) إحداثيًا \emph{دوريًا}، حتى لو لم يكن زاوية. وإذا كان \(q\) دوريًا، فإن \begin{equation}
+  \frac{\partial L}{\partial q}=0
+  \quad\Longrightarrow\quad
+  \frac{d}{dt}\left(\frac{\partial L}{\partial\dot q}\right)=0.
+  \label{eq:cyclic-conservation}
+\end{equation} يكون زخمه المقترن محفوظًا. وهذه لمحة أولى عن الصلة العامة بين التناظر وقانون الانحفاظ.
+
+\section{أسئلة عن المعنى والطاقة والنطاق}
+
+تكشف الأسئلة الآتية موضع المضمون الأعمق في هذه الصياغة.
+
+\begin{classroomqa}\audiencequestion{هل ثمة سبب مستقل للتوصل إلى لاغرانجيان، يتجاوز اكتشاف أنه يعطي المعادلات الكلاسيكية الصحيحة؟\lecturetimestamp{01:33:25--01:35:07}}\lecturerresponse{تاريخيًا، أظهرت أكثر من مئة سنة من الميكانيكا الكلاسيكية أن بالإمكان صياغة مسائل الجسيمات والموجات والحقول الكهرومغناطيسية كلها بهذا الشكل. وعلى المستوى الكلاسيكي، يُعد هذا النجاح المتراكم حقيقة تجريبية تتعلق بكيفية تنظيم القوانين. أما التفسير الأعمق فيأتي من ميكانيكا الكم، وسنؤجله.}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{في لاغرانجيان الإطار الدوّار، هل يمكن إسناد طاقة حركية أو طاقة وضع بالمعنى المعتاد إلى الحد الخطي في السرعة؟\lecturetimestamp{01:35:08--01:36:23}}\lecturerresponse{لا. فالكمية المحفوظة المرتبطة بالانتقال الزمني تُستخرج ببناء هاملتون، لا بقراءة كل حد في \(L\) على أنه طاقة حركية أو طاقة وضع. وفي المعادلة ~\eqref{eq:rotating-lagrangian}، يُلغى الحد الخطي في السرعة عند تكوين \(\sum_a\dot q_a\,\partial L/\partial\dot q_a-L\). وستنظم معالجة هاملتون ذلك منهجيًا.}\end{classroomqa}
+
+وبالفعل، لأن \(L_{\mathrm{rot}}\) لا يعتمد صراحةً على الزمن، فإن \begin{equation}
+  \begin{aligned}
+    H_{\mathrm{rot}}
+    &=\dot X\frac{\partial L}{\partial\dot X}
+     +\dot Y\frac{\partial L}{\partial\dot Y}-L\\
+    &=\frac{m}{2}(\dot X^2+\dot Y^2)
+     -\frac{m\omega^2}{2}(X^2+Y^2)
+  \end{aligned}
+  \label{eq:rotating-hamiltonian-preview}
+\end{equation} محفوظ. وهذا هو تكامل ياكوبي في الإطار الدوّار، وليس الطاقة العددية نفسها التي ينسبها الراصد القصوري. فلا يلزم أن تحافظ التغييرات الإحداثية المعتمدة على الزمن على الصيغة العددية للطاقة.
+
+\begin{classroomqa}\audiencequestion{ماذا لو كان مسار منحنٍ ناجمًا عن الجاذبية؟\lecturetimestamp{01:36:30--01:37:10}}\lecturerresponse{في الجاذبية النيوتونية، يكفي استخدام \(V(r)=-GMm/r\) في لاغرانجيان القوة المركزية. أما الزمكان المنحني فيندرج ضمن النسبية العامة، ولا نفترضه هنا.}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{أيكفي القول إن كمون القوة النابذة المركزية وطاقتها وهميان؟\lecturetimestamp{01:37:13--01:40:14}}\lecturerresponse{يقيس الراصد على المنصة الدوّارة القوى الفعالة، ويمكنه استخدام الكمية المحفوظة في الإطار الدوّار استخدامًا متسقًا. وتعني كلمة \emph{وهمية} أن هذه الحدود تنشأ من وصف غير قصوري، لا أن آثارها المرصودة خيالية. والطاقة نفسها ليست ثابتة تحت تحويل إحداثيات عام يعتمد على الزمن.}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{إلى أي اتجاه تشير قوة كوريوليس المعتمدة على السرعة؟\lecturetimestamp{01:40:22--01:42:36}}\lecturerresponse{تكون عمودية على السرعة المقيسة في الإطار الدوّار، ويتناسب مقدارها مع السرعة ومع السرعة الزاوية للإطار. وفي المستوى، تتبادل المركبتان \(\dot X\) و\(\dot Y\) مع اختلاف الإشارتين، كما في المعادلة ~\eqref{eq:rotating-equations}.}\end{classroomqa}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.76\textwidth]{lecture_03_figure_17.png}
+  \caption{نمط مركبتي الجداء المتقاطع: تكون قوة كوريوليس عمودية على السرعة في الإطار الدوّار.}
+  \lectureframe{01:41:40}
+\end{figure}
+
+\begin{classroomqa}\audiencequestion{هل يجب كتابة لاغرانجيان البداية في إطار قصوري؟\lecturetimestamp{01:42:37--01:44:00}}\lecturerresponse{بالنسبة إلى جسيم حر عادي، يوفّر قانون نيوتن في الإطار القصوري صيغة البداية البسيطة \(m(\dot x^2+\dot y^2)/2\). وبعد معرفة هذا القانون الفيزيائي، يمكن تحويل الفعل إلى أي إحداثيات أخرى. ولا ينبغي افتراض الصيغة الحركية البسيطة نفسها مستقلّةً في إطار دوّار.}\end{classroomqa}
+
+يظهر النوع نفسه من الحدود الخطية في السرعة لجسيم مشحون في مجال مغناطيسي: \begin{equation}
+  L_{\mathrm{em}}
+  =\frac12m\mathbf v^2
+   +q\mathbf A(\mathbf r,t)\cdot\mathbf v
+   -q\phi(\mathbf r,t).
+  \label{eq:electromagnetic-lagrangian}
+\end{equation}. وفي مجال مغناطيسي منتظم عمودي على المستوى، ينتج عن مقياس التناظر \(\mathbf A=\tfrac12\mathbf B\times\mathbf r\) حد يتناسب مع \(X\dot Y-Y\dot X\)، وله البنية الجبرية نفسها لحد كوريوليس.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{lecture_03_figure_18.png}
+  \caption{الحد الخطي في السرعة في الإطار الدوّار، وهو ما يحفّز المقارنة بجسيم مشحون في مجال مغناطيسي منتظم.}
+  \lectureframe{01:44:40}
+\end{figure}
+
+\begin{classroomqa}\audiencequestion{هل توجد قيود على الدالة التي يمكن أن تؤدي دور لاغرانجيان، إضافةً إلى شرط النعومة؟\lecturetimestamp{01:44:46--01:45:06}}\lecturerresponse{نعم، لكن القيود ذات الصلة تتطلب بنيةً أكثر مما طُوّر حتى الآن، لذا سنؤجلها. والدرس الأساسي في هذه المرحلة هو كيف يولّد لاغرانجيان مقترح معادلات الحركة وقوانين الانحفاظ.}\end{classroomqa}
+
+تقبل معادلات الإطار الدوّار أيضًا حركة دائرية: فالنقطة الثابتة في الإطار القصوري تُرى من الدوّارة وهي تدور حول أصل الإطار الدوّار. ثم يوضح التشابه المغناطيسي لماذا يستطيع جسيم مشحون أن ينفّذ حركة سيكلوترونية دائرية.
+
+\begin{classroomqa}\audiencequestion{هل يبقى الجسيم المشحون على تلك الدائرة، أم يجعل الإشعاع مداره ينهار؟\lecturetimestamp{01:46:11--01:47:21}}\lecturerresponse{تُهمل معادلات الجسيم وحده التي نناقشها الإشعاع. وعند تضمين الاقتران بالمجال الكهرومغناطيسي والقوة الراجعة للإشعاع، يستطيع شحن كلاسيكي متسارع أن يشع. لذلك فالإشعاع أثر فيزيائي إضافي، وليس تناقضًا مع المدار في المعادلات المختزلة.}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{ما علاقة الأعاصير بهذا النقاش؟\lecturetimestamp{01:47:30--01:47:50}}\lecturerresponse{تحدث الحركة الجوية على نطاق واسع على الأرض الدوّارة، لذا تكون آثار كوريوليس مهمة. أما الاشتقاق الملائم فيندرج ضمن علم الأرصاد الجوية، ولن نتناوله هنا.}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل يُتوقع أن يشمل إطار الفعل كل قانون فيزيائي، وماذا يعني وجود استثناء حقيقي؟\lecturetimestamp{01:47:57--01:49:01}}\lecturerresponse{يمكن تنظيم كل نظرية أساسية مغلقة معروفة ضمن نطاق هذا النقاش بواسطة فعل: جسيمات نيوتن، وحقول ماكسويل، والنسبية العامة، والنموذج المعياري. وتنشأ الأمثلة المضادة الظاهرية، مثل مقاومة اللزوجة، عند إغفال درجات حرية البيئة. فإذا وُسّع النظام ليشمل المائع أو الحمام المجهري، عادت الصياغة الأساسية إلى هذا الإطار. ولذلك سيكون أي استثناء أساسي حقيقي اكتشافًا مهمًا.}\end{classroomqa}

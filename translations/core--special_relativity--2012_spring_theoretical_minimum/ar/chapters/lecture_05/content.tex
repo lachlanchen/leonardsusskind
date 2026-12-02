@@ -1,0 +1,655 @@
+\chapter{الجسيمات والحقول والترميز النسبي}
+
+\section{مسألة انزياح دوبلر قبل المحاضرة}
+
+يفتتح النقاش سؤالٌ بقي من الأسبوع السابق: هل يقيس الراصد المتحرك بسرعة تقارب سرعة الضوء طولًا موجيًا أكبر دائمًا؟ لا؛ فالجواب يتوقف على اتجاه الحركة. يرى الراصد الذي يتحرك مع موجة الضوء أن طولها الموجي يتمدد، بينما يراه الراصد الذي يتحرك عكس اتجاهها منضغطًا. وهذا هو تأثير دوبلر النسبي.
+
+\begin{classroomqa}\audiencequestion{هل تؤدي الحركة بسرعة تقارب سرعة الضوء إلى زيادة الطول الموجي المرصود؟}\lecturerresponse{فقط عندما يتحرك الراصد في اتجاه الضوء نفسه. وعكس سرعة الراصد يعكس الانزياح. ويمكن اشتقاق النتيجة مباشرة من هندسة لورنتز، من دون حفظ صيغة مستقلة. \lecturetimestamp{00:00:13}}\end{classroomqa}
+
+نستخدم وحدات يكون فيها \(c=1\)، ونجعل الإطار ذي العلامات الأولية يتحرك نحو اليمين بسرعة \(v\). تتبع قمة موجة ضوئية متجهة إلى اليمين خطًا عديمًا. نطبّع المسافة بين القمم في الإطار غير ذي العلامات الأولية إلى واحد، ونكتب خطّي العالم لقمتين متتاليتين على النحو الآتي: \begin{equation}
+x=t,
+\qquad
+x=t+1.
+\label{eq:sr5-crest-lines}
+\end{equation}تُقاس المسافة الموجية في الإطار غير ذي العلامات الأولية بين القمتين عند تساوي \(t\). أما المسافة الموجية في الإطار ذي العلامات الأولية، فيجب قياسها بينهما عند تساوي \(t'\). لذلك فإن نسبية التزامن هي جوهر الحساب كله.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_01.png}\caption{قمم موجة متجهة إلى اليمين متعاقبة، ومخروط الضوء، والمحاور المائلة للإطار المتحرك.}\lectureframe{00:03:30}\end{figure}
+
+يتوقف الاشتقاق عند هذه النقطة لإجراء نقاش قصير حول تسلسل مقررات الدورة. لن تكون هناك دورة صيفية. ويُطرح كل من النسبية العامة والعودة الأوسع إلى ميكانيكا الكم بوصفه خيارًا للدورة المقبلة؛ أما المهتز التوافقي فيُخصّ بالذكر باعتباره مادة ينبغي فهمها قبل نظرية الحقول الكمومية.
+
+\begin{classroomqa}\audiencequestion{هل يمكن لدورة مستقبلية أن تناقش الصلة بين الأشعة تحت الحمراء--والأشعة فوق البنفسجية؟}\lecturerresponse{ينتمي هذا السؤال إلى ملتقى ميكانيكا الكم والجاذبية. لدى الصف ما يكفي من ميكانيكا الكم للتعرف إلى المسألة، لكن عليه أولًا تطوير فهمه للجاذبية، والطريق الأوضح إلى ذلك هو النسبية العامة. \lecturetimestamp{00:05:37}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل يمكن استنتاج المقياس النسبي للمحاور المائلة ببساطة من الرسم على السبورة؟}\lecturerresponse{لا. يسجل مخطط الزمكان هندسة السببية والتزامن، لكن المسطرة الإقليدية العادية الموضوعة على الرسم لا تمثل قياسًا لورنتزيًا. حدّد الأحداث ذات الصلة وطبّق تحويل لورنتز. \lecturetimestamp{00:06:10}}\end{classroomqa}
+
+نستأنف الحساب الآن. نطبّع المسافة بين القمم في الإطار غير ذي العلامات الأولية إلى واحد، ونحدد جبريًا الحدثين المتزامنين في الإطار ذي العلامات الأولية.
+
+تحويل لورنتز هو \begin{equation}
+t'=\gamma(t-vx),
+\qquad
+x'=\gamma(x-vt),
+\qquad
+\gamma=\frac{1}{\sqrt{1-v^2}}.
+\label{eq:sr5-lorentz-doppler}
+\end{equation}نختار مقطع التزامن في الإطار ذي العلامات الأولية \(t'=0\). وتعطي المعادلة \eqref{eq:sr5-lorentz-doppler} عندئذٍ \begin{equation}
+t=vx.
+\label{eq:sr5-primed-simultaneity}
+\end{equation}تتقاطع القمة الأولى مع هذا المقطع عند نقطة الأصل. أما القمة الثانية فتحقق \(x=t+1\)، ولذلك يحقق موضع تقاطعها \begin{align}
+x&=vx+1,\\
+x&=\frac{1}{1-v},
+\qquad
+t=\frac{v}{1-v}.
+\end{align}إحداثيها ذو العلامات الأولية هو \begin{align}
+x'
+&=\frac{x-vt}{\sqrt{1-v^2}}\\
+&=\frac{1-v^2}{(1-v)\sqrt{1-v^2}}\\
+&=\sqrt{\frac{1+v}{1-v}}.
+\end{align}وبما أن الطول الموجي الأصلي كان واحدًا، فإن \begin{equation}
+\boxed{
+\frac{\lambda'}{\lambda}
+=
+\sqrt{\frac{1+\beta}{1-\beta}}
+},
+\qquad
+\beta=\frac{v}{c}.
+\label{eq:sr5-doppler}
+\end{equation}وبصورة مكافئة، \begin{equation}
+\frac{\lambda'}{\lambda}
+=
+\sqrt{\frac{c+v}{c-v}}.
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_02.png}\caption{عامل دوبلر بعد إعادة إظهار \(c\)؛ ويعطي عكس \(v\) انزياحًا مقلوبًا.}\lectureframe{00:13:40}\end{figure}
+
+عندما يكون \(v>0\)، يلاحق الراصد ذو العلامات الأولية الضوء ويقيس طولًا موجيًا أكبر. ويصف استبدال \(v\) بـ \(-v\) الحركة عكس اتجاه الضوء، ويجعل العامل أصغر من واحد. ولو أمكن لراصد أن يقترب من \(c\) وهو يلاحق الشعاع، لتباعد الطول الموجي بلا حد. وانزياح التردد هو النسبة المقلوبة.
+
+\section{لماذا يجب أن يظهر التفاعل في فعل واحد}
+
+بعد الأسئلة التمهيدية، ننتقل إلى الحقول والجسيمات. في نظرية الحقول الكمومية، سيصبح الجسيمات والحقول في نهاية المطاف وصفين للإثارات نفسها. لكن هذا ليس الإطار المعتمد هنا. فهنا تتبع الجسيمات خطوط العالم، وتملأ الحقول الكلاسيكية الزمكان. والسؤال المباشر أضيق نطاقًا: إذا أثّر حقل في جسيم، فكيف يؤثر الجسيم بدوره في الحقل؟
+
+يجيب مبدأ الفعل عن ذلك من خلال مثال أولي ذي عدد منتهٍ من درجات الحرية. لتكن \(x(t)\) و\(y(t)\) إحداثيين معمّمين. إذا انفصلت اللاگرانجيانية، \begin{equation}
+L(x,\dot x,y,\dot y)
+=
+L_x(x,\dot x)+L_y(y,\dot y),
+\label{eq:sr5-separable-l}
+\end{equation}فإن معادلتي أويلر--لاغرانج مستقلتان: \begin{equation}
+\frac{d}{dt}\frac{\partial L}{\partial\dot x}
+=
+\frac{\partial L}{\partial x},
+\qquad
+\frac{d}{dt}\frac{\partial L}{\partial\dot y}
+=
+\frac{\partial L}{\partial y}.
+\end{equation}ولا تحتوي معادلة \(x\) على \(y\)، كما لا تحتوي معادلة \(y\) على \(x\).
+
+لجعل المتغيرات متفاعلة، نضيف حدًا لا يمكن فصله إلى جزء يعتمد على \(x\) وجزء يعتمد على \(y\). ومن الأمثلة البسيطة \begin{equation}
+L
+=
+\frac{\dot x^2}{2}
++\frac{\dot y^2}{2}
+-V(x)-W(y)+\kappa xy.
+\label{eq:sr5-coupled-coordinates}
+\end{equation}والآن، ينتج عن تغيير \(x\) حدّ يتناسب مع \(y\)، بينما ينتج عن تغيير \(y\) حدّ يتناسب مع \(x\). ويضبط الحد المختلط نفسه كلا اتجاهَي التأثير.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_03.png}\caption{يقترن إحداثيان معمّمان ديناميكيًا عندما يحتوي حدّ في اللاگرانجيانية عليهما معًا.}\lectureframe{00:19:00}\end{figure}
+
+هذا هو السياق الدقيق لعبارة الفعل--وردّ الفعل المستخدمة هنا: كلا الجسمين ديناميكي، ويُغيَّر كلاهما في فعل مشترك واحد. وقد يؤدي التعامل مع حقل بوصفه خلفية مفروضة خارجيًا إلى حجب استجابته، لكن حين يكون الحقل نفسه ديناميكيًا، يمدّ حد الاقتران المعادلتين كلتيهما.
+
+\section{كيف يؤثر حقل قياسي في جسيم}
+
+\subsection{الاقتران النسبي}
+
+لنبدأ بالتعامل مع الحقل القياسي \(\phi(\mathbf{x},t)\) بوصفه معلومًا. قد يكون موجة أو توزعًا ساكنًا؛ وفي الوقت الراهن لا تهم معادلته الخاصة. فعل الجسيم النسبي الحر هو \begin{equation}
+S_{\mathrm p}
+=
+-m\int d\tau.
+\end{equation}للحركة على خط مستقيم وعندما يكون \(c=1\)، \begin{equation}
+L_{\mathrm p}^{(0)}
+=
+-m\sqrt{1-\dot x^2}.
+\end{equation}أبسط اقتران قياسي هو استبدال معامل الكتلة بمعامل يعتمد على الحقل: \begin{equation}
+\boxed{
+L_{\mathrm p}
+=
+-\bigl[m+g\phi(x,t)\bigr]\sqrt{1-\dot x^2}
+}.
+\label{eq:sr5-particle-coupling}
+\end{equation}يقيس ثابت الاقتران \(g\) مدى قوة تأثير الحقل في هذا الجسيم. وإشارته اصطلاحية: فتغيير \(g\) إلى \(-g\) يعكس اتجاه القوة القياسية.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_04.png}\caption{فعل الجسيم الحر بعد استبدال \(m\) بالمعامل الموضعي \(m+g\phi(x,t)\).}\lectureframe{00:24:10}\end{figure}
+
+\subsection{حد الجسيم البطيء}
+
+نعيد سرعة الضوء إلى الصيغة كي يظهر الحد النيوتوني بوضوح: \begin{equation}
+L_{\mathrm p}
+=
+-\bigl[mc^2+g\phi(x,t)\bigr]
+\sqrt{1-\frac{\dot x^2}{c^2}}.
+\label{eq:sr5-particle-coupling-c}
+\end{equation}عندما يكون \(|\dot x|\ll c\)، \begin{equation}
+\sqrt{1-\frac{\dot x^2}{c^2}}
+=
+1-\frac{\dot x^2}{2c^2}
++O\!\left(\frac{\dot x^4}{c^4}\right).
+\end{equation}وبالتعويض في \eqref{eq:sr5-particle-coupling-c} نحصل على \begin{align}
+L_{\mathrm p}
+&=
+-mc^2-g\phi
++\frac{m\dot x^2}{2}
++\frac{g\phi\,\dot x^2}{2c^2}
++O(c^{-4})\\
+&\longrightarrow
+\frac{m\dot x^2}{2}-g\phi(x,t),
+\label{eq:sr5-nr-particle}
+\end{align}بعد إسقاط الثابت \(-mc^2\) والحدود التي تقمعها \(c^{-2}\). والنتيجة هي الصورة المألوفة \(T-V\)، ومن ثم \begin{equation}
+V_{\mathrm p}(x,t)=g\phi(x,t).
+\label{eq:sr5-scalar-potential}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_05.png}\caption{يترك التوسع التقريبي للجذر الحد الحركي النيوتوني وطاقة الوضع القياسية \(g\phi\).}\lectureframe{00:28:50}\end{figure}
+
+لا يدخل ثابت طاقة السكون الكبير في معادلة أويلر--لاغرانج، أما الحد المعتمد على الحقل فيدخل فيها. وتؤدي الشحنة الكهربائية في الكهرومغناطيسية دورًا مماثلًا بوصفها مقياسًا لشدة الاقتران، مع أن التفاعل الكهرومغناطيسي الفعلي يستخدم كمونًا رباعي المتجهات لا هذا النموذج القياسي التبسيطي.
+
+\section{كيف يؤثر الجسيم بدوره في الحقل}
+
+\subsection{مسألة تغيرية واحدة}
+
+لا يمكن للحقل الآن أن يبقى مجرد حقل مفروض. لننظر في منطقة من الزمكان تضم توزعًا حقليًا وخط عالم جسيم. يجعل الحل الفيزيائي الفعل الكلي ساكنًا تحت تغييرات كليهما: \begin{equation}
+\delta S[\phi,x]=0.
+\end{equation}إن تغيير خط العالم مع تثبيت الحقل يعطي معادلة الجسيم، وتغيير الحقل مع تثبيت خط العالم يعطي معادلة الحقل. وحدّ التفاعل المشترك بينهما هو ما يربط المعادلتين.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_06.png}\caption{خط عالم جسيم يمر عبر منطقة من الزمكان يشغلها حقل قياسي.}\lectureframe{00:30:30}\end{figure}
+
+للحقل القياسي الحر عديم الكتلة، نأخذ \begin{equation}
+S_{\mathrm f}
+=
+\int d^4x\,
+\frac12
+\left[
+(\partial_t\phi)^2
+-(\partial_x\phi)^2
+-(\partial_y\phi)^2
+-(\partial_z\phi)^2
+\right].
+\label{eq:sr5-free-field-action}
+\end{equation}ومن هذه النقطة فصاعدًا نستخدم مجددًا \(c=1\). ولو أُبقيت الوحدات صريحة، لاحتوى الحد الزمني على العامل الموافق لـ \(1/c^2\)، تبعًا لتطبيع الإحداثيات والحقل.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_07.png}\caption{فعل الحقل مكتوبًا على منطقة الزمكان نفسها التي يمتد فيها خط عالم الجسيم.}\lectureframe{00:32:10}\end{figure}
+
+\subsection{جسيم ساكن وتكامل على خط العالم}
+
+لإظهار المصدر بأقل قدر من الجبر، نضع الجسيم ساكنًا عند نقطة الأصل. عندئذٍ يساوي العامل \(d\tau\) العامل \(dt\)، ويصبح جزء التفاعل من \eqref{eq:sr5-particle-coupling} على الصورة \begin{equation}
+S_{\mathrm{int}}
+=
+-g\int dt\,\phi(\mathbf{0},t).
+\label{eq:sr5-worldline-interaction}
+\end{equation}وهذا تكامل على خط العالم وحده، بينما \eqref{eq:sr5-free-field-action} تكامل على الزمكان كله. ولجمعهما في تكامل واحد على الزمكان، نحتاج إلى دالة تحدد موضع الجسيم.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_08.png}\caption{خط العالم الساكن داخل منطقة الحقل، وفعل الحقل الذي ينبغي جمعه معه.}\lectureframe{00:35:35}\end{figure}
+
+\subsection{دالة ديراك دلتا}
+
+تُعرّف دالة دلتا أحادية البعد كما يأتي: \begin{equation}
+\int_{-\infty}^{\infty}dx\,f(x)\delta(x-a)=f(a).
+\label{eq:sr5-delta-definition}
+\end{equation}تنعدم بعيدًا عن \(x=a\)، وتكون شاذة عند \(x=a\)، وتكاملها يساوي واحدًا. والأفضل فهمها بوصفها توزيعًا تحدده العلاقة \eqref{eq:sr5-delta-definition}، لا بوصفها دالة عادية ذات قيم منتهية.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_09.png}\caption{هوية دالة دلتا التي تعيد كتابة قيمة الحقل عند نقطة الأصل على هيئة تكامل مكاني.}\lectureframe{00:36:45}\end{figure}
+
+في ثلاثة أبعاد، \begin{equation}
+\delta^3(\mathbf{x})
+=
+\delta(x)\delta(y)\delta(z),
+\end{equation}ومن ثم \begin{align}
+\int d^3x\,
+\phi(\mathbf{x},t)\delta^3(\mathbf{x})
+&=
+\int dx\,dy\,dz\,
+\phi(x,y,z,t)\\
+&\quad\times\delta(x)\delta(y)\delta(z)\\
+&=\phi(\mathbf{0},t).
+\label{eq:sr5-triple-delta}
+\end{align}
+
+\begin{classroomqa}\audiencequestion{من أين يأتي العامل \(d^3x\)؟}\lecturerresponse{إنه عنصر الحجم المكاني المعتاد \(dx\,dy\,dz\). ففي بعد مكاني واحد، لا تحتوي الهوية نفسها إلا على \(dx\) ودالة دلتا واحدة. \lecturetimestamp{00:37:09}}\end{classroomqa}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_10.png}\caption{دالة دلتا ثلاثية الأبعاد مكتوبة حاصل ضرب ثلاث دوال أحادية البعد.}\lectureframe{00:39:05}\end{figure}
+
+يمكن الآن كتابة المعادلة \eqref{eq:sr5-worldline-interaction} على الصورة \begin{equation}
+S_{\mathrm{int}}
+=
+-g\int d^4x\,
+\delta^3(\mathbf{x})\phi(\mathbf{x},t).
+\end{equation}وفعل المصدر الساكن الكامل هو \begin{align}
+S
+=
+\int d^4x
+\biggl\{
+&\frac12(\partial_t\phi)^2
+-\frac12|\boldsymbol{\nabla}\phi|^2
+\nonumber\\
+&-g\delta^3(\mathbf{x})\phi
+\biggr\}.
+\label{eq:sr5-combined-action}
+\end{align}
+
+\begin{classroomqa}\audiencequestion{هل فُقدت إشارة سالبة عند إدخال التفاعل في فعل الزمكان؟}\lecturerresponse{تحتوي لاگرانجيانية خط العالم على \(-g\phi\)، ولذلك ينبغي أن تحتوي كثافة الزمكان على \(-g\delta^3(\mathbf{x})\phi\). ويؤدي الحفاظ على تلك الإشارة إلى تثبيت حد المصدر في معادلة الحقل. \lecturetimestamp{00:41:24}}\end{classroomqa}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_11.png}\caption{كثافة الحقل القياسي الحر والتفاعل الموضّع، مجموعين في فعل واحد على الزمكان.}\lectureframe{00:42:05}\end{figure}
+
+\subsection{معادلة الحقل ذي المصدر}
+
+يعطي تغيير \eqref{eq:sr5-combined-action} بالنسبة إلى \(\phi\) \begin{equation}
+\boxed{
+\partial_t^2\phi-\nabla^2\phi
+=
+-g\delta^3(\mathbf{x})
+}.
+\label{eq:sr5-sourced-wave}
+\end{equation}وبعيدًا عن نقطة الأصل، هذه هي معادلة الموجة الحرة. أما عند نقطة الأصل، فتحدد دالة دلتا موضع الجسيم بوصفه مصدرًا موضعيًا.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_12.png}\caption{مؤثر الموجة مدفوعًا بمصدر نقطي عند نقطة الأصل.}\lectureframe{00:45:35}\end{figure}
+
+في حل ساكن، يكون \(\partial_t\phi=0\)، ومن ثم \begin{equation}
+\boxed{
+\nabla^2\phi
+=
+g\delta^3(\mathbf{x})
+}.
+\label{eq:sr5-poisson}
+\end{equation}هذه معادلة بواسون لمصدر نقطي. والتشبيه هنا كهروستاتيكي، لا كهرومغناطيسي بعد؛ فما زال الحقل هو القياسي \(\phi\)، وليس الكمون الكهرومغناطيسي رباعي المتجهات.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_13.png}\caption{الحد الساكن من معادلة الموجة ذات المصدر، ويتبين أنه معادلة بواسون.}\lectureframe{00:47:05}\end{figure}
+
+أصبح مبدأ التبادلية واضحًا الآن. فالحد \(g\phi\) يمنح الجسيم طاقة وضع، والحد نفسه \(g\) يجعل الجسيم مصدرًا لـ \(\phi\). وليس هذان الأثران افتراضين مستقلين.
+
+\subsection{المصادر المتحركة تُشِعّ}
+
+يُمثَّل جسيم ثابت عند \(\mathbf{a}\) بـ \(\delta^3(\mathbf{x}-\mathbf{a})\). وإذا تغير موضعه مع الزمن، يصبح المصدر \begin{equation}
+\delta^3\!\left(\mathbf{x}-\mathbf{a}(t)\right).
+\label{eq:sr5-moving-delta}
+\end{equation}ولا يمكن للطرف الأيمن المعتمد على الزمن أن يتوازن مع حقل لا يعتمد على الزمن. فلا بد من إعادة الحد \(\partial_t^2\phi\)، ويمكن لمصدر متسارع أو متذبذب أن يطلق موجات في الحقل.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_14.png}\caption{مصدر دالة دلتا مزاح إلى \(\mathbf{a}(t)\)، ما يجعل معادلة الحقل معتمدة على الزمن.}\lectureframe{00:50:30}\end{figure}
+
+\begin{classroomqa}\audiencequestion{إذا عومل المصدر لا نسبيًا، فأين تظهر النسبية في معادلة الحقل؟}\lecturerresponse{ينطوي الانتشار النسبي في مؤثر الموجة الزمكاني في الطرف الأيسر. أما المعالجة النسبية الكاملة للجسيم فستُبقي فعل الزمن الخاص وعوامل السرعة. وحتى مصدر بطيء الحركة لكنه متغير مع الزمن يمكنه تحفيز الموجات. \lecturetimestamp{00:52:14}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{ما وحدات \(g\phi\)؟}\lecturerresponse{يظهر بجوار \(mc^2\) في فعل الجسيم، ولذلك فوحداته وحدات الطاقة. وفي تطبيع الوحدات الطبيعية المستخدم هنا، يكون للحقل القياسي في \(3+1\) أبعاد كتلية تساوي واحدًا، وقد يكون \(g\) بلا أبعاد. وتتغير الأبعاد بتغير عدد أبعاد الزمكان وتطبيع الحقل. \lecturetimestamp{00:52:55}}\end{classroomqa}
+
+\section{المتجهات رباعية المركبات والقياسات القياسية والمتري}
+
+أصبحت المعادلات المركّبية طويلة بما يكفي لتبرير استخدام ترميز أفضل. لنكتب إحداثيات الزمكان على الصورة \begin{equation}
+x^\mu=(x^0,x^1,x^2,x^3)=(t,x,y,z),
+\label{eq:sr5-four-coordinate}
+\end{equation}حيث تمتد المؤشرات اليونانية على المركبات الأربع كلها. لكن القائمة ذات المركبات الأربع ليست متجهًا رباعيًّا تلقائيًا؛ ولا تكون كذلك إلا إذا تحولت مركباتها تحت تحويلات لورنتز كما يتحول \(x^\mu\).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_15.png}\caption{إحداثيات الزمكان الأربع مجتمعة في \(x^\mu\).}\lectureframe{00:55:00}\end{figure}
+
+قد تصح عبارة إن المركبات المكانية الثلاث تنعدم في إطار ما، ولا تصح في إطار آخر. أما إذا انعدمت المركبات الأربع كلها، فيتفق جميع راصدي لورنتز على أن المتجه يساوي صفرًا. وكذلك فإن الفروق مثل \(dx^\mu\) هي متجهات رباعية.
+
+الفاصل الثابت للزمن الخاص هو \begin{equation}
+d\tau^2
+=
+dt^2-dx^2-dy^2-dz^2.
+\label{eq:sr5-proper-time}
+\end{equation}وله قيمة واحدة، لا أربع مركبات تعتمد على الإطار، ولذلك فهو كمية قياسية.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_16.png}\caption{الإزاحة رباعية المركبات والفاصل الثابت للزمن الخاص.}\lectureframe{00:57:25}\end{figure}
+
+\subsection{متري مينكوفسكي}
+
+نعتمد اصطلاح الإشارة ذي الإشارتين الموجبتين المكانيّتين: \begin{equation}
+\eta_{\mu\nu}
+=
+\operatorname{diag}(-1,1,1,1).
+\label{eq:sr5-metric}
+\end{equation}والاصطلاح البديل، ذو الإشارات المكانية السالبة في الأغلب، صالح بالقدر نفسه، لكن يجب استخدام أحد الاصطلاحين باتساق في كل معادلة. وباستخدام \eqref{eq:sr5-metric}، \begin{equation}
+dx^\mu dx_\mu
+=
+-dt^2+dx^2+dy^2+dz^2
+=
+-d\tau^2.
+\end{equation}ولا يغير اختلاف الإشارة الكلية ثبات الكمية.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_17.png}\caption{متري مينكوفسكي باصطلاح الإشارات المكانية الموجبة، مكتوبًا مصفوفةً قطرية.}\lectureframe{01:00:30}\end{figure}
+
+يخفض المتري مؤشرًا: \begin{equation}
+A_\mu=\eta_{\mu\nu}A^\nu.
+\label{eq:sr5-lower-index}
+\end{equation}وبالنسبة إلى هذا المتري الديكارتي، \begin{equation}
+A^\mu=(A^0,A^1,A^2,A^3),
+\qquad
+A_\mu=(-A^0,A^1,A^2,A^3).
+\label{eq:sr5-upper-lower-components}
+\end{equation}وتطبيق المتري نفسه مرة أخرى يرفع المؤشر، لأن \(\eta^{\mu\rho}\eta_{\rho\nu}=\delta^\mu{}_\nu\).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_18.png}\caption{خفض المؤشر بضرب المصفوفة في \(\eta_{\mu\nu}\).}\lectureframe{01:03:00}\end{figure}
+
+\begin{classroomqa}\audiencequestion{هل يتضمن الضرب المصفوفي العادي فعلًا جمعًا هنا؟}\lecturerresponse{نعم. كل مركبة ناتجة هي حاصل ضرب صف من \(\eta\) في المتجه كاملًا، أي مجموع على مؤشر العمود. يجعل المتري القطري الحساب يبدو بديهيًا، لكن المصفوفة العامة تُظهر الجمع صراحةً. \lecturetimestamp{01:04:56}}\end{classroomqa}
+
+\subsection{اتفاقية جمع أينشتاين والمؤشرات الحرة}
+
+تحذف اتفاقية أينشتاين رمز الجمع كلما تكرر مؤشر مرة واحدة في الأعلى ومرة واحدة في الأسفل: \begin{equation}
+\eta_{\mu\nu}A^\nu
+\equiv
+\sum_{\nu=0}^{3}\eta_{\mu\nu}A^\nu.
+\end{equation}هنا \(\nu\) مؤشر صوري؛ إذ يُجمع عليه ويُزال، ويمكن تغيير اسمه. أما المؤشر \(\mu\) فحر، ويحدد المركبات الأربع للناتج. وينبغي عادةً ألا يظهر مؤشر أكثر من مرتين في حد أحادي.
+
+التسميتان التقليديتان هما \emph{متغاير} للمؤشر العلوي، و\emph{مترافق} للمؤشر السفلي. لكن المحاضرة تفضّل عمدًا التعبير الأبسط: \emph{علوي} و\emph{سفلي}؛ وتشير المصطلحات جميعها إلى قواعد التحول نفسها.
+
+\section{الانكماش ومشتقات كمية قياسية}
+
+\clearpage
+\subsection{الضرب الداخلي لمينكوفسكي}
+
+يعطي انكماش متجه مع صورته ذات المؤشر المخفوض \begin{equation}
+A^\mu A_\mu
+=
+\eta_{\mu\nu}A^\mu A^\nu
+=
+-(A^0)^2+(A^1)^2+(A^2)^2+(A^3)^2.
+\label{eq:sr5-vector-square}
+\end{equation}ولا ينبغي إضافة إشارة سالبة أخرى اعتباطًا؛ فهي موجودة أصلًا في المركبة الزمنية ذات المؤشر المخفوض.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_19.png}\caption{توسيع انكماش \(A^\mu A_\mu\) إلى مركبات زمنية ومكانية.}\lectureframe{01:09:30}\end{figure}
+
+\begin{classroomqa}\audiencequestion{هل ينبغي رسم المتجه ذي المؤشر السفلي على هيئة صف بدلًا من عمود؟}\lecturerresponse{يمكن تمثيله صفًا في ترميز المصفوفات الأولي، لكن ترميز المؤشرات لا يفرض هذا الاختيار. وما يميزه هو كيفية تحوله وكيفية انكماشه مع متجه ذي مؤشر علوي. \lecturetimestamp{01:10:26}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل تشير المؤشرات اليونانية دائمًا إلى المركبات الأربع كلها؟}\lecturerresponse{نعم، في هذا الترميز. فالمؤشرات اليونانية مثل \(\mu,\nu\) تمتد على الزمكان، بينما تمتد المؤشرات اللاتينية مثل \(i,j\) عادةً على المركبات المكانية الثلاث وحدها. \lecturetimestamp{01:12:23}}\end{classroomqa}
+
+ينطبق البناء نفسه على متجهين رباعيين مختلفين: \begin{equation}
+A^\mu B_\mu
+\end{equation}وهو كمية قياسية. ويمكن البرهنة على ذلك سريعًا باستخدام متطابقة الاستقطاب. وبما أن كليهما، \((A+B)^2\) و\((A-B)^2\)، كمية قياسية، فإن \begin{equation}
+(A+B)^2-(A-B)^2=4A^\mu B_\mu
+\end{equation} كمية قياسية أيضًا. وهذا هو نظير الضرب القياسي المعتاد في فضاء مينكوفسكي.
+
+\begin{classroomqa}\audiencequestion{هل يشبه \(A^\mu B_\mu\) الضرب القياسي المعتاد؟}\lecturerresponse{نعم تمامًا، إلا أن متري مينكوفسكي يحدد الإشارة النسبية بين المركبات الزمنية والمكانية. \lecturetimestamp{01:15:44}}\end{classroomqa}
+
+\subsection{التدرج متجه مرافق}
+
+ليكن \(\phi(x)\) حقلًا قياسيًا، وليرمز \(x\) الآن إلى إحداثيات الزمكان الأربع كلها. بين حدثين متجاورين، \begin{equation}
+d\phi
+=
+\frac{\partial\phi}{\partial x^\mu}dx^\mu
+=
+\partial_\mu\phi\,dx^\mu.
+\label{eq:sr5-dphi}
+\end{equation}الطرف الأيسر كمية قياسية، و\(dx^\mu\) متجه رباعي. ولذلك يجب أن يتحول المعامل \begin{equation}
+\partial_\mu\phi
+=
+\left(
+\partial_t\phi,
+\partial_x\phi,
+\partial_y\phi,
+\partial_z\phi
+\right)
+\label{eq:sr5-gradient-lower}
+\end{equation} بوصفه متجهًا مرافقًا. ورفع مؤشره يعطي \begin{equation}
+\partial^\mu\phi
+=
+\left(
+-\partial_t\phi,
+\partial_x\phi,
+\partial_y\phi,
+\partial_z\phi
+\right).
+\label{eq:sr5-gradient-upper}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_20.png}\caption{التفاضل \(d\phi=\partial_\mu\phi\,dx^\mu\)، ومنه تتبع صفة الترافق لتدرج الحقل القياسي.}\lectureframe{01:20:00}\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل يصبح المؤشر العلوي في \(x^\mu\) مؤشرًا سفليًا عندما يظهر في مقام \(\partial/\partial x^\mu\)؟}
+\lecturerresponse{نعم. يتحول تفاضل الإحداثي \(dx^\mu\) بتحويل تغايري معاكس، ولذلك يتحول مؤثر الاشتقاق المزدوج له \(\partial_\mu=\partial/\partial x^\mu\) بتحويل تغايري. وهذا ما يجعل \(d\phi=\partial_\mu\phi\,dx^\mu\) كمية قياسية. \lecturetimestamp{01:20:00}}
+\end{classroomqa}
+
+\subsection{كثافة قياسية ثابتة للحقل}
+
+نُجري انكماشًا لمتجهي الاشتقاق: \begin{align}
+\partial_\mu\phi\,\partial^\mu\phi
+&=
+-(\partial_t\phi)^2
++(\partial_x\phi)^2
++(\partial_y\phi)^2
++(\partial_z\phi)^2.
+\end{align}وبذلك يمكن كتابة كثافة الحقل القياسي الحر بإيجاز على الصورة \begin{equation}
+\boxed{
+\mathcal L_0
+=
+-\frac12
+\partial_\mu\phi\,\partial^\mu\phi
+}.
+\label{eq:sr5-compact-density}
+\end{equation}وهذه مطابقة لكثافة المركبات في \eqref{eq:sr5-free-field-action}.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_21.png}\caption{كثافة الحركة للحقل القياسي مختزلة في تعبير واحد منكمش.}\lectureframe{01:25:10}\end{figure}
+
+\begin{classroomqa}\audiencequestion{هل التعبير المنكمش الذي يتضمن المشتقات الأولى هو مؤثر لابلاس؟}\lecturerresponse{لا. يتضمن مؤثر لابلاس مشتقات مكانية من الرتبة الثانية. أما هذا التعبير فهو كثافة لاگرانجية مبنية من جداءات المشتقات الأولى. \lecturetimestamp{01:24:38}}\end{classroomqa}
+
+قيمة الكثافة القياسية عند حدث فيزيائي لا تعتمد على الإطار. ومحدد تحويل لورنتز الصحيح يساوي واحدًا في القيمة المطلقة، ولذلك فإن عنصر القياس \(d^4x\) ثابت. ونتيجة لذلك، \begin{equation}
+S=\int d^4x\,\mathcal L
+\end{equation}ثابتة أيضًا. ويعطي الفعل المستقل عن الإطار معادلات أويلر--لاغرانج بالصورة نفسها في كل إطار عطالي.
+
+\section{الحد الغاليلي}
+
+\begin{classroomqa}\audiencequestion{هل كان مطلوبًا من اللاگرانجيانية النيوتونية أيضًا أن تحترم مبدأ النسبية؟}\lecturerresponse{نعم، وإن لم يُشدد على ذلك من قبل. فمعادلات نيوتن ثابتة تحت تحويلات غاليليو، وهي حدّ \(c\to\infty\) لتحويلات لورنتز. وما يزول في ذلك الحد هو نسبية التزامن. \lecturetimestamp{01:27:16}}\end{classroomqa}
+
+لرؤية ذلك الحد، نعيد \(c\) إلى تحويل دفعي على طول \(x\): \begin{equation}
+x'
+=
+\frac{x-vt}{\sqrt{1-v^2/c^2}},
+\qquad
+t'
+=
+\frac{t-vx/c^2}{\sqrt{1-v^2/c^2}}.
+\label{eq:sr5-lorentz-c}
+\end{equation}ويعطي أخذ الحد \(c\to\infty\) \begin{equation}
+\boxed{
+x'=x-vt,
+\qquad
+t'=t
+}.
+\label{eq:sr5-galilean}
+\end{equation}هذه هي تحويلات غاليليو. وتحتفظ الميكانيكا النيوتونية بمبدأ النسبية القائل إن للقوانين الصورة نفسها في جميع الأطر العطالية، لكنها تفترض أيضًا زمنًا مطلقًا يشترك فيه جميع الراصدين.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_22.png}\caption{دفعة لورنتز قبل أخذ الحد \(c\to\infty\)، فتتبقى قاعدتا غاليليو \(x'=x-vt\) و\(t'=t\).}\lectureframe{01:29:40}\end{figure}
+
+\begin{classroomqa}\audiencequestion{هل تختلف طريقة تحول المتجهات ذات المؤشرات العليا والسفلى بمجرد تغير الإشارة؟}\lecturerresponse{بالنسبة إلى المتري الديكارتي الثابت المستخدم هنا، لا يتغير عند خفض مؤشر متجه معلوم سوى إشارة مركبته الزمنية. ومع ذلك، فقانونا تحولهما وفق لورنتز قانونان ثنائيان، وليسا مجرد اصطلاح اعتباطي للإشارة؛ إذ يحوّل المتري أحدهما إلى الآخر. \lecturetimestamp{01:31:19}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل كل دالة تبدو عادية في الإحداثيات كمية قياسية؟}\lecturerresponse{لا. لا يكفي أن تكون عددًا واحدًا عند كل نقطة إحداثية؛ بل يجب أن يمثّل العدد القيمة الفيزيائية نفسها عند الحدث نفسه في كل إطار. وكثافة الطاقة مثال مضاد: فتغيير دفعة صندوق يغير كلًا من الطاقة المقيسة والحجم المقيس، ولذلك لا ينسب الراصدون الكثافة نفسها إلى الصندوق. \lecturetimestamp{01:33:23}}\end{classroomqa}
+
+يوفر أحد مركبات السرعة الرباعية مثالًا آخر. فالسرعة الرباعية كاملةً متجه، لكن مركبتها الزمنية تتغير تحت الدفعة، وليست بحد ذاتها كمية قياسية.
+
+\section{حقل كلاين--غوردون}
+
+\subsection{نظير المهتز التوافقي في نظرية الحقول}
+
+نعود إلى الكثافة القياسية ونضيف أبسط كمون تربيعي: \begin{equation}
+\boxed{
+\mathcal L
+=
+\frac12
+\left[
+(\partial_t\phi)^2
+-|\boldsymbol{\nabla}\phi|^2
+-\mu^2\phi^2
+\right]
+}.
+\label{eq:sr5-kg-density}
+\end{equation}وهذا هو نظير \begin{equation}
+L_{\mathrm{osc}}
+=
+\frac12\dot q^2-\frac12\mu^2q^2.
+\end{equation} في نظرية الحقول. تتصرف كل نقطة مكانية محليًا كأنها مهتز، بينما يربط حد التدرج بين النقاط المتجاورة.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_23.png}\caption{كثافة الحقل القياسي التربيعية ونموذجها الأولي، المهتز التوافقي.}\lectureframe{01:38:20}\end{figure}
+
+معادلة أويلر--لاغرانج للحقل هي \begin{equation}
+\partial_\mu
+\left[
+\frac{\partial\mathcal L}
+{\partial(\partial_\mu\phi)}
+\right]
+-
+\frac{\partial\mathcal L}{\partial\phi}
+=0.
+\label{eq:sr5-field-el}
+\end{equation}وتطبيقها على \eqref{eq:sr5-kg-density} يعطي \begin{equation}
+\boxed{
+\partial_t^2\phi-\nabla^2\phi+\mu^2\phi=0
+}.
+\label{eq:sr5-kg}
+\end{equation}وهذه هي معادلة كلاين--غوردون. وباستخدام اصطلاح الإشارات ذي الإشارات المكانية الموجبة و\(\Box=\partial_\mu\partial^\mu=-\partial_t^2+\nabla^2\)، تصبح المعادلة نفسها \((\Box-\mu^2)\phi=0\).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_24.png}\caption{معادلة كلاين--غوردون مكتملةً أسفل الكثافة التي اشتُقت منها.}\lectureframe{01:40:00}\end{figure}
+
+دُرست هذه المعادلة أول مرة تاريخيًا بوصفها معادلة موجية نسبية لجسيم مفرد. وواجه هذا التفسير صعوبات، ولا سيما في ما يتعلق بكثافة احتمال موجبة. أما موضعها الحديث الملائم فهو نظرية الحقول النسبية، حيث تحكم الحقول القياسية الحرة والحد الحر للحقول القياسية المتفاعلة.
+
+\subsection{أنماط الموجة المستوية}
+
+بما أن \eqref{eq:sr5-kg} خطية وذات معاملات ثابتة، فلنبحث عن موجة مستوية \begin{equation}
+\phi(x)
+=
+\exp\!\left[
+-i\omega t+i\mathbf{k}\cdot\mathbf{x}
+\right].
+\label{eq:sr5-plane-wave}
+\end{equation}مع \begin{equation}
+k_\mu=(-\omega,k_x,k_y,k_z),
+\end{equation}، يكون الأسّ \(ik_\mu x^\mu\).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_25.png}\caption{افتراض الموجة المستوية مكتوبًا بالمركبات وبالصيغة \(e^{ik_\mu x^\mu}\).}\lectureframe{01:44:00}\end{figure}
+
+يعطي الاشتقاق \begin{equation}
+\partial_t^2\phi=-\omega^2\phi,
+\qquad
+\nabla^2\phi=-|\mathbf{k}|^2\phi.
+\end{equation}وبالتعويض في \eqref{eq:sr5-kg} نحصل على \begin{equation}
+\left(
+-\omega^2+|\mathbf{k}|^2+\mu^2
+\right)\phi=0.
+\end{equation}ولذلك يتطلب النمط غير الصفري أن يتحقق \begin{equation}
+\boxed{
+\omega^2=|\mathbf{k}|^2+\mu^2
+},
+\qquad
+\omega=\pm\sqrt{|\mathbf{k}|^2+\mu^2}.
+\label{eq:sr5-dispersion}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_26.png}\caption{التعويض بموجة مستوية وعلاقة التشتت النسبية الناتجة.}\lectureframe{01:47:00}\end{figure}
+
+في الوحدات الطبيعية، يؤدي \(\mu\) دور الكتلة. ولإعادة الثوابت إلى الصيغة الخاصة بإثارة كمومية، \begin{equation}
+E=\hbar\omega,
+\qquad
+\mathbf{p}=\hbar\mathbf{k},
+\qquad
+\mu=\frac{mc}{\hbar},
+\end{equation}تحوّل العلاقة \eqref{eq:sr5-dispersion} إلى \begin{equation}
+E^2=p^2c^2+m^2c^4.
+\end{equation}وينتمي فرعا التردد الموجب والسالب كلاهما إلى فضاء الحلول الكلاسيكية. والحلول العامة تراكبات لهذه الأنماط.
+
+\begin{classroomqa}\audiencequestion{من أين جاءت معادلة كلاين--غوردون؟}\lecturerresponse{تنتج مباشرةً من الكثافة التربيعية القياسية وفق لورنتز، باستخدام معادلة أويلر--لاغرانج للحقل. واختير هذا المثال لأن هذه الكثافة التربيعية البسيطة تنتج معادلة حقل خطية. \lecturetimestamp{01:47:59}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{ما الذي يوجد في الطبيعة ويخضع لمعادلة كلاين--غوردون؟}\lecturerresponse{الحقل القياسي الكلاسيكي الحر. وتقلبات حقل هيغز قياسية، وتختزل إلى صيغة كلاين--غوردون في التقريب الحر، مع أن حقل هيغز الفعلي يتضمن أيضًا تفاعلات واقترانات معيارية. \lecturetimestamp{01:50:41}}\end{classroomqa}
+
+\section{خلفية قياسية تُحدث انزياحًا في الكتلة}
+
+يعود فعل الجسيم الآن إلى الواجهة: \begin{equation}
+S_{\mathrm p}
+=
+-\int d\tau\,
+\bigl[m+g\phi(x)\bigr].
+\label{eq:sr5-final-particle-action}
+\end{equation}إذا كان لـ \(\phi\) قيمة خلفية ثابتة \(\phi_0\)، يتحرك الجسيم كما لو أن كتلته هي \begin{equation}
+\boxed{
+m_{\mathrm{eff}}=m+g\phi_0
+}.
+\label{eq:sr5-effective-mass}
+\end{equation}وإذا انعدم الحد العاري \(m\)، أمكن للخلفية القياسية أن توفر كامل المعامل المضروب في الزمن الخاص.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_27.png}\caption{فعل الجسيم المعتمد على الحقل أعلاه، ومعادلة أويلر--لاغرانج الموجزة للحقل أدناه، في جمعٍ بين جانبي المحاضرة.}\lectureframe{01:51:30}\end{figure}
+
+هذا نموذج مبسّط عمدًا لتوليد كتلة هيغز. في النموذج القياسي، تنشأ كتل الفرميونات من اقترانات يوكاوا مع القيمة المتوقعة لفراغ هيغز، على نحو تخطيطي \(m_f\propto y_f v\)، في حين تنشأ كتل \(W\) و\(Z\) من الحد الحركي لهيغز المتغاير قياسيًا. يلتقط اقتران خط العالم في هذا النموذج المبسّط الفكرة الأساسية--وهي أن خلفية قياسية غير منعدمة تغيّر الكتلة القصورية--من دون أن يعيد إنتاج النظرية الكهروضعيفة كاملة. وتظل علاقة التأثير المتبادل التي أثبتناها سابقًا قائمة: فعند تغيير التفاعل نفسه بالنسبة إلى الحقل، يصبح الجسيم مصدرًا له. يؤثر الحقل في الجسيمات، وتؤثر الجسيمات بدورها في الحقل.
+
+\subsection{لماذا تفيد الأسس المركبة}
+
+ليس من الضروري أن يكون الحقل مركبًا من الناحية الفيزيائية. تعطينا صيغة أويلر
+\begin{equation}
+e^{i(\omega t-\mathbf{k}\cdot\mathbf{x})}
+=
+\cos(\omega t-\mathbf{k}\cdot\mathbf{x})
++i\sin(\omega t-\mathbf{k}\cdot\mathbf{x}).
+\end{equation}
+وبما أن المعادلة حقيقية وخطية، فإن الجزأين الحقيقي والتخيلي حلّان حقيقيان كلٌّ على حدة. وهما موجتان بينهما إزاحة مقدارها ربع دورة، وأي تركيب خطي حقيقي منهما هو أيضًا حل.
+
+\begin{classroomqa}
+\audiencequestion{عند أخذ الجزء الحقيقي، هل يضاف الجزء التخيلي بطريقة ما ليصبح صفرًا؟}
+\lecturerresponse{لا. فالأس المركب يجمع حلّين حقيقيين مستقلين، هما جيب التمام والجيب. ويمكن الاحتفاظ بأيٍّ من الجزأين، أو تكوين تراكيب حقيقية منهما. ونستخدم الأس لأن الاشتقاق يتحول عندئذ إلى ضرب. \lecturetimestamp{01:53:29}}
+\end{classroomqa}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_28.png}
+\caption{موجة مستوية مركبة مفككة إلى موجتي جيب التمام والجيب، مرسومتين كموجتين حقيقيتين بينهما فرق في الطور.}
+\lectureframe{01:56:00}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل اكتساب المجال الكهرومغناطيسي كتلة في الموصل الفائق هو الظاهرة نفسها؟}
+\lecturerresponse{إنها ظاهرة وثيقة الصلة: ففي الموصل الفائق، يمنح المكثّف المجال الكهرومغناطيسي كتلة فعالة في الوسط، ما يؤدي إلى تأثير مايسنر. ويتطلب الشرح الكامل تناول المجال الكهرومغناطيسي، ولذلك نؤجله. \lecturetimestamp{01:56:14}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يمكن تصور آلية هيغز على أنها جسيم هيغز يطير عبر الفضاء ويوزع الكتلة؟}
+\lecturerresponse{لا. فالكمية المعنية هي القيمة الخلفية لحقل هيغز، وليست تدفقًا من جسيمات هيغز المفردة. في الفعل المبسّط، تغيّر الخلفية ببساطة المعامل الذي يؤدي دور كتلة الجسيم. \lecturetimestamp{01:57:31}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يمكن لاقترانات مختلفة بالخلفية القياسية نفسها أن تنتج كتلًا مختلفة؟}
+\lecturerresponse{نعم. فمقدار التغيّر يتناسب مع الاقتران \(g\). وفي النموذج القياسي، تفسر اختلافات اقترانات يوكاوا تحديدًا اكتساب فرميونات مختلفة كتلًا مختلفة من خلفية هيغز نفسها. \lecturetimestamp{01:58:04}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل \(\phi\) نفسه حد الكتلة؟}
+\lecturerresponse{في هذا النموذج المبسّط، يؤدي \(g\phi_0\) من جميع النواحي الميكانيكية دور مساهمة في معامل الكتلة. وينبغي أخذ الاقتران والقيمة الخلفية معًا في الحسبان. \lecturetimestamp{01:58:42}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{إذا انعدمت خلفية هيغز، فهل ستصبح جميع الجسيمات عديمة الكتلة؟}
+\lecturerresponse{لا. ستفقد الإلكترونات والكواركات وبوزونات القياس الضعيفة مساهماتها المعتادة في الكتلة الكهروضعيفة، أما تفاصيل النيوترينوات فتعتمد على الآلية التي تمنحها الكتلة. وليس من الضروري أن يصبح القطاع القياسي نفسه عديم الكتلة لمجرد انعدام قيمته الخلفية. وتنشأ معظم كتلة البروتون والنيوترون، بدلًا من ذلك، من الارتباط والحصر في الديناميكا اللونية الكمومية، لذا لا يولّدها حقل هيغز مباشرة. \lecturetimestamp{01:58:51}}
+\end{classroomqa}
+
+ومع ذلك، فإن الأثر في الذرات جسيم. يتناسب مقياس بور وفقًا للعلاقة
+\begin{equation}
+a_0\sim\frac{1}{\alpha m_e}
+\end{equation}
+في الوحدات الطبيعية. ويؤدي اقتراب كتلة الإلكترون من الصفر إلى تباعد مقياس الطول الذري المعتاد؛ فتتوقف الذرات المعتادة المتمركزة عن الوجود. أما البروتون والنيوترون، فيتأثران بدرجة أقل بكثير، لأن معظم كتلتيهما طاقة ديناميكية من الديناميكا اللونية الكمومية.
+
+تنتظم الأجزاء الآن في حجة متصلة. تتحكم هندسة لورنتز في الأطوال الموجية المرصودة. ويجعل حدّ مختلط واحد في فعل واحد نظامين ديناميكيين يؤثر كل منهما في الآخر. ويصبح الحقل القياسي جهدًا للجسيم، وحقلًا يكون ذلك الجسيم مصدرًا له. وتجعل المتريّة وترميز المؤشرات تناظر لورنتز واضحًا، كما أن أبسط كثافة لاغرانجية تربيعية ثابتة تنتج موجات كلاين--غوردون. وأخيرًا، تحوّل خلفية قياسية ثابتة الاقتران نفسه إلى تغيّر في الكتلة. والمنهج المتبع في كل ذلك هو ما سنواصل استخدامه: نبني فعلًا ثابتًا، ونغيّر بالنسبة إلى كل كيان ديناميكي، ونستخلص الفيزياء المتبادلة من المعادلات الناتجة.

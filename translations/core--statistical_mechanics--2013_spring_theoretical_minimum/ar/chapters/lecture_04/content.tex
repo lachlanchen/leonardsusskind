@@ -1,0 +1,592 @@
+\chapter{أوزان بولتزمان ودوال التقسيم والغاز المثالي}
+
+\lectureoverview{نشتق توزيع الاحتمالات عند الاتزان بتعظيم الإنتروبيا مع تثبيت التطبيع ومتوسط الطاقة. ثم تتيح دالة التقسيم إيجاد متوسط الطاقة والإنتروبيا ودرجة الحرارة بالتفاضل. ويقدّم الغاز المثالي أول مثال كامل، تتبعه إضافة مجال الجاذبية ولمحة عن تقلبات الطاقة.}
+
+\section{مسألة الإنتروبيا المقيّدة}
+
+لنبدأ بمجموعة كبيرة من \(\mathcal N\) نسخ متطابقة من النظام الجزئي نفسه، تتفاعل فيما بينها تفاعلًا ضعيفًا جدًا. إذا شغلت \(n_i\) نسخة الحالة ذات الرقم \(i\)، فعندئذٍ
+\begin{equation}
+ p_i=\frac{n_i}{\mathcal N},
+ \qquad
+ \sum_i p_i=1.
+ \label{eq:sm4-occupation-probability}
+\end{equation}
+يعطينا العد متعدد الحدود في المحاضرة السابقة الإنتروبيا لكل نسخة،
+\begin{equation}
+ S[p]=-\sum_i p_i\log p_i.
+ \label{eq:sm4-entropy}
+\end{equation}
+ومن المفيد النظر إلى هذه بوصفها دالة عادية في جميع المتغيرات \(p_1,p_2,\ldots\). وصيغتها الجمعية البسيطة هي ما يجعل الحساب ممكنًا.
+
+للمجموعة الكلية من النسخ طاقة كلية ثابتة مقدارها \(\mathcal N E\)، حيث إن \(E\) هو متوسط الطاقة لكل نسخة. ومن ثم يكون القيد الثاني
+\begin{equation}
+ \sum_i p_iE_i=E.
+ \label{eq:sm4-energy-constraint}
+\end{equation}
+تنتمي المستويات \(E_i\) إلى النظام الجزئي؛ أما العدد \(E\) في الطرف الأيمن فهو متوسطها المرجح بالاحتمالات. ويؤدي تعظيم \eqref{eq:sm4-entropy} مع الخضوع للقيدين
+\eqref{eq:sm4-occupation-probability} و
+\eqref{eq:sm4-energy-constraint} إلى اختيار نسب الإشغال الأرجح بفارق كبير.
+
+للتيسير، نقلل \(-S=\sum_i p_i\log p_i\). ونُدخل مُضاعِف لاغرانج لكل قيد:
+\begin{equation}
+ \begin{aligned}
+ \Phi[p;\alpha,\beta]
+ &=\sum_i p_i\log p_i\\
+ &\quad+\alpha\left(\sum_i p_i-1\right)\\
+ &\quad+\beta\left(\sum_i p_iE_i-E\right).
+ \end{aligned}
+ \label{eq:sm4-augmented-functional}
+\end{equation}
+إن الرمزين \(\alpha\) و\(\beta\) لا يمثلان بعدُ افتراضين فيزيائيين. ففي هذه المرحلة، هما مجرد عددين يلزمان لفرض القيدين.
+
+\begin{classroomqa}
+\audiencequestion{هل الدالة الممدَّدة دالة أيضًا في \(\alpha\) و\(\beta\)؟}
+\lecturerresponse{نعم. فالتغاير بالنسبة إلى \(\alpha\) و\(\beta\) يعيد القيدين. لكننا في الحساب الآني نثبّت هذين المضاعفين ونغيّر الاحتمالات \(p_i\). وتُحدَّد قيمتاهما بعد ذلك من التطبيع ومتوسط الطاقة المفروض.
+\lecturetimestamp{00:09:32--00:09:49}}
+\end{classroomqa}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{lecture_04_figure_02.png}
+\caption{دالية الإنتروبيا الممدَّدة بعد حذف الحدود الثابتة عند تغيير الاحتمالات.}
+\lectureframe{00:10:56}
+\end{figure}
+
+عند التفاضل بالنسبة إلى احتمال، لا تسهم الحدان \(-\alpha\) و\(-\beta E\) بشيء. وهذه هي الدالية المختصرة الظاهرة على اللوح. يظل هذان الحدّان جزءًا من \eqref{eq:sm4-augmented-functional}؛ لكنهما لا يؤثران في هذا الاشتقاق بعينه.
+
+\section{توزيع بولتزمان}
+
+اختر أي احتمال واحد. تختار المحاضرة \(p_7\)، جزئيًا لأن \(1\) يبدو مميزًا أكثر من اللازم، ولأن \(7\) عدد محظوظ. ولا يعتمد شيء على هذا الاختيار. والحساب التفاضلي الوحيد المطلوب هو
+\begin{equation}
+ \frac{d}{dp_i}\bigl(p_i\log p_i\bigr)=\log p_i+1.
+\end{equation}
+إذًا
+\begin{equation}
+ \frac{\partial\Phi}{\partial p_i}
+ =\log p_i+1+\alpha+\beta E_i=0.
+ \label{eq:sm4-stationarity}
+\end{equation}
+وبحل المعادلة لإيجاد \(p_i\)، نحصل على
+\begin{align}
+ \log p_i&=-(1+\alpha)-\beta E_i,\\
+ p_i&=e^{-(1+\alpha)}e^{-\beta E_i}.
+\end{align}
+العامل الأول مستقل عن دليل الحالة. ولنرمز إليه بـ\(1/Z\):
+\begin{equation}
+ p_i=\frac{e^{-\beta E_i}}{Z}.
+ \label{eq:sm4-boltzmann-weight}
+\end{equation}
+
+هذه أول نتيجة مدهشة تظهر فجأة. فقد أفضى اشتقاق مقيّد روتيني إلى قانون أُسّي. وتحقق الاحتمالات النسبية العلاقة
+\begin{equation}
+ \frac{p_i}{p_j}=e^{-\beta(E_i-E_j)}.
+ \label{eq:sm4-relative-weight}
+\end{equation}
+يتحكم المضاعف \(\beta\) في سرعة تناقص الاحتمال مع الطاقة. فالقيمة الموجبة الكبيرة لـ\(\beta\) تركز التوزيع قرب المستويات الأدنى؛ أما القيمة الموجبة الصغيرة لـ\(\beta\) فتوزع وزنًا ملحوظًا على مستويات أعلى في الطيف. ونرى بالفعل أن تغيير \(\beta\) يغيّر متوسط الطاقة، وإن كان لا يزال علينا إثبات مطابقته لمقلوب درجة الحرارة.
+
+\section{التطبيع ودالة التقسيم}
+
+يحدد التطبيع العامل المستقل عن الحالة:
+\begin{equation}
+ 1=\sum_i p_i
+ =\frac{1}{Z}\sum_i e^{-\beta E_i},
+\end{equation}
+ومن ثم
+\begin{equation}
+ Z(\beta)=\sum_i e^{-\beta E_i}.
+ \label{eq:sm4-partition-function}
+\end{equation}
+هذه هي دالة التقسيم القانونية. وقد ظهرت أولًا بوصفها ثابت تطبيع، لكن هذا الوصف يقلل كثيرًا من شأن دورها. فما إن تُعرف \(Z(\beta)\) حتى يمكن استنتاج الكميات الترموديناميكية من مشتقاتها.
+
+مستويات الطاقة في \eqref{eq:sm4-partition-function} معطاة مسبقًا. فهي تنتج من ميكانيكا النظام، إلى جانب الشروط الخارجية الثابتة: حجم الصندوق وشكله، والحقول المغناطيسية أو الكهربائية، وأي معاملات تحكم أخرى. ويؤدي تغيير معامل تحكم إلى تغيير الطيف، ومن ثم إلى تغيير \(Z\). أما في الحساب الحالي، فهذه المعاملات، وبالتالي المجموعة \(\{E_i\}\)، ثابتة.
+
+\begin{classroomqa}
+\audiencequestion{ما الذي تمثله محاور الرسم الأُسّي تحديدًا؟ وهل الإحداثي الرأسي هو احتمال معيّن من \(p_i\)؟}
+\lecturerresponse{يمثل الارتفاع المرسوم الاحتمال المسند إلى مستوى، بينما يمكن قراءة الترتيب الأفقي إما بوصفه دليل الحالة \(i\)، أو، على نحو أكثر دلالة فيزيائيًا، بوصفه الطاقة \(E_i\). لكل حالة طاقة ثابتة. تجعل القيمة الكبيرة لـ\(\beta\) الاحتمال يتناقص بشدة مع تلك الطاقة؛ أما عندما تكون \(\beta=0\)، فتكون الأوزان شبه متساوية على امتداد المستويات المتاحة.
+\lecturetimestamp{00:19:39--00:20:09}}
+\end{classroomqa}
+
+\section{متوسط الطاقة الكامن في دالة التقسيم}
+
+يحدد القيد الثاني \(\beta\):
+\begin{equation}
+ E=\sum_i p_iE_i
+ =\frac{1}{Z}\sum_i E_i e^{-\beta E_i}.
+ \label{eq:sm4-mean-energy}
+\end{equation}
+وبدلًا من حساب هذا المجموع المرجح من جديد، نشتق \eqref{eq:sm4-partition-function}:
+\begin{equation}
+ \frac{dZ}{d\beta}
+ =-\sum_i E_i e^{-\beta E_i}.
+\end{equation}
+وبالمقارنة مع \eqref{eq:sm4-mean-energy} نجد
+\begin{equation}
+ E(\beta)
+ =-\frac{1}{Z}\frac{dZ}{d\beta}
+ =-\frac{d\log Z}{d\beta}.
+ \label{eq:sm4-energy-logz}
+\end{equation}
+واللوغاريتم طبيعي لأن مشتقته تعطي العامل \(1/Z\).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\textwidth]{lecture_04_figure_03.png}
+\caption{يظهر التطبيع وقيد متوسط الطاقة ومشتقة دالة التقسيم معًا على اللوح.}
+\lectureframe{00:26:24}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل معادلة اللوح السفلي معادلة جديدة لإيجاد \(Z\)، أم إنها مستنتجة من التعريف أعلاها؟}
+\lecturerresponse{إنها مستنتجة باشتقاق التعريف \(Z=\sum_i e^{-\beta E_i}\). وتُنزِل المشتقة العامل \(-E_i\). ثم إن قسمة الناتج على \(Z\) تعيد المجموع المرجح الذي يعرّف متوسط الطاقة.
+\lecturetimestamp{00:25:58--00:26:37}}
+\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل تجعل العلاقة \(dZ/d\beta=-E Z\) الدالة \(Z\) دالةً ذاتيةً للاشتقاق؟}\lecturerresponse{ليس بالمعنى المعتاد. فمعادلة القيم الذاتية تقتضي وجود ثابت يضرب \(Z\)، في حين أن العلاقة هنا هي \(E=E(\beta)\). وتبين المعادلة متوسط الطاقة بدلالة \(\beta\)؛ وليست مسألة ذات قيمة ذاتية ثابتة.
+\lecturetimestamp{00:28:49--00:29:43}}\end{classroomqa}
+
+إن بساطة \eqref{eq:sm4-energy-logz} خادعة. فقد يكون الطيف معقدًا، وقد يصعب حساب \(Z\)، لكن ما إن نجد هذه الدالة الواحدة حتى نحصل على متوسط الطاقة باشتقاق واحد. ويتكرر هذا النمط في الميكانيكا الإحصائية: فالعمليات الأولية، إذا طُبقت بالترتيب المناسب، تفضي إلى نتائج يصعب تخمينها مباشرة.
+
+\begin{classroomqa}
+\audiencequestion{هل \(E\) هي الطاقة الكلية لجميع النسخ أم متوسط الطاقة لكل صندوق؟}
+\lecturerresponse{إنها متوسط طاقة صندوق واحد. أما الطاقة الكلية لمجموعة النسخ فهي \(\mathcal N E\). وفيما بعد، عندما نختار النظام ليكون صندوقًا كاملًا يحتوي على \(N\) من جسيمات الغاز، فسيشير \(E\) إلى طاقة عينة الغاز بكاملها.
+\lecturetimestamp{00:30:55--00:31:10}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يمكننا أخذ لوغاريتم \(\sum_i e^{-\beta E_i}\) حدًا حدًا؟}
+\lecturerresponse{لا. يحوّل اللوغاريتم حاصل الضرب إلى مجموع، لكنه لا يحوّل المجموع إلى مجموع لوغاريتمات:
+\[
+ \log\!\left(\sum_i e^{-\beta E_i}\right)
+ \ne \sum_i\log\!\left(e^{-\beta E_i}\right).
+\]
+يصبح هذا التمييز مفيدًا لاحقًا، عندما تجعل الأنظمة الجزئية المستقلة دوال تقسيمها تتضارب.
+\lecturetimestamp{00:31:10--00:31:58}}
+\end{classroomqa}
+
+\section{ما الثابت وما الذي يمكن تغييره؟}
+
+تضم الصيغ نفسها مستويات عدة من المتغيرات، ويفصل النقاش في الصف بينها عمدًا.
+
+\begin{itemize}
+ \item الاحتمالات \(p_i\) هي المجاهيل الأصلية.
+ \item المستويات \(E_i\) ثابتة بعد تحديد النظام ومعاملات التحكم فيه.
+ \item يُدمج المضاعف \(\alpha\) في عامل التطبيع \(Z=e^{1+\alpha}\).
+ \item عند فرض متوسط طاقة \(E\)، يحدد القيد عددًا واحدًا \(\beta\). لكن عند مقارنة عائلة من حالات الاتزان، يمكن استخدام \(E=E(\beta)\) أو \(\beta=\beta(E)\).
+\end{itemize}
+
+\begin{classroomqa}
+\audiencequestion{إذا كان المضاعفان عددين، فلماذا تُعامل \(\beta\) و\(E\) الآن بوصفهما متغيرين؟}
+\lecturerresponse{في مسألة واحدة ذات قيود، هما بالفعل عددان. لكن يمكننا مقارنة مسائل اتزان عديدة لها الطيف نفسه ومتوسطات طاقة مفروضة مختلفة. وعلى امتداد هذه العائلة، تتغير \(\beta\) مع \(E\). فتثبيت \(E\) يحدد \(\beta\)؛ وتثبيت \(\beta\) يحدد \(E\). وهاتان قراءتان للعلاقة نفسها.
+\lecturetimestamp{00:31:58--00:33:27}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل اختفى \(\alpha\)؟}
+\lecturerresponse{الذي اختفى هو اسمه فقط. فالتعريف \(e^{-(1+\alpha)}=1/Z\) يدمجه في \(Z\). والإبقاء على كل من \(\alpha\) و\(Z\) يعني احتساب معامل التطبيع نفسه مرتين.
+\lecturetimestamp{00:33:29--00:33:49}}
+\end{classroomqa}
+
+قد لا تكون الطاقة الكمية المحفوظة الوحيدة. فإذا كان الزخم الكلي أو عدد الجسيمات أو الزخم الزاوي أو كمية أخرى خاضعًا لقيد، كان لمتوسطها قيمة متوقعة ومضاعف خاص بها. يغير هذا التوسيع المجموعة الإحصائية، لكنه لا يغير الطريقة.
+
+\begin{classroomqa}
+\audiencequestion{هل يفترض تثبيت متوسط الطاقة وحده أشياء كثيرة عن النظام؟}
+\lecturerresponse{يفترض ذلك أن المسألة الحالية لا تتطلب فرض قيد على أي كمية محفوظة أخرى. فإذا كان الزخم الكلي، مثلًا، ثابتًا أيضًا، نضيف قيدًا آخر ومضاعف لاغرانج آخر. أما الحجم والشكل والحقول الخارجية فهي هنا معاملات تحكم: تبقى ثابتة وتحدد مستويات الطاقة نفسها.
+\lecturetimestamp{00:33:51--00:35:50}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل ينبغي أن يظهر \(\alpha\) حجةً أخرى للطاقة، وهل تعتمد \(Z\) على المستويات \(E_i\)؟}
+\lecturerresponse{\(\alpha\) مشمول بالفعل في \(Z\)، لذا فهو ليس حجة مستقلة. وبالتأكيد تعتمد دالة التقسيم على الطيف الثابت، إضافةً إلى اعتمادها على \(\beta\). إن تغيير معامل تحكم يغيّر \(E_i\)، ومن ثم يغيّر \(Z\)؛ أما أثناء مشتقات \(\beta\) الحالية، فيظل الطيف ثابتًا.
+\lecturetimestamp{00:35:52--00:37:10}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل نغيّر مستويات الطاقة الفردية \(E_i\)، أم متوسط الطاقة \(E\)؟}
+\lecturerresponse{تظل مستويات الطاقة الفردية ثابتة. ويتغير متوسط الطاقة لأن الاحتمالات تتغير. وهكذا تُعرَّف العائلة بوساطة \(E\) أو، بصورة مكافئة، بوساطة \(\beta\)، فيما تُستخدم قائمة المستويات نفسها \(\{E_i\}\) في جميع الحالات.
+\lecturetimestamp{00:37:12--00:39:04}}
+\end{classroomqa}
+
+غالبًا ما يكون قياس درجة الحرارة أسهل بكثير عمليًا من قياس الطاقة الكلية لغاز. يمكننا إدخال مقياس حرارة؛ أما قياس فرق الكتلة النسبي والاستناد إلى \(E=mc^2\) فسيكون صحيحًا، لكنه غير عملي على نحو فادح. ولجعل \(\beta\) قابلة للقياس عمليًا، علينا الآن ربطها بالتعريف الترموديناميكي لدرجة الحرارة.
+
+\section{الإنتروبيا تسبق درجة الحرارة}
+
+تأتي الإنتروبيا منطقيًا أولًا. نعوّض احتمالات بولتزمان في \eqref{eq:sm4-entropy}:
+\begin{equation}
+ \log p_i=-\beta E_i-\log Z.
+\end{equation}
+ثم
+\begin{align}
+ S
+ &=-\sum_i p_i\log p_i\\
+ &=\beta\sum_i p_iE_i+\log Z\sum_i p_i\\
+ &=\beta E+\log Z.
+ \label{eq:sm4-entropy-logz}
+\end{align}
+يعطي مجموع التطبيع العامل الأخير، وهو واحد. وهذه أيضًا أول إشارة إلى طاقة هلمهولتز الحرة، إذ إن \(F_{\mathrm H}=-T\log Z\) لاحقًا بوحدات يكون فيها \(k_B=1\).
+
+\begin{classroomqa}
+\audiencequestion{ماذا حدث للعامل \(1/Z\) في الحد الأول؟}
+\lecturerresponse{إنه داخل بالفعل في \(p_i\). فالمجموع \(\sum_i p_iE_i\) يتضمن الاحتمال الكامل المطبع، وهو، بالتعريف، متوسط الطاقة \(E\).
+\lecturetimestamp{00:43:19--00:43:26}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{ألا ينبغي أن توجد إشارة سالب في \(S=\beta E+\log Z\)؟}
+\lecturerresponse{لا. تبدأ الإنتروبيا بإشارة سالب، بينما يحتوي \(\log p_i=-\beta E_i-\log Z\) على إشارتَي سالب إضافيتين. وتنتج عنهما الحدان الموجبان الظاهران في \eqref{eq:sm4-entropy-logz}.
+\lecturetimestamp{00:45:53--00:46:03}}
+\end{classroomqa}
+
+عُرّفت درجة الحرارة ترموديناميكيًا بالعلاقة
+\begin{equation}
+ dE=T\,dS,
+ \qquad
+ \frac{1}{T}=\frac{dS}{dE},
+ \label{eq:sm4-temperature-definition}
+\end{equation}
+مع تثبيت سائر معاملات التحكم. وتتكدس الحدود سريعًا إذا حاولنا أولًا اشتقاق \eqref{eq:sm4-entropy-logz} مباشرةً بالنسبة إلى \(E\)، لأن \(\beta\) يعتمد هو الآخر على \(E\). والأوضح أخذ التفاضل الكلي:
+\begin{align}
+ dS
+ &=\beta\,dE+E\,d\beta
+   +\frac{d\log Z}{d\beta}\,d\beta\\
+ &=\beta\,dE+E\,d\beta-E\,d\beta\\
+ &=\beta\,dE.
+ \label{eq:sm4-entropy-differential}
+\end{align}
+يستخدم الإلغاء العلاقة \eqref{eq:sm4-energy-logz}. وبمقارنة \eqref{eq:sm4-entropy-differential} مع \eqref{eq:sm4-temperature-definition} نحصل على
+\begin{equation}
+ T=\frac{1}{\beta},
+ \qquad
+ \beta=\frac{1}{T}.
+ \label{eq:sm4-beta-temperature}
+\end{equation}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\textwidth]{lecture_04_figure_04.png}
+\caption{يلغي الحدّان \(d\beta\) أحدهما الآخر، فيتبقى \(dS=\beta\,dE\).}
+\lectureframe{00:50:48}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{ألا يفترض هذا الإلغاء خطأً أن \(\log Z\) مستقل عن الطاقة أو درجة الحرارة؟}
+\lecturerresponse{لا. للطيف الثابت معامل حراري مستقل واحد. يمكننا كتابة \(Z=Z(\beta)\)، ثم نعدّ \(\beta=\beta(E)\) متغيرًا على امتداد عائلة حالات الاتزان. ويحافظ التفاضل الكلي على الاعتماد الكامل لـ\(d\beta\)، والعلاقة \(d\log Z/d\beta=-E\) هي تحديدًا ما يجعل الإلغاء ممكنًا.
+\lecturetimestamp{00:52:04--00:52:44}}
+\end{classroomqa}
+
+تُقاس درجة الحرارة في معظم الحساب بوحدات الطاقة، بحيث يكون \(k_B=1\). وللعودة إلى وحدات المختبر، نكتب
+\begin{equation}
+ \beta=\frac{1}{k_B T_{\mathrm K}},
+ \label{eq:sm4-beta-laboratory}
+\end{equation}
+حيث إن \(T_{\mathrm K}\) درجة حرارة مطلقة بالكلفن. ومن الملائم غالبًا كتابة \(T_{\mathrm e}=k_BT_{\mathrm K}\) ثم استخدام \(\beta=1/T_{\mathrm e}\).
+
+\begin{classroomqa}
+\audiencequestion{عند الحديث عن حجم من الغاز، هل النظام هو جزيء واحد أم المجموعة كلها؟}
+\lecturerresponse{يعتمد ذلك على كيفية تعريف النظام. سيكون النظام هنا صندوق الغاز كله، لذا فإن \(E\) هي طاقة جميع جزيئاته. ويمكن أيضًا اعتبار جزيء واحد نظامًا جزئيًا في غاز مثالي مخفف بما يكفي، لأن الجسيمات لا تتفاعل؛ وستبيّن عملية التحليل إلى عوامل أدناه العلاقة بين الوصفين.
+\lecturetimestamp{00:53:32--00:54:49}}
+\end{classroomqa}
+
+يمكن الآن جمع العلاقات القانونية الأساسية:
+\begin{align}
+ p_i&=\frac{e^{-\beta E_i}}{Z},&
+ Z(\beta)&=\sum_i e^{-\beta E_i},\label{eq:sm4-canonical-pair}\\
+ E&=-\frac{d\log Z}{d\beta},&
+ S&=\beta E+\log Z,&
+ T&=\frac{1}{\beta}.
+ \label{eq:sm4-canonical-identities}
+\end{align}
+
+\section{غاز مثالي كلاسيكي}
+
+لنأخذ \(N\) جسيمات نقطية متطابقة، كتلة كل منها \(m\)، داخل صندوق حجمه \(V\). يكون الغاز مثاليًا عندما يمكن إهمال التفاعلات بين الجسيمات. وقد يكون هذا تقريبًا جيدًا لأن القوى ضعيفة، أو لأن الغاز مخفف بما يكفي لتندر التصادمات القريبة.
+
+تُحدَّد الحالة المجهرية الكلاسيكية بجميع المواضع وكميات الحركة:
+\begin{equation}
+ (\bm q_1,\ldots,\bm q_N;\bm p_1,\ldots,\bm p_N).
+\end{equation}
+هناك \(3N\) إحداثيًا للموضع و\(3N\) إحداثيًا لكمية الحركة، لذا تمثل الحالة نقطة في فضاء أطوار ذي \(6N\) بُعد. وفي غياب التفاعلات، يكون الهاملتوني
+\begin{equation}
+ H(\bm p)=\sum_{a=1}^{N}\frac{\bm p_a^2}{2m}
+ =\sum_{\mu=1}^{3N}\frac{p_\mu^2}{2m}.
+ \label{eq:sm4-ideal-hamiltonian}
+\end{equation}
+
+\begin{classroomqa}
+\audiencequestion{هل لدينا \(3N\) جسيمًا، وهل يؤدي الجمع على جميع مركبات كمية الحركة إلى عدّ الحالات أكثر من مرة؟}
+\lecturerresponse{لدينا \(N\) جسيمًا و\(3N\) مركبة لكمية الحركة. يتضمن \eqref{eq:sm4-ideal-hamiltonian} حدًا تربيعيًا واحدًا لكل مركبة. ثم يدمج تكامل فضاء الأطوار كل مركبة مستقلة مرة واحدة بالضبط، لذا لا يحدث عد مزدوج بسبب هذا الحاصل.
+\lecturetimestamp{01:02:29--01:04:04}}
+\end{classroomqa}
+
+في فضاء الأطوار الكلاسيكي المتصل، يتحول مجموع الحالات إلى
+\begin{equation}
+ Z_N
+ =\frac{1}{N!\,h^{3N}}
+ \int_{V^N}d^{3N}q
+ \int_{\mathbb R^{3N}}d^{3N}p\,
+ e^{-\beta H(\bm p)}.
+ \label{eq:sm4-classical-partition}
+\end{equation}
+تركز المحاضرة على التكاملات وتكتب التعبير نفسه من دون خلية فضاء الأطوار \(h^{3N}\). وإعادتها تجعل \(Z_N\) بلا أبعاد وتسجل الأصل الكمومي لعدّ الحالات الكلاسيكي. وبما أن \(h\) مستقل عن \(\beta\)، فإنه لا يغيّر مشتقة الطاقة المستخدمة أدناه.
+
+تكامل الموضع مباشر. فالهاملتوني مستقل عن الموضع، ويمكن لكل جسيم أن يوجد في أي مكان داخل الصندوق:
+\begin{equation}
+ \int_{V^N}d^{3N}q=V^N.
+\end{equation}
+ويتفكك تكامل كمية الحركة إلى \(3N\) تكاملات غاوسية متطابقة أحادية البعد:
+\begin{equation}
+ Z_N
+ =\frac{V^N}{N!\,h^{3N}}
+ \left[
+  \int_{-\infty}^{\infty}dp\,
+  e^{-\beta p^2/(2m)}
+ \right]^{3N}.
+ \label{eq:sm4-factorized-gas}
+\end{equation}
+
+يحدد العامل \(1/N!\) الحالات التي لا تختلف إلا بتبديل جسيمات متطابقة. وعند حساب متوسط الطاقة مع تثبيت \(N\) و\(V\)، لا يضيف إلى \(\log Z_N\) سوى ثابت مستقل عن \(\beta\)، لذا يختفي عند تطبيق \(-\partial/\partial\beta\). لكنه لا يُهمل في كل المسائل: فمع \(h^{3N}\)، هو أساسي لجعل دالة التقسيم بلا أبعاد، والإنتروبيا ممتدة، والكمون الكيميائي متسقًا.
+
+لنضع الآن
+\begin{equation}
+ x=\sqrt{\frac{\beta}{2m}}\,p,
+ \qquad
+ dp=\sqrt{\frac{2m}{\beta}}\,dx.
+\end{equation}
+فيصبح التكامل الغاوسي
+\begin{align}
+ \int_{-\infty}^{\infty}dp\,e^{-\beta p^2/(2m)}
+ &=
+ \sqrt{\frac{2m}{\beta}}
+ \int_{-\infty}^{\infty}dx\,e^{-x^2}\\
+ &=\sqrt{\frac{2\pi m}{\beta}}.
+ \label{eq:sm4-gaussian}
+\end{align}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\textwidth]{lecture_04_figure_05.png}
+\caption{يُختزل تكامل كمية الحركة إلى التكامل الغاوسي القياسي بإعادة تحجيم واحدة.}
+\lectureframe{01:13:12}
+\end{figure}
+
+بالتعويض في \eqref{eq:sm4-factorized-gas} نحصل على
+\begin{equation}
+ Z_N
+ =\frac{V^N}{N!\,h^{3N}}
+ \left(\frac{2\pi m}{\beta}\right)^{3N/2}.
+ \label{eq:sm4-ideal-partition}
+\end{equation}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.78\textwidth]{lecture_04_figure_06.png}
+\caption{دالة تقسيم الغاز المثالي مكتملة كما تظهر على اللوح. أُعيد إدراج خلية فضاء الأطوار \(h^{3N}\) في \eqref{eq:sm4-ideal-partition}.}
+\lectureframe{01:14:38}
+\end{figure}
+
+من المفيد صياغة النتيجة نفسها باستخدام طول دي برولي الحراري
+\begin{equation}
+ \lambda_T=\frac{h}{\sqrt{2\pi mT}}
+ \qquad (k_B=1).
+\end{equation}
+عندئذٍ
+\begin{equation}
+ Z_N=\frac{1}{N!}\left(\frac{V}{\lambda_T^3}\right)^N.
+ \label{eq:sm4-thermal-wavelength-form}
+\end{equation}
+
+عندما تكون \(N\) كبيرة على المستوى العياني، تعطينا صيغة ستيرلينغ
+\begin{equation}
+ N!\simeq N^Ne^{-N}\sqrt{2\pi N}.
+\end{equation}
+وبالاحتفاظ بالاعتماد الأُسّي الغالب فقط، وتعريف \(\rho=N/V\)، نحصل على
+\begin{equation}
+ \frac{V^N}{N!}
+ \simeq
+ \frac{1}{\sqrt{2\pi N}}
+ \left(\frac{e}{\rho}\right)^N.
+ \label{eq:sm4-density-rewrite}
+\end{equation}
+وهذه إعادة ترتيب الكثافة الأنيقة في المحاضرة. العامل الجذري حد أدنى رتبة في \(\log Z_N\)، لكننا نعرضه هنا بدل إسقاطه من دون تنبيه.
+
+\begin{classroomqa}
+\audiencequestion{إذا كان \(1/N!\) مستقلًا عن \(\beta\)، أفلا يكون بلا أثر إطلاقًا؟}
+\lecturerresponse{لا يؤثر في مشتقة متوسط الطاقة الحالية عند تثبيت \(N\) و\(V\)، لأنه يضيف إلى \(\log Z_N\) ثابتًا مستقلًا عن \(\beta\). لكنه يؤثر في الإنتروبيا المطلقة وفي التغيرات في عدد الجسيمات. وينبغي عدم الخلط بين العبارة المحدودة المتعلقة بالمشتقة والعبارة الأعم المتعلقة بعدّ الحالات.
+\lecturetimestamp{01:27:01--01:27:51}}
+\end{classroomqa}
+
+\section{الطاقة ومبدأ تساوي التقسيم}
+
+يصعب تفاضل الحواصل؛ أما اللوغاريتمات فتحولها إلى مجاميع. ومن \eqref{eq:sm4-ideal-partition} نحصل على
+\begin{equation}
+ \log Z_N
+ =-\frac{3N}{2}\log\beta+\text{\(\beta\)-independent terms}.
+ \label{eq:sm4-log-ideal-partition}
+\end{equation}
+لذلك
+\begin{equation}
+ E
+ =-\frac{\partial\log Z_N}{\partial\beta}
+ =\frac{3N}{2\beta}
+ =\frac{3N}{2}T.
+ \label{eq:sm4-ideal-energy}
+\end{equation}
+والطاقة لكل جسيم هي
+\begin{equation}
+ \frac{E}{N}=\frac{3}{2}T
+ \qquad (k_B=1),
+\end{equation}
+أو، بوحدات المختبر،
+\begin{equation}
+ \frac{E}{N}=\frac{3}{2}k_BT_{\mathrm K}.
+ \label{eq:sm4-ideal-energy-lab}
+\end{equation}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.84\textwidth]{lecture_04_figure_07.png}
+\caption{يسهم الحد \(-3N\log\beta/2\) وحده في طاقة الغاز المثالي، فيعطي \(E/N=3T/2\).}
+\lectureframe{01:25:28}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{كيف يدخل ثابت بولتزمان في صيغة الطاقة؟}
+\lecturerresponse{درجة الحرارة \(T\) في اصطلاح المنظّر هي طاقة. وللاستخدام بالكلفن، نستبدلها بـ\(k_BT_{\mathrm K}\)، فنحصل على \(E/N=3k_BT_{\mathrm K}/2\). وتحول القيمة الصغيرة لـ\(k_B\) درجة حرارة عددية تبدو عيانية إلى مقياس الطاقة المجهري لجزيء واحد.
+\lecturetimestamp{01:24:58--01:26:01}}
+\end{classroomqa}
+
+يأتي العدد ثلاثة من أبعاد الفضاء الثلاثة. ويأتي النصف من اعتماد كل تكامل غاوسي على \(1/\beta\) عبر الجذر التربيعي. تسهم كل إحداثية مستقلة تربيعية لكمية الحركة بمقدار
+\begin{equation}
+ \frac{1}{2}T
+\end{equation}
+في متوسط الطاقة. وفي \(d\) بُعدًا مكانيًا، تعطي الحجة نفسها \(E/N=dT/2\). وهذه أول مرة يظهر فيها مبدأ تساوي التقسيم.
+
+ينتج حساب الإنتروبيا الذي أُسند في ختام المحاضرة من \(S=\beta E+\log Z_N\). وباستخدام تقريب ستيرلينغ، نحصل على
+\begin{equation}
+ \frac{S}{N}
+ \simeq
+ \log\!\left[
+  \frac{V}{N}
+  \left(\frac{2\pi mT}{h^2}\right)^{3/2}
+ \right]
+ +\frac{5}{2},
+ \label{eq:sm4-sackur-tetrode}
+\end{equation}
+مع إهمال التصحيح المحدود الأصغر رتبة المتناسب مع \(N\). وعند إعادة \(k_B\)، يُضرب الطرف الأيمن في \(k_B\) ويُستبدل \(T\) بـ\(k_BT_{\mathrm K}\). وتوضح النتيجة سبب كون عوامل التطبيع التي اختفت من حساب الطاقة ضرورية للإنتروبيا.
+
+\section{وضع الغاز في مجال جاذبية}
+
+يفتح سؤال عن وضع الصندوق على نجم نيوتروني الباب أمام إضافة الجاذبية. وقبل تناول النجم النيوتروني، لننظر في مجال منتظم \(g\) داخل غرفة عادية. نختار \(y=0\) عند أسفل صندوق مساحة قاعدته \(A\) وارتفاعه \(L\). عندئذٍ يصبح الهاملتوني
+\begin{equation}
+ H=\sum_{a=1}^{N}
+ \left(\frac{\bm p_a^2}{2m}+mgy_a\right).
+ \label{eq:sm4-gravity-hamiltonian}
+\end{equation}
+وتظل تكاملات المواضع الأفقية تعطي \(A^N\)، بينما يسهم كل إحداثي رأسي بـ
+\begin{equation}
+ I_y(L)
+ =\int_0^Ldy\,e^{-\beta mgy}
+ =\frac{1-e^{-\beta mgL}}{\beta mg}.
+ \label{eq:sm4-finite-height-integral}
+\end{equation}
+
+\begin{classroomqa}
+\audiencequestion{هل ينبغي حقًا أن يمتد التكامل الرأسي إلى ما لا نهاية، أم إلى أعلى الصندوق فقط؟}
+\lecturerresponse{في صندوق محدود، يجب أن يمتد من \(0\) إلى ارتفاعه \(L\)، كما في \eqref{eq:sm4-finite-height-integral}. أما أخذ الحد الأعلى إلى ما لا نهاية فهو تبسيط لاحق يمثّل غلافًا جويًا فوق سطح، لا غرفة محدودة.
+\lecturetimestamp{01:30:25--01:31:32}}
+\end{classroomqa}
+
+إذًا تكون دالة التقسيم الكاملة لارتفاع محدود
+\begin{equation}
+ Z_N(L)
+ =
+ \frac{1}{N!\,h^{3N}}
+ \left[
+  A\,
+  \frac{1-e^{-\beta mgL}}{\beta mg}
+  \left(\frac{2\pi m}{\beta}\right)^{3/2}
+ \right]^N.
+ \label{eq:sm4-gravity-partition-finite}
+\end{equation}
+يعتمد العامل الرأسي على \(\beta\)، لذا لا بد أن يسهم في الطاقة. وبالفعل،
+\begin{equation}
+ \langle U\rangle
+ =N\left[
+  \frac{1}{\beta}
+  -\frac{mgL}{e^{\beta mgL}-1}
+ \right].
+ \label{eq:sm4-finite-gravity-energy}
+\end{equation}
+وبذلك يكتمل التكامل الصغير الذي تركته المحاضرة أولًا بوصفه حسابًا مزعجًا.
+
+في غلاف جوي ارتفاعه لا نهائي، يكون \(L\to\infty\)، و
+\begin{equation}
+ I_y(\infty)=\frac{1}{\beta mg}.
+\end{equation}
+فتصبح دالة التقسيم
+\begin{equation}
+ Z_N^{(\infty)}
+ =
+ \frac{1}{N!\,h^{3N}}
+ \left[
+  \frac{A}{\beta mg}
+  \left(\frac{2\pi m}{\beta}\right)^{3/2}
+ \right]^N.
+ \label{eq:sm4-gravity-partition-infinite}
+\end{equation}
+ويكون لوغاريتمها المعتمد على \(\beta\) هو
+\begin{equation}
+ \log Z_N^{(\infty)}
+ =-\frac{3N}{2}\log\beta-N\log\beta+\mathrm{const}.
+\end{equation}
+يعطي الحد الأول الطاقة الحركية \(3NT/2\)، والثاني متوسط طاقة وضع الجاذبية \(NT\). ومن ثم
+\begin{equation}
+ E_{\mathrm{tot}}=\frac{5N}{2}T
+\end{equation}
+لهذا الغلاف الجوي المثالي غير المحدود.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.83\textwidth]{lecture_04_figure_08.png}
+\caption{تضيف دالة تقسيم الغلاف الجوي اللانهائي الحد \(-N\log\beta\) إلى \(\log Z\)، وهو مصدر متوسط طاقة الوضع.}
+\lectureframe{01:36:38}
+\end{figure}
+
+\begin{classroomqa}
+\audiencequestion{هل يتطلب مجال جاذبية شديد القوة مضاعف لاغرانج آخر؟}
+\lecturerresponse{ليس لمجرد أن المجال شديد القوة. فالجاذبية تغيّر الهاملتوني، وبالتالي مستويات الطاقة أو وزن فضاء الأطوار. ويظل مضاعف الطاقة نفسه \(\beta\). ويضيف النجم النيوتروني تعقيدات فيزيائية أخرى، لكن التعديل الأول يظل إدخال طاقة وضع الجاذبية في \(H\).
+\lecturetimestamp{01:27:58--01:29:24}}
+\end{classroomqa}
+
+\section{ثلاثة أسئلة في الختام}
+
+\begin{classroomqa}
+\audiencequestion{أي معادلة هي توزيع بولتزمان، وماذا تقرر بشأن الاتزان؟}
+\lecturerresponse{التوزيع هو
+\[
+ p_i=\frac{e^{-\beta E_i}}{Z}.
+\]
+وهو توزيع الاحتمالات الذي يعظّم الإنتروبيا مع فرض التطبيع وثبات متوسط الطاقة. ويجب حساب متوسط الطاقة من الاحتمالات نفسها، كما يجب الاستمرار في فرض التطبيع، حتى إن بدا تلقائيًا تقريبًا في الصيغة النهائية.
+\lecturetimestamp{01:38:14--01:38:45}}
+\end{classroomqa}
+
+قد تبدو الطريقة آلية: نكتب دالة تقسيم، ونأخذ لوغاريتمها، ثم نشتق. ومع ذلك تظل المعادلات الناتجة مدهشة. وتعلّمنا الألفة أي عملية بسيطة ينبغي أن تلي أخرى، لكنها لا تجعل الموضوع أقل إثارة للفضول.
+
+\begin{classroomqa}
+\audiencequestion{هل يمكن تطبيق أفكار الإنتروبيا هذه على نجم منهار أو ثقب أسود؟ وكيف يمكن أن تزداد الإنتروبيا فيما تشغل المادة منطقة أصغر؟}
+\lecturerresponse{تكمن صعوبة النجوم أساسًا في تعقيد تفاصيل مادتها. أما الثقب الأسود فيوفر حالة مرجعية أوضح: فإنتروبيا بيكنشتاين--هوكينغ هي الحد الأعلى للإنتروبيا الجاذبية عند القيود العيانية المعطاة. ويمكن للانهيار أن يزيد الإنتروبيا حتى تبلغ قيمة الثقب الأسود؛ أما زيادتها أكثر فتتطلب تغيير الطاقة المتاحة أو الحجم.
+\lecturetimestamp{01:39:29--01:40:36}}
+\end{classroomqa}
+
+\begin{classroomqa}
+\audiencequestion{هل يمكن لدالة التقسيم أيضًا حساب تقلبات الطاقة؟}
+\lecturerresponse{نعم. يعطي الاشتقاق الأول متوسط الطاقة، ويعطي الاشتقاق الثاني تباينها:
+\begin{align*}
+ \frac{\partial^2\log Z}{\partial\beta^2}
+ &=\langle E^2\rangle-\langle E\rangle^2\\
+ &=\operatorname{Var}(E).
+\end{align*}
+وترتبط هذه الكمية بوحدات الطاقة بالسعة الحرارية وفق العلاقة \(\operatorname{Var}(E)=T^2C_V\). أما بوحدات المختبر، فالعلاقة هي \(\operatorname{Var}(E)=k_BT_{\mathrm K}^2C_V\). وعلاقة التقلبات هذه هي الحساب التالي.
+\lecturetimestamp{01:40:37--01:41:53}}
+\end{classroomqa}
+
+تميز التقلبات الميكانيكا الإحصائية عن الوصف الترموديناميكي المتصل البحت. وتكشف دراستها المنهجية، المرتبطة على نحو خاص بغيبس وآينشتاين، عن المكوّنات المجهرية المحدودة الكامنة وراء القوانين العيانية الملساء. ومن هنا تبدأ المحاضرة التالية.

@@ -1,0 +1,394 @@
+\chapter{الضغط والطاقة الحرة وتقلبات الطاقة}
+
+\lectureoverview{نشتق الضغط من دالة التقسيم من دون افتراض صورة حركية للجزيئات وهي تصطدم بجدار. تحوّل مبرهنة هندسية مشتقةً أديباتية إلى مشتقات عند درجة حرارة ثابتة، وتوفّر طاقة هلمهولتز الحرة الصلة بـ \(\log Z\)، ثم ينتج قانون الغاز المثالي بوصفه أول تطبيق. وبعد ذلك نستخدم دالة التقسيم نفسها لاشتقاق تقلب الطاقة عند الاتزان وعلاقته بالسعة الحرارية.}
+
+\section{دع الرياضيات تختبر الحدس}
+
+للديناميكا الحرارية سمعة غريبة. فحسابها التفاضلي بسيط، لكن اختيار ما ينبغي اشتقاقه وما ينبغي إبقاؤه ثابتًا قد يكون دقيقًا على نحو لافت. مسألتنا محددة عمدًا: حساب ضغط غاز مثالي. لكن يُفترض أن يكون المسار إلى الإجابة عامًا بما يكفي ليصلح لأنظمة لا تعود فيها الصورة المألوفة للجزيئات موثوقة.
+
+من السهل سرد القصة الحركية. تصطدم الجزيئات بجدار وتعكس المركبة العمودية لزخمها. والزخم المنقول في وحدة الزمن يعطي القوة، والقوة لكل وحدة مساحة تعطي الضغط. ونحن نعلم بالفعل أن متوسط الطاقة الحركية لكل جزيء في ثلاثة أبعاد هو \begin{equation}
+ \left\langle \frac{p^2}{2m}\right\rangle=\frac{3}{2}T
+ \qquad (k_B=1).
+ \label{eq:sm5-mean-kinetic-energy}
+\end{equation}ومع توزيع متناحي الخواص للسرعات، يمكن تقدير معدل التصادمات، وانتقال الزخم في كل تصادم، والضغط الناتج.
+
+لكن يبدو أن الجدار نفسه يفسد تناظر الخواص. لماذا يُفترض أن يكون توزيع السرعات والاتجاهات لدى الجزيئات القريبة جدًا من الحد مماثلًا لتوزيعها لدى الجزيئات في عمق الداخل؟ في الاتزان يكون كذلك، بالدقة اللازمة هنا، لكن ينبغي أن تنتج هذه الخلاصة من الميكانيكا الإحصائية، لا أن تُمرَّر في الحساب على أنها حدس. كما أن التصادمات بين الجزيئات تجعل الحجة الحركية أقل وضوحًا. والغاز غير المتفاعل سهل تحديدًا لأنه نظام بسيط على نحو استثنائي.
+
+في الفيزياء مواقف يكون فيها الإجراء الأضمن هو تعليق الصورة الذهنية مؤقتًا واتباع مسار الرياضيات. نحدد الكمية المطلوب إيجادها، ونتلاعب بالعلاقات العامة، وننتظر حتى تظهر صيغة يمكن التعرف إليها. يعود الحدس في النهاية، لكن الرياضيات عندئذ تختبر الحدس، لا العكس. وتكمن متعة الديناميكا الحرارية في العلاقات المفاجئة التي تظهر من هذا الإجراء.
+
+العلاقة المطلوبة هي معادلة حالة، \begin{equation}
+ P=P(T,V,N),
+ \label{eq:sm5-equation-of-state-target}
+\end{equation}حيث \(N\) كمية المادة، و\(T\) درجة الحرارة، و\(V\) الحجم. ينبغي لاشتقاق مُرضٍ أن يظل منطقيًا عندما تتفاعل الجسيمات، أو عندما تكون المادة سائلًا أو بلازما أو صلبًا. وحده التقييم النهائي لدالة التقسيم سيقتصر على الغاز المثالي.
+
+\section{الإنتروبيا وطاقة هلمهولتز الحرة}
+
+لنبدأ باستعادة صيغ المجموعة القانونية التي سنحتاج إليها لاحقًا. للحالات المجهرية المفهرسة بـ \(i\)، \begin{equation}
+ \begin{aligned}
+ S&=-\sum_i p_i\log p_i,\\
+ p_i&=\frac{e^{-\beta E_i}}{Z},\\
+ Z&=\sum_i e^{-\beta E_i}.
+ \end{aligned}
+ \label{eq:sm5-canonical-definitions}
+\end{equation}لوغاريتم الاحتمال هو \begin{equation}
+ \log p_i=-\beta E_i-\log Z.
+ \label{eq:sm5-log-probability}
+\end{equation}وبالتعويض في الإنتروبيا نحصل على \begin{align}
+ S
+ &=-\sum_i p_i\log p_i \notag\\
+ &=\beta\sum_i p_iE_i+\log Z\sum_i p_i \notag\\
+ &=\beta E+\log Z.
+ \label{eq:sm5-entropy-log-z}
+\end{align}هنا، \(E=\sum_i p_iE_i\) هي الطاقة المتوسطة.
+
+\begin{classroomqa}\audiencequestion{لماذا لا يعطي الحد الثاني إلا \(\log Z\)، بدلًا من عدد الحالات مضروبًا في \(\log Z\)؟}\lecturerresponse{المعامل الذي نجمع عليه هو \(p_i\)، لا \(1\). ويعطي التطبيع \(\sum_i p_i=1\). وبصيغة مكافئة، يُختزل البسط \(\sum_i e^{-\beta E_i}=Z\) مع \(Z\) في المقام. لا يظهر عدد الحالات في هذه الخطوة.\lecturetimestamp{00:14:25--00:14:55}}\end{classroomqa}
+
+في وحدات الطاقة المستخدمة في معظم المحاضرة، \(\beta=1/T\). نضرب \eqref{eq:sm5-entropy-log-z} في \(T\) ونعيد الترتيب فنحصل على \begin{equation}
+ E-TS=-T\log Z.
+ \label{eq:sm5-helmholtz-identity}
+\end{equation}للمقدار المركب في الطرف الأيسر ورود متكرر، لذا يستحق اسمًا: \begin{equation}
+ A\equiv E-TS,
+ \qquad
+ A=-T\log Z.
+ \label{eq:sm5-helmholtz-definition}
+\end{equation}إنها طاقة هلمهولتز الحرة. والاسم أقل أهمية الآن من المتطابقة نفسها؛ إذ سنحتاج إليها عندما نحوّل الضغط إلى مشتقة لدالة التقسيم.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_03.png}\caption{إعادة ترتيب علاقة الإنتروبيا القانونية على الصورة \(A=E-TS=-T\log Z\).}\lectureframe{00:16:50}\end{figure}
+
+\section{معاملات الضبط واستجاباتها}
+
+معامل الضبط كمية عيانية يستطيع المجرب تغييرها من الخارج. فتحريك مكبس يغيّر الحجم من دون التعامل مع الجزيئات المفردة. والمجالات الكهربائية والمغناطيسية المطبقة أمثلة أخرى. وفي مجموعة أعم، يمكن أيضًا السماح لعدد الجسيمات بالتغير.
+
+تأتي المتغيرات الديناميكية الحرارية طبيعيًا في أزواج مترافقة. الحجم هو معامل الضبط في المسألة الحالية، والضغط هو استجابته. نغيّر \(V\)؛ ويبيّن الضغط مقدار مقاومة النظام لهذا التغيير من الناحية الطاقية. وستجعل مشتقة الطاقة هذا الاقتران دقيقًا لاحقًا.
+
+\begin{classroomqa}\audiencequestion{هل يمكن اعتبار الضغط نفسه معامل الضبط؟}\lecturerresponse{يمكن تصميم تجربة يُثبَّت فيها الضغط الخارجي، لكن في المنظومة المستخدمة هنا يحدد موضع المكبس الحجم، ويكون الضغط الداخلي هو الاستجابة. الضغط والحجم متغيران مترافقان؛ ويتوقف تحديد أيهما هو المتغير المضبوط على المجموعة والجهاز.\lecturetimestamp{00:19:22--00:20:01}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل يُفترض أن تكون الجزيئات كلها متماثلة، أم أن الحجة مقصورة على الغاز؟}\lecturerresponse{لا حاجة إلى مثل هذا القيد في الحجة الديناميكية الحرارية. فقد تحتوي الأسطوانة أنواعًا متعددة من الجسيمات، أو سائلًا، أو حتى مادة صلبة يجري ضغطها. ولن تكون دالة تقسيم الغاز المثالي إلا تطبيقًا خاصًا بعد إثبات صيغة الضغط العامة.\lecturetimestamp{00:20:02--00:20:39}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل يمكن تغيير كمية المادة أيضًا بوصف ذلك عملية خارجية؟}\lecturerresponse{نعم. عدد الجسيمات معامل ضبط محتمل آخر. ويؤدي التعامل معه ديناميكيًا إلى متغيره المترافق الخاص، وهو الكمون الكيميائي. أما في الحساب الليلة، فيبقى \(N\) ثابتًا.\lecturetimestamp{00:20:39--00:20:57}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل يمكن أن يتواجد الماء السائل والبخار معًا في حالة اتزان؟}\lecturerresponse{يمكن ذلك عند درجة حرارة وضغط التعايش. وقد تجعل الجاذبية السائل أسفل البخار، ومع ذلك يمكن للطورين أن يشتركا في درجة حرارة واحدة ويظلا في اتزان حراري. وينطبق الإطار العام نفسه للميكانيكا الإحصائية.\lecturetimestamp{00:20:59--00:21:36}}\end{classroomqa}
+
+في الحجة التالية، اعتبر الطاقة والإنتروبيا دالتين تابعتين لمتغيرين يمكن ضبطهما كلٌّ على حدة: \begin{equation}
+ E=E(T,V),
+ \qquad
+ S=S(T,V).
+ \label{eq:sm5-dependent-functions}
+\end{equation}تمثل درجة الحرارة والحجم إحداثيين في فضاء الحالات الديناميكية الحرارية. وتُسنِد الطاقة والإنتروبيا قيمة عددية إلى كل نقطة اتزان في ذلك الفضاء.
+
+\section{المشتقة عند إنتروبيا ثابتة}
+
+المشتقة التي نحتاج إليها في نهاية المطاف غير مألوفة: \[
+ \left(\frac{\partial E}{\partial V}\right)_S.
+\]مع أن \(T\) و\(V\) هما الإحداثيان المستقلان، تطلب هذه المشتقة تغيير \(V\) مع تقييد الدالة التابعة \(S(T,V)\) بحيث تظل ثابتة. إنها مشتقة على طول منحنى في المستوى \((T,V)\)، لا على طول أحد محوري الإحداثيات.
+
+\begin{classroomqa}\audiencequestion{كيف يمكن أن يكون \(T\) و\(V\) مستقلين إذا استُخدمت المشتقة \(dT/dV\) لاحقًا؟}\lecturerresponse{إنهما مستقلان في فضاء الحالات الكامل. وما إن نفرض القيد \(S(T,V)=\mathrm{constant}\) حتى تقع الحالات المسموح بها على منحنى أحادي البعد. وعلى طول ذلك المنحنى، يصبح \(T\) دالة في \(V\)، ويكون ميلها \(dT/dV\) محددًا.\lecturetimestamp{01:01:18--01:02:09}}\end{classroomqa}
+
+\begin{lemma}إذا كانت \(E(T,V)\) و\(S(T,V)\) قابلتين للاشتقاق، فعند كل نقطة يتحقق فيها \((\partial S/\partial T)_V\neq0\)، فإن \begin{equation}
+ \left(\frac{\partial E}{\partial V}\right)_S
+ =
+ \left(\frac{\partial E}{\partial V}\right)_T
+ -
+ \left(\frac{\partial E}{\partial S}\right)_V
+ \left(\frac{\partial S}{\partial V}\right)_T.
+ \label{eq:sm5-calculus-lemma}
+\end{equation}\end{lemma}
+
+\begin{proof}لإزاحة متناهية الصغر اعتباطية، \begin{equation}
+ dE=
+ \left(\frac{\partial E}{\partial V}\right)_T dV
+ +
+ \left(\frac{\partial E}{\partial T}\right)_V dT.
+ \label{eq:sm5-total-differential-e}
+\end{equation}وعند ثبوت \(V\)، تتيح قاعدة السلسلة استخدام \(S\) متغيرًا وسيطًا: \begin{equation}
+ \left(\frac{\partial E}{\partial T}\right)_V
+ =
+ \left(\frac{\partial E}{\partial S}\right)_V
+ \left(\frac{\partial S}{\partial T}\right)_V.
+ \label{eq:sm5-chain-rule-e-s-t}
+\end{equation}
+
+نقيّد الآن الإزاحة لتكون على منحنى تكون فيه \(S\) ثابتة. وعلى طول ذلك المنحنى، \begin{equation}
+ 0=dS=
+ \left(\frac{\partial S}{\partial V}\right)_T dV
+ +
+ \left(\frac{\partial S}{\partial T}\right)_V dT.
+ \label{eq:sm5-constant-entropy-differential}
+\end{equation}وبحل المعادلة من أجل ميل المنحنى نحصل على \begin{equation}
+ \left(\frac{dT}{dV}\right)_S
+ =
+ -
+ \frac{\left(\frac{\partial S}{\partial V}\right)_T}
+ {\left(\frac{\partial S}{\partial T}\right)_V}.
+ \label{eq:sm5-entropy-contour-slope}
+\end{equation}نقسم \eqref{eq:sm5-total-differential-e} على \(dV\)، ونستخدم \eqref{eq:sm5-chain-rule-e-s-t}، ثم نعوّض بـ \eqref{eq:sm5-entropy-contour-slope}: \begin{align}
+ \left(\frac{\partial E}{\partial V}\right)_S
+ &=
+ \left(\frac{\partial E}{\partial V}\right)_T
+ +
+ \left(\frac{\partial E}{\partial S}\right)_V
+ \left(\frac{\partial S}{\partial T}\right)_V
+ \left(\frac{dT}{dV}\right)_S \notag\\
+ &=
+ \left(\frac{\partial E}{\partial V}\right)_T
+ -
+ \left(\frac{\partial E}{\partial S}\right)_V
+ \left(\frac{\partial S}{\partial V}\right)_T.
+\end{align}وقد اختُزل العامل \((\partial S/\partial T)_V\)، وبذلك ثبتت النتيجة.\end{proof}
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_04.png}\caption{حساب المنحنى ذي الإنتروبيا الثابتة عند الاختزال الذي يُتم مبرهنة المشتقة.}\lectureframe{00:36:10}\end{figure}
+
+الصورة الهندسية ليست للزينة. فهي تفسر كيف يمكن حساب مشتقة تبدو غريبة عند ثبوت \(S\) باستخدام مشتقات جزئية عادية بالنسبة إلى الإحداثيين المستقلين \(T\) و\(V\). وتذكّرنا كتابة \(\delta E/\delta V\) أثناء الاشتقاق بأن الرموز تمثل نسب تغيرات صغيرة على طول مسار محدد.
+
+\begin{classroomqa}\audiencequestion{هل إن توسيع \(dE\) ليس سوى التعريف المعتاد للمشتقات الجزئية؟}\lecturerresponse{بلى. لا شيء مميز في التفاضل الكلي. والعنصر الإضافي الوحيد هو تقييد الحركة لاحقًا بالمنحنى \(dS=0\)، وهو ما يحدد العلاقة بين \(dT\) و\(dV\).\lecturetimestamp{00:29:26--00:29:32}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل يتطلب الاختزال أن يكون \((\partial S/\partial T)_V\) غير صفري؟}\lecturerresponse{نعم. ففي نظام مستقر اعتيادي، \[
+ \left(\frac{\partial S}{\partial T}\right)_V
+ =\frac{C_V}{T}>0,
+\]لذا فإن القسمة مشروعة. أما النقاط الاستثنائية فتتطلب عناية خاصة. عند ثبات الهاملتوني، تؤدي زيادة درجة الحرارة إلى توسيع توزيع الطاقة القانوني، وتزيد الإنتروبيا عادةً؛ أما خفض درجة الحرارة فيضيّق التوزيع. وهذا هو الاتجاه الفيزيائي الصحيح لحجة الرتابة.\lecturetimestamp{00:36:50--00:37:47}}\end{classroomqa}
+
+\section{شغل المكبس والشرط الأديباتي}
+
+نعطي المشتقة الآن معنى فيزيائيًا. لننظر في مكبس مساحة مقطعه العرضي \(\mathcal A\). إذا تحرك إلى الخارج بمقدار \(dx\)، فإن \begin{equation}
+ dV=\mathcal A\,dx.
+ \label{eq:sm5-piston-volume}
+\end{equation}يؤثر الغاز بقوة \(P\mathcal A\) في المكبس، لذا يكون الشغل الذي يبذله الغاز \begin{equation}
+ \delta W_{\mathrm{by}}=P\mathcal A\,dx=P\,dV.
+ \label{eq:sm5-piston-work}
+\end{equation}وإذا لم تدخل حرارة إلى الغاز، يعطي حفظ الطاقة \begin{equation}
+ dE=-P\,dV.
+ \label{eq:sm5-adiabatic-work}
+\end{equation}والإشارة ذات معنى فيزيائي: أثناء التمدد يرفع الغاز المكبس أو يكسبه تسارعًا، وتنخفض طاقة الغاز نفسه.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_05.png}\caption{هندسة المكبس وعلاقة الشغل المكتملة \(dE=-P\,dV\).}\lectureframe{00:43:10}\end{figure}
+
+ثمة قيدان أساسيان. يجب أن يتحرك المكبس ببطء يكفي لإبقاء النظام قريبًا من الاتزان كيفما شئنا، كما يجب عزل الجدران حراريًا حتى لا تُزوَّد الطاقة على هيئة حرارة. وقد يكون السحب سريعًا إلى درجة لا يصل معها أي جزيء إلى المكبس المتراجع أثناء حركته. أما الضغط السريع فيطلق موجات صدمية. ولا تمثل أي من العمليتين سلسلة من حالات الاتزان.
+
+تُستخدم كلمة \emph{أديباتي} أحيانًا للدلالة على انعدام انتقال الحرارة، وأحيانًا للدلالة على التغير البطيء. وفي العملية العكوسة اللازمة هنا، يدخل المعنيان معًا: فالتغير شبه ساكن والجدران معزولة حراريًا. وفي هذه الظروف تكون العملية أيضًا متساوية الإنتروبيا.
+
+\begin{classroomqa}\audiencequestion{لماذا يُبقي التغير الأديباتي الإنتروبيا ثابتة؟}\lecturerresponse{لننظر إلى النظام من منظور ميكانيكا الكم. تعتمد مستويات طاقته متعددة الأجسام على الحجم. عندما يتغير \(V\) ببطء، تنقل مبرهنة الأديباتية كل مستوى مشغول باستمرار إلى المستوى الذي يليه، من دون انتقالات بين تسميات المستويات. تتغير الطاقات \(E_i(V)\)، لكن احتمالات الإشغال \(p_i\) تبقى ثابتة. وبما أن \(S=-\sum_i p_i\log p_i\) تعتمد على تلك الاحتمالات، تظل الإنتروبيا ثابتة. ويؤدي تبادل الحرارة أو الحركة غير العكوسة إلى بطلان هذه الخلاصة.\lecturetimestamp{00:43:37--00:49:15}}\end{classroomqa}
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_06.png}\caption{تتحرك مستويات الطاقة متعددة الأجسام مع الحجم، فيما تحتفظ احتمالات إشغالها بتسميات مستوياتها.}\lectureframe{00:48:50}\end{figure}
+
+تحدد المعادلة \eqref{eq:sm5-adiabatic-work}، عند تقييمها على طول هذا المسار ذي الإنتروبيا الثابتة، الضغط على النحو الآتي: \begin{equation}
+ P=-\left(\frac{\partial E}{\partial V}\right)_S.
+ \label{eq:sm5-pressure-fixed-entropy}
+\end{equation}وهذه هي العلاقة الاقترانية بين الضغط والحجم.
+
+\begin{classroomqa}\audiencequestion{ماذا يحدث إذا حُرّك المكبس بسرعة بدلًا من ذلك؟}\lecturerresponse{يخرج النظام عن الاتزان وتصبح تفاصيل ديناميكيته مهمة. يولّد الضغط المفاجئ صدمة. وفي التمدد الحر المثالي، يمكن للمكبس أن يتراجع قبل أن يصطدم به أي جزيء، فلا يُبذل شغل وتظل الطاقة ثابتة رغم تغير الحجم. ثم يعود الغاز إلى الاتزان وتزداد إنتروبيته. ولا يمكن وصف مثل هذه العمليات بالمشتقة الاتزانية المفردة في \eqref{eq:sm5-pressure-fixed-entropy}.\lecturetimestamp{00:58:30--01:01:15}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{ما الشرط الكمي الذي يحدد ما إذا كان التغير بطيئًا؟}\lecturerresponse{يجب أن يكون زمن التغير الخارجي طويلًا مقارنةً بأزمنة الاسترخاء الداخلية ذات الصلة. ففي الغاز، ينبغي أن يحدث عدد كبير من التصادمات الجزيئية وارتطامات كثيرة بالجدران أثناء التغير العياني. ويتوقف المقياس الزمني الدقيق على المادة والهندسة، في حين أن حد شبه السكون نفسه عام.\lecturetimestamp{01:02:09--01:03:20}}\end{classroomqa}
+
+\section{من الطاقة الأديباتية إلى دالة التقسيم}
+
+الصيغة الفيزيائية \eqref{eq:sm5-pressure-fixed-entropy} ليست بعدُ الأسهل حسابًا. فال ميكانيكا الإحصائية القانونية تزوّدنا بطبيعتها بدوال في درجة الحرارة، لأن \(T\) يظهر مباشرةً في وزن بولتزمان. وتحول مبرهنة التفاضل المعضلةَ المتمثلة في المشتقة عند إنتروبيا ثابتة إلى هذه الصياغة الحسابية: \begin{align}
+ P
+ &=
+ -\left(\frac{\partial E}{\partial V}\right)_T
+ +
+ \left(\frac{\partial E}{\partial S}\right)_V
+ \left(\frac{\partial S}{\partial V}\right)_T.
+ \label{eq:sm5-pressure-lemma-substitution}
+\end{align}عند ثبات الحجم، يعطي القانون الأول \(dE=T\,dS\)، ومن ثم \begin{equation}
+ \left(\frac{\partial E}{\partial S}\right)_V=T.
+ \label{eq:sm5-e-s-temperature}
+\end{equation}وبذلك، \begin{equation}
+ P=
+ -\left(\frac{\partial E}{\partial V}\right)_T
+ +
+ T\left(\frac{\partial S}{\partial V}\right)_T.
+ \label{eq:sm5-pressure-fixed-temperature-pieces}
+\end{equation}
+
+\begin{classroomqa}\audiencequestion{من أين تأتي الإشارة السالبة في صيغة الضغط؟}\lecturerresponse{مصدرها الشغل الذي يبذله الغاز: \(dE=-P\,dV\) أثناء التمدد الأديباتي. وتتضمن مبرهنة التفاضل نفسها إشارة سالبة بين حدّيها؛ أما الإشارة السالبة الكلية في \(P=-(\partial E/\partial V)_S\) فتعكس إشارتيهما معًا، فنحصل على \eqref{eq:sm5-pressure-fixed-temperature-pieces}.\lecturetimestamp{00:52:40--00:53:14}}\end{classroomqa}
+
+بما أن \(T\) ثابتة في كلتا المشتقتين، \begin{align}
+ P
+ &=
+ -\left(\frac{\partial}{\partial V}(E-TS)\right)_T \notag\\
+ &=
+ -\left(\frac{\partial A}{\partial V}\right)_T.
+ \label{eq:sm5-pressure-free-energy}
+\end{align}وأخيرًا نعوّض بـ \(A=-T\log Z\): \begin{equation}
+ \boxed{
+ P=
+ T\left(\frac{\partial\log Z}{\partial V}\right)_T
+ }.
+ \label{eq:sm5-pressure-log-z}
+\end{equation}
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_07.png}\caption{الضغط عند درجة حرارة ثابتة في سياق الاشتقاق: \(P=-(\partial A/\partial V)_T
+=T(\partial\log Z/\partial V)_T\).}\lectureframe{00:55:55}\end{figure}
+
+لا يفترض شيء في \eqref{eq:sm5-pressure-log-z} أن الغاز مثالي. فإذا أمكن حساب دالة التقسيم لمائع متفاعل أو لبلازما أو لصلب، أعطت المشتقة نفسها ضغطه. وعلى نحو أعم، لكل معامل ضبط خارجي استجابة مترافقة تُستخرج باشتقاق كمون ديناميكي حراري مناسب. وتجمع دالة التقسيم معلومات عن استجابات كثيرة من هذا القبيل: فاشتقاق \(\log Z\) بالنسبة إلى \(\beta\) يعطي الطاقة، بينما اشتقاقها بالنسبة إلى الحجم يعطي الضغط.
+
+\section{معادلة حالة الغاز المثالي}
+
+نخصّص المسألة الآن فقط إلى \(N\) جسيمًا غير متفاعل. مع الإبقاء على تطبيع فضاء الطور الكلاسيكي، \begin{equation}
+ Z_N=
+ \frac{1}{N!h^{3N}}
+ \int d^{3N}q\,d^{3N}p\,
+ \exp\!\left[
+ -\beta\sum_{a=1}^{N}\frac{\mathbf p_a^2}{2m}
+ \right].
+ \label{eq:sm5-ideal-gas-partition-integral}
+\end{equation}توجد \(3N\) إحداثيات موضع و\(3N\) إحداثيات زخم. والهاملتوني مستقل عن الموضع، لذا يساهم كل جسيم بعامل واحد يساوي حجم الوعاء: \begin{equation}
+ Z_N=
+ \frac{V^N}{N!h^{3N}}I_p(\beta),
+ \label{eq:sm5-ideal-gas-factorization}
+\end{equation}حيث إن تكامل الزخم بأكمله \(I_p(\beta)\) مستقل عن \(V\).
+
+\begin{classroomqa}\audiencequestion{لماذا توجد \(3N\) تكاملات موضع و\(3N\) تكاملات زخم؟}\lecturerresponse{لكل جسيم من الجسيمات الـ \(N\) ثلاثة إحداثيات مكانية وثلاث مركبات زخم مترافقة. والعدد هو \(3N\) في كل نصف من فضاء الطور، لا \(N\) جسيمًا زائدًا على ذلك \(3N\) جسيمًا آخر.\lecturetimestamp{01:04:19--01:04:28}}\end{classroomqa}
+
+يفصل أخذ اللوغاريتم اعتماد الحجم: \begin{equation}
+ \log Z_N
+ =
+ N\log V-\log N!-3N\log h+\log I_p(\beta).
+ \label{eq:sm5-log-ideal-gas-partition}
+\end{equation}العوامل \(1/N!\) و\(h^{-3N}\) و\(I_p(\beta)\) كلها مستقلة عن الحجم. وهي مهمة للإنتروبيا المطلقة ولمسائل أخرى، لكنها لا تؤثر في هذه المشتقة بعينها. لذلك، \begin{equation}
+ \left(\frac{\partial\log Z_N}{\partial V}\right)_T
+ =\frac{N}{V}.
+ \label{eq:sm5-log-z-volume-derivative}
+\end{equation}وتعطي المعادلة \eqref{eq:sm5-pressure-log-z} مباشرةً \begin{equation}
+ P=\frac{NT}{V},
+ \qquad
+ \boxed{PV=NT}.
+ \label{eq:sm5-ideal-gas-law}
+\end{equation}
+
+\begin{classroomqa}\audiencequestion{هل ما زال \(N\) يعدّ النسخ المكررة المستخدمة لاشتقاق توزيع بولتزمان؟}\lecturerresponse{لا. كان إنشاء النسخ المكررة أداةً للعدّ في الاشتقاق السابق، ولم يعد حاضرًا هنا. فـ \(N\) هو عدد الجسيمات الفيزيائية في عينة الغاز الواحدة هذه.\lecturetimestamp{01:07:38--01:08:05}}\end{classroomqa}
+
+يعطي تعريف كثافة العدد \begin{equation}
+ \rho=\frac{N}{V}
+ \label{eq:sm5-number-density}
+\end{equation}الصيغة المكافئة \begin{equation}
+ P=\rho T.
+ \label{eq:sm5-density-equation-of-state}
+\end{equation}
+
+\begin{classroomqa}\audiencequestion{هل ينبغي الحصول على صيغة الكثافة بالقسمة على \(N\) أم على \(V\)؟}\lecturerresponse{اقسم \(PV=NT\) على \(V\): \(P=(N/V)T=\rho T\). وهنا، \(\rho\) هي كثافة عددية، لا كثافة كتلية.\lecturetimestamp{01:08:45--01:09:16}}\end{classroomqa}
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_08.png}\caption{مشتقة \(\log Z\) بالنسبة إلى الحجم ومعادلة حالة الغاز المثالي الناتجة \(PV=NT\)، أو \(P=\rho T\).}\lectureframe{01:09:25}\end{figure}
+
+وبإعادة درجة حرارة المختبر \(T_K\) إلى الصيغة، \begin{equation}
+ PV=Nk_BT_K.
+ \label{eq:sm5-ideal-gas-law-laboratory}
+\end{equation}تتفق النتيجة المألوفة مع الحدس الحركي، لكن اشتقاقها يستند الآن إلى إطار يصمد في نطاق أوسع بكثير من الغاز الحر.
+
+\section{ثمرة أخرى: تقلبات الاتزان}
+
+اكتمل حساب الضغط، لكن بقي سؤال وعدنا بالإجابة عنه: ما الذي يمكن استخراجه أيضًا من دالة التقسيم؟ لننظر في نظام على تماس حراري مع حمام حراري. طاقته ليست ثابتة؛ فالطاقة تدخل وتخرج، ولذلك تتقلب القياسات المتكررة حول المتوسط القانوني.
+
+\begin{classroomqa}\audiencequestion{هل يمكننا الآن حساب التقلبات التي وُعدنا بها؟}\lecturerresponse{نعم. ويتيح الوقت الإضافي عرضًا ثانيًا للمبدأ نفسه: فمشتقات \(Z\) ترمّز معلومات ديناميكية حرارية قابلة للقياس.\lecturetimestamp{01:10:37--01:10:50}}\end{classroomqa}
+
+\subsection{التباين والانحراف المعياري}
+
+لمتغير عشوائي \(x\) يحقق \(\langle x\rangle=0\)، أحد مقاييس عرض التوزيع هو \(\langle x^2\rangle\). ولتوزيع عام، أزِح المتغير بطرح متوسطه: \begin{equation}
+ \delta x=x-\langle x\rangle.
+ \label{eq:sm5-centered-variable}
+\end{equation}متوسطه يساوي صفرًا، \begin{equation}
+ \langle\delta x\rangle
+ =
+ \langle x\rangle-\langle x\rangle=0,
+ \label{eq:sm5-centered-mean}
+\end{equation}ومتوسط مربعه هو \begin{align}
+ (\Delta x)^2
+ &\equiv
+ \left\langle\left(x-\langle x\rangle\right)^2\right\rangle \notag\\
+ &=
+ \langle x^2\rangle
+ -2\langle x\rangle^2
+ +\langle x\rangle^2 \notag\\
+ &=
+ \langle x^2\rangle-\langle x\rangle^2.
+ \label{eq:sm5-variance}
+\end{align}وهذا هو التباين. أما جذره التربيعي الموجب \(\Delta x\) فهو الانحراف المعياري.
+
+\begin{classroomqa}\audiencequestion{لماذا يساوي متوسط \(x-\langle x\rangle\) صفرًا بالضبط؟}\lecturerresponse{المتوسطات خطية، و\(\langle x\rangle\) عدد بالفعل. لذلك، \(\langle x-\langle x\rangle\rangle
+=\langle x\rangle-\langle x\rangle=0\).\lecturetimestamp{01:14:02--01:14:22}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{ما الفرق بين مربع التقلب والتباين وعرض الجذر التربيعي لمتوسط المربع والانحراف المعياري؟}\lecturerresponse{التباين هو \((\Delta x)^2=\langle x^2\rangle-\langle x\rangle^2\). والانحراف المعياري هو جذره التربيعي، \(\Delta x\). وبالنسبة إلى متغير متوسطه صفر، يساوي الانحراف المعياري أيضًا قيمة الجذر التربيعي لمتوسط المربع.\lecturetimestamp{01:16:39--01:18:38}}\end{classroomqa}
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_09.png}\caption{المتغير المزاح والتوسيع الذي ينتج \((\Delta x)^2=\langle x^2\rangle-\langle x\rangle^2\).}\lectureframe{01:17:20}\end{figure}
+
+\subsection{عزوم الطاقة من دالة التقسيم}
+
+بالنسبة إلى المجموعة القانونية، \begin{align}
+ \langle E\rangle
+ &=
+ \frac{1}{Z}\sum_i E_i e^{-\beta E_i} \notag\\
+ &=
+ -\frac{1}{Z}\frac{\partial Z}{\partial\beta}
+ =
+ -\frac{\partial\log Z}{\partial\beta}.
+ \label{eq:sm5-mean-energy-from-z}
+\end{align}ينتج الضرب بعامل واحد من \(E_i\) اشتقاقًا واحدًا سالبًا بالنسبة إلى \(\beta\). ويولد الاشتقاق الثاني \(E_i^2\): \begin{equation}
+ \langle E^2\rangle
+ =
+ \frac{1}{Z}\sum_i E_i^2e^{-\beta E_i}
+ =
+ \frac{1}{Z}\frac{\partial^2 Z}{\partial\beta^2}.
+ \label{eq:sm5-second-energy-moment}
+\end{equation}وبالتالي يكون تباين الطاقة \begin{align}
+ (\Delta E)^2
+ &=
+ \langle E^2\rangle-\langle E\rangle^2 \notag\\
+ &=
+ \frac{1}{Z}\frac{\partial^2Z}{\partial\beta^2}
+ -
+ \frac{1}{Z^2}
+ \left(\frac{\partial Z}{\partial\beta}\right)^2 \notag\\
+ &=
+ \frac{\partial^2\log Z}{\partial\beta^2}
+ =
+ -\frac{\partial\langle E\rangle}{\partial\beta}.
+ \label{eq:sm5-energy-variance-beta}
+\end{align}ومرة أخرى، تصبح كمية قابلة للرصد تبدو معقدة مشتقةً من \(\log Z\).
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_10.png}\caption{المشتقة الثانية بالنسبة إلى \(\beta\) من \(\log Z\)، وهي تمثل تباين الطاقة.}\lectureframe{01:29:00}\end{figure}
+
+\subsection{السعة الحرارية ومقدار التقلبات}
+
+في وحدات المحاضرة، \(T=1/\beta\)، لذا \begin{equation}
+ -\frac{\partial}{\partial\beta}
+ =
+ T^2\frac{\partial}{\partial T}.
+ \label{eq:sm5-beta-temperature-derivative}
+\end{equation}وعند ثبات الحجم، نعرّف السعة الحرارية للعينة كلها على النحو الآتي: \begin{equation}
+ C_V\equiv
+ \left(\frac{\partial\langle E\rangle}{\partial T}\right)_V.
+ \label{eq:sm5-heat-capacity}
+\end{equation}وتصبح المعادلة \eqref{eq:sm5-energy-variance-beta} \begin{equation}
+ \boxed{(\Delta E)^2=T^2C_V}
+ \qquad (k_B=1).
+ \label{eq:sm5-energy-fluctuation-lecture-units}
+\end{equation}أما بالنسبة إلى درجة حرارة المختبر \(T_K\)، حيث \(\beta=(k_BT_K)^{-1}\)، فنحصل على \begin{equation}
+ \boxed{(\Delta E)^2=k_BT_K^2C_V}.
+ \label{eq:sm5-energy-fluctuation-laboratory}
+\end{equation}
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.90\textwidth]{lecture_05_figure_11.png}\caption{التحويل من المشتقة بالنسبة إلى \(\beta\) إلى السعة الحرارية عند حجم ثابت، بما في ذلك إعادة العامل \(k_B\) إلى الصيغة.}\lectureframe{01:31:10}\end{figure}
+
+\begin{classroomqa}\audiencequestion{هل يجب أن تُحدَّد المشتقة عند حجم ثابت بدلًا من ضغط ثابت؟}\lecturerresponse{نعم. فهذا الاشتقاق القانوني يُبقي معاملات الضبط الخارجية للهاملتوني ثابتة، بما فيها \(V\). والكمية الناتجة هي \(C_V\). أما مجموعة الضغط الثابت فتسمح بتقلب الحجم والشغل، وتتطلب الكمون الديناميكي الحراري الموافق؛ ولا يمكن ببساطة استبدال \(C_V\) بـ \(C_P\) في \eqref{eq:sm5-energy-fluctuation-laboratory}.\lecturetimestamp{01:29:01--01:29:28; 01:32:50--01:33:21}}\end{classroomqa}
+
+\begin{classroomqa}\audiencequestion{هل \(C_V\) ثابت للمادة؟}\lecturerresponse{ليس عمومًا. فقد يعتمد على درجة الحرارة والحجم والطور والتركيب. وعلاوة على ذلك، فإن \(C_V\) هنا هي السعة الحرارية للعينة بأكملها، وهي كمية شمولية. ولا نحصل على الحرارة النوعية إلا بعد القسمة على الكتلة أو عدد الجسيمات أو كمية المادة.\lecturetimestamp{01:31:47--01:32:21; 01:33:23--01:34:55}}\end{classroomqa}
+
+بالنسبة إلى مادة اعتيادية شمولية، يتناسب \(C_V\) مع \(N\)، لذا يتناسب \((\Delta E)^2\) مع \(N\)، ويتناسب \(\Delta E\) مع \(\sqrt{N}\). كما أن متوسط الطاقة نفسه يتناسب مع \(N\). لذلك، \begin{equation}
+ \frac{\Delta E}{\langle E\rangle}\sim\frac{1}{\sqrt{N}}.
+ \label{eq:sm5-relative-fluctuation-scaling}
+\end{equation}تكون التقلبات النسبية العيانية ضئيلة، في حين تظهر مباشرةً في العينات المجهرية. ويدل ظهور \(k_B\) في \eqref{eq:sm5-energy-fluctuation-laboratory} على الصلة بين الكميات الديناميكية الحرارية والطبيعة الجزيئية المتقطعة؛ وبصيغة مكافئة، يصل وحدات القياس العيانية بالعدّ على مقياس عدد أفوغادرو.
+
+ظهر الضغط والتقلبات الآن انطلاقًا من الكمية نفسها: \[
+ P=T\left(\frac{\partial\log Z}{\partial V}\right)_T,
+ \qquad
+ (\Delta E)^2=\frac{\partial^2\log Z}{\partial\beta^2}.
+\]وهذا هو الدرس المحوري. متى حُددت القيود الصحيحة، لا تعود دالة التقسيم مجرد عامل تطبيع للاحتمالات؛ فمشتقاتها تنظّم الخواص الديناميكية الحرارية القابلة للقياس في النظام.
