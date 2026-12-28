@@ -2,12 +2,12 @@
 
 [![LazyingArt banner — apps and four buddies](https://lazying.art/media/brand/lazyingart-intro.gif)](https://lazying.art)
 
-# مستودع ملاحظات محاضرات Leonard Susskind
+# مستودع ملاحظات محاضرات ليونارد سسكيند
 
 <!-- reading-languages:start -->
 ## الكتب حسب اللغة
 
-16 كتاباً من سلسلة *Theoretical Minimum* ومحاضرات ذات صلة. [اختر ملف PDF بحسب الكتاب واللغة](../README.md#final-polished-translations) أو [اقرأ في المتصفح](https://learn.lazying.art/leonardsusskind-reader.html).
+16 كتاباً من سلسلة *Theoretical Minimum* ومحاضرات ذات صلة. [اختر ملف PDF بحسب الكتاب واللغة](#final-polished-translations) أو [اقرأ في المتصفح](https://learn.lazying.art/leonardsusskind-reader.html).
 
 English · 日本語 · 中文（简体） · Français · Español · Deutsch · 中文（繁體） · 한국어 · Tiếng Việt · Русский · العربية
 
@@ -15,7 +15,7 @@ English · 日本語 · 中文（简体） · Français · Español · Deutsch �
 
 <a href="https://lachlan.lazying.art/Bunko/"><img src="../figs/bunko/icon.png" alt="Bunko" width="72"></a>
 
-اقرأ على الهاتف أو الجهاز اللوحي. تختلف اللغات المتاحة باختلاف الكتاب.
+اقرأ على الهاتف أو الجهاز اللوحي وبدّل اللغة أثناء القراءة.
 
 **[App Store](https://apps.apple.com/app/id6815137919)** · **[Google Play](https://play.google.com/store/apps/details?id=art.lazying.bunko)** · [Bunko Web](https://lachlan.lazying.art/Bunko/)
 
@@ -25,385 +25,223 @@ English · 日本語 · 中文（简体） · Français · Español · Deutsch �
 </p>
 <!-- reading-languages:end -->
 
-> بإشراف [LazyingArt LLC](https://lazying.art). المواقع: [lazying.art](https://lazying.art) و[learn.lazying.art](https://learn.lazying.art).
+أُعدّت هذه الملاحظات المستقلة بمساعدة الذكاء الاصطناعي. تضم معادلات ورسومات من السبورة وملفات LaTeX قابلة للتحرير ونصوصاً مفرّغة بتوقيتات المحاضرات. قد ترد في النصوص أخطاء في التعرّف على الكلام. هذه الملاحظات غير رسمية ولم يعتمدها المحاضر. [المصادر والرسوم](../references/editorial_revision_status.md)
 
-[![Archive](https://img.shields.io/badge/archive-active-16a34a?style=flat-square)](#)
-[![Subtitles](https://img.shields.io/badge/subtitles-.srt-2563eb?style=flat-square)](#-repo-layout)
-[![Transcripts](https://img.shields.io/badge/transcripts-markdown-0f766e?style=flat-square)](#-repo-layout)
-[![Generated Notes](https://img.shields.io/badge/generated_notes-LaTeX-f97316?style=flat-square)](#-repo-layout)
-[![PDF Outputs](https://img.shields.io/badge/outputs-PDF-a855f7?style=flat-square)](#-repo-layout)
-[![Theoretical Minimum](https://img.shields.io/badge/focus-Theoretical%20Minimum-f59e0b?style=flat-square)](#)
-
-هذا المستودع هو أرشيف لدراسة الفيزياء يتمحور حول محاضرات Leonard Susskind، ومنظومة *Theoretical Minimum* الأوسع، وملاحظات مرافقة مشتقة من النصوص المفرغة.
-
-وهو يجمع تفريغات المحاضرات، وملفات الترجمة، وملاحظات TeX المُولَّدة، وملفات PDF المجمعة، ومجلدات المقررات المُدارة يدويًا ضمن بنية أدلة مستقرة.
-
-> 📘 تُحفَظ هنا في أرشيف واحد التفريغات الكاملة للمحاضرات، وملفات الترجمة، وسير العمل الخاص بتوليد ملاحظات TeX، وملفات PDF المنشورة للمقررات.
->
-> 🛠️ أدوات التنزيل والتفريغ والأتمتة التي تحوّل الترجمات إلى ملاحظات والمستخدمة هنا تُدار في مستودع الأداة المرافق [Video2Book](https://github.com/lachlanchen/Video2Book)، وهو مضمَّن في هذا المستودع كوحدة فرعية `Video2Book/`.
-
-> **ملاحظة حول الطبعة:** النصوص الموقّتة مولّدة آليًا وقد تتضمن أخطاء في التعرّف. الكتب المجمّعة ملاحظات مرافقة مستقلة ومحررة بمساعدة الذكاء الاصطناعي من النصوص وصور السبورة؛ وليست نصوصًا حرفية أو مخطوطات أصلية لساسكيند أو طبعات معتمدة منه. يوثّق [التحرير الجاري](../references/editorial_revision_status.md) مصادر كل فصل وصوره.
+المستودع الرئيسي: [lachlanchen/leonardsusskind](https://github.com/lachlanchen/leonardsusskind) · أدوات التفريغ: [Video2Book](https://github.com/lachlanchen/Video2Book)
 
 ## 📚 الكتب المنشورة
 
-> 📷 تُستمد أغلفة المعاينة من الصفحة الأولى لملف PDF الخاص بكل مقرر حتى يظل README الجذري وبطاقات الموقع مطابقين دائمًا للنص والتخطيط المنشورين فعليًا.
->
-> 📱 كما تُنشر أيضًا إصدارات بحجم الجيب / إصدارات penguin للكتب المكتملة:
-> [Pocket-size 1.0x](../all_notes/pocket_books/) و[Pocket-size 1.2x](../all_notes/pocket_books_1_2x/).
-> هذه البنى المدمجة مضبوطة لتوفير قراءة مريحة على أجهزة الحبر الإلكتروني ذات 10 بوصات والشاشات من فئة iPad.
+ملفات PDF بحجم الجيب: [خط عادي](../all_notes/pocket_books/) · [خط كبير](../all_notes/pocket_books_1_2x/)
 
 <table>
   <tr>
-    <td colspan="4"><strong>أساسي</strong> · كلاسيكي ← كمومي ← خاص ← عام ← إحصائي ← كوسمولوجيا</td>
+    <td colspan="4"><strong>المقررات الأساسية</strong> · الميكانيكا الكلاسيكية ← ميكانيكا الكم ← النسبية الخاصة ← النسبية العامة ← الميكانيكا الإحصائية ← علم الكونيات</td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum"><img src="../figs/readme-covers/classical_mechanics_theoretical_minimum.png" width="170" alt="Classical Mechanics Theoretical Minimum cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum"><img src="../figs/readme-covers/classical_mechanics_theoretical_minimum.png" width="170" alt="الميكانيكا الكلاسيكية"></a><br>
       <strong>الميكانيكا الكلاسيكية</strong><br>
-      <sub>خريف 2011 Theoretical Minimum</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <sub>خريف 2011 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-stanford-partial"><img src="../figs/readme-covers/classical_mechanics_stanford_partial.png" width="170" alt="Classical Mechanics Stanford partial cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-stanford-partial"><img src="../figs/readme-covers/classical_mechanics_stanford_partial.png" width="170" alt="الميكانيكا الكلاسيكية"></a><br>
       <strong>الميكانيكا الكلاسيكية</strong><br>
-      <sub>تشغيل Stanford جزئي</sub>
+      <sub>جزء من مقرر ستانفورد</sub>
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum"><img src="../figs/readme-covers/quantum_mechanics_theoretical_minimum.png" width="170" alt="Quantum Mechanics cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum"><img src="../figs/readme-covers/quantum_mechanics_theoretical_minimum.png" width="170" alt="ميكانيكا الكم"></a><br>
       <strong>ميكانيكا الكم</strong><br>
-      <sub>شتاء 2012 Theoretical Minimum</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <sub>شتاء 2012 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-modern-physics-stanford"><img src="../figs/readme-covers/quantum_mechanics_modern_physics_stanford_first_page.png" width="170" alt="Quantum Mechanics Modern Physics Stanford cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-modern-physics-stanford"><img src="../figs/readme-covers/quantum_mechanics_modern_physics_stanford_first_page.png" width="170" alt="ميكانيكا الكم"></a><br>
       <strong>ميكانيكا الكم</strong><br>
-      <sub>شتاء 2012 Modern Physics Stanford</sub>
+      <sub>شتاء 2012 · الفيزياء الحديثة في ستانفورد</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum"><img src="../figs/readme-covers/special_relativity_theoretical_minimum.png" width="170" alt="Special Relativity cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum"><img src="../figs/readme-covers/special_relativity_theoretical_minimum.png" width="170" alt="النسبية الخاصة"></a><br>
       <strong>النسبية الخاصة</strong><br>
-      <sub>ربيع 2012 Theoretical Minimum</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <sub>ربيع 2012 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum"><img src="../figs/readme-covers/general_relativity_theoretical_minimum.png" width="170" alt="General Relativity cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum"><img src="../figs/readme-covers/general_relativity_theoretical_minimum.png" width="170" alt="النسبية العامة"></a><br>
       <strong>النسبية العامة</strong><br>
-      <sub>خريف 2012 Theoretical Minimum</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <sub>خريف 2012 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-einstein-2008"><img src="../figs/readme-covers/general_relativity_2008_fall_einsteins_general_theory_of_relativity_first_page.png" width="170" alt="General Relativity 2008 cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-einstein-2008"><img src="../figs/readme-covers/general_relativity_2008_fall_einsteins_general_theory_of_relativity_first_page.png" width="170" alt="النسبية العامة"></a><br>
       <strong>النسبية العامة</strong><br>
-      <sub>خريف 2008 نظرية أينشتاين العامة</sub>
+      <sub>خريف 2008 · نظرية أينشتاين في النسبية العامة</sub>
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum"><img src="../figs/readme-covers/statistical_mechanics_theoretical_minimum_first_page.png" width="170" alt="Statistical Mechanics and Thermodynamics cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum"><img src="../figs/readme-covers/statistical_mechanics_theoretical_minimum_first_page.png" width="170" alt="الميكانيكا الإحصائية"></a><br>
       <strong>الميكانيكا الإحصائية</strong><br>
-      <sub>ربيع 2013 Theoretical Minimum</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <sub>ربيع 2013 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum"><img src="../figs/readme-covers/cosmology_theoretical_minimum_first_page.png" width="170" alt="Cosmology Theoretical Minimum cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum"><img src="../figs/readme-covers/cosmology_theoretical_minimum_first_page.png" width="170" alt="علم الكونيات"></a><br>
       <strong>علم الكونيات</strong><br>
-      <sub>شتاء 2013 Theoretical Minimum</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <sub>شتاء 2013 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy"><img src="../figs/readme-covers/cosmology_legacy.png" width="170" alt="Cosmology legacy cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy"><img src="../figs/readme-covers/cosmology_legacy.png" width="170" alt="علم الكونيات"></a><br>
       <strong>علم الكونيات</strong><br>
-      <sub>تشغيل تراثي شتاء 2009</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <sub>شتاء 2009</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="4"><strong>تكميلي</strong> · كمومي ← خاص ← عام ← إحصائي ← كوسمولوجيا</td>
+    <td colspan="4"><strong>المقررات التكميلية</strong> · فيزياء الكم · فيزياء الجسيمات · نظرية الأوتار · بوزون هيغز</td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics"><img src="../figs/readme-covers/advanced_quantum_mechanics.png" width="170" alt="Advanced Quantum Mechanics cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics"><img src="../figs/readme-covers/advanced_quantum_mechanics.png" width="170" alt="ميكانيكا الكم المتقدمة"></a><br>
       <strong>ميكانيكا الكم المتقدمة</strong><br>
-      <sub>كتاب مقرر تكميلي</sub>
+      <sub>خريف 2013</sub>
       <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1"><img src="../figs/readme-covers/quantum_entanglement_part_1.png" width="170" alt="Quantum Entanglement Part 1 cover"></a><br>
-      <strong>التشابك الكمي</strong><br>
-      <sub>الجزء 1</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1"><img src="../figs/readme-covers/quantum_entanglement_part_1.png" width="170" alt="التشابك الكمي: الجزء الأول"></a><br>
+      <strong>التشابك الكمي: الجزء الأول</strong><br>
+      <sub>خريف 2006</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3"><img src="../figs/readme-covers/quantum_entanglement_part_3.png" width="170" alt="Quantum Entanglement Part 3 cover"></a><br>
-      <strong>التشابك الكمي</strong><br>
-      <sub>الجزء 3</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts"><img src="../figs/readme-covers/particle_physics_1_basic_concepts.png" width="170" alt="Particle Physics 1 cover"></a><br>
-      <strong>فيزياء الجسيمات 1</strong><br>
-      <sub>المفاهيم الأساسية</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
-    </td>
-    <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model"><img src="../figs/readme-covers/particle_physics_2_standard_model.png" width="170" alt="Particle Physics 2 cover"></a><br>
-      <strong>فيزياء الجسيمات 2</strong><br>
-      <sub>النموذج المعياري</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
-    </td>
-    <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification"><img src="../figs/readme-covers/particle_physics_3_supersymmetry_and_grand_unification.png" width="170" alt="Particle Physics 3 cover"></a><br>
-      <strong>فيزياء الجسيمات 3</strong><br>
-      <sub>التناظر الفائق والتوحيد العظيم</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3"><img src="../figs/readme-covers/quantum_entanglement_part_3.png" width="170" alt="التشابك الكمي: الجزء الثالث"></a><br>
+      <strong>التشابك الكمي: الجزء الثالث</strong><br>
+      <sub>خريف 2006</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory"><img src="../figs/readme-covers/topics_in_string_theory_first_page.png" width="170" alt="Topics in String Theory cover"></a><br>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts"><img src="../figs/readme-covers/particle_physics_1_basic_concepts.png" width="170" alt="فيزياء الجسيمات 1: المفاهيم الأساسية"></a><br>
+      <strong>فيزياء الجسيمات 1: المفاهيم الأساسية</strong><br>
+      <sub>خريف 2009</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model"><img src="../figs/readme-covers/particle_physics_2_standard_model.png" width="170" alt="فيزياء الجسيمات 2: النموذج القياسي"></a><br>
+      <strong>فيزياء الجسيمات 2: النموذج القياسي</strong><br>
+      <sub>شتاء 2010</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification"><img src="../figs/readme-covers/particle_physics_3_supersymmetry_and_grand_unification.png" width="170" alt="فيزياء الجسيمات 3: التناظر الفائق والتوحيد العظيم"></a><br>
+      <strong>فيزياء الجسيمات 3: التناظر الفائق والتوحيد العظيم</strong><br>
+      <sub>ربيع 2010</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory"><img src="../figs/readme-covers/topics_in_string_theory_first_page.png" width="170" alt="موضوعات في نظرية الأوتار"></a><br>
       <strong>موضوعات في نظرية الأوتار</strong><br>
-      <sub>مجموعة الكوسمولوجيا والثقوب السوداء</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <sub>شتاء 2011</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory"><img src="../figs/readme-covers/string_theory_and_m_theory.png" width="170" alt="String Theory and M-Theory cover"></a><br>
-      <strong>نظرية الأوتار وM-Theory</strong><br>
-      <sub>كتاب مقرر تكميلي</sub>
-      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ru">Русский</a></sub><!-- /edition-links -->
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory"><img src="../figs/readme-covers/string_theory_and_m_theory.png" width="170" alt="نظرية الأوتار ونظرية M"></a><br>
+      <strong>نظرية الأوتار ونظرية M</strong><br>
+      <sub>خريف 2010</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
     <td align="center">
-      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson"><img src="../figs/readme-covers/demystifying_the_higgs_boson.png" width="170" alt="Demystifying the Higgs Boson cover"></a><br>
-      <strong>تبسيط بوزون هيغز</strong><br>
-      <sub>كتاب لمحاضرة واحدة</sub>
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson"><img src="../figs/readme-covers/demystifying_the_higgs_boson.png" width="170" alt="فهم بوزون هيغز"></a><br>
+      <strong>فهم بوزون هيغز</strong><br>
+      <sub>صيف 2012</sub>
       <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
     </td>
   </tr>
 </table>
 
-## ✨ ما الذي يوفّره هذا المستودع
+## 🗂️ دليل المواد
 
-- ملفات PDF الخاصة بالمقررات ومواد LaTeX المُدارة يدويًا الموجودة في مجلدات `core_*` و`supplemental_*`.
-- طبقة تفريغ مزدوجة لأرشيف المحاضرات:
-  - `subtitles/` لملفات `.srt`
-  - `markdown/` للتفريغات النصية بصيغة Markdown والممهورة بالطوابع الزمنية
-- خط أنابيب من النص المفرغ إلى TeX داخل `generated_course_notes/`.
-- الوحدة الفرعية `Video2Book/` لتنزيل القوائم التشغيلية، والتفريغ، وأتمتة تحويل الترجمات إلى ملاحظات.
-- مواد مرافقة مستوردة داخل `theoretical_minimum_companion_notes/`.
-- قوالب LaTeX قابلة لإعادة الاستخدام في `template/kaobook` و`template/tuftle`.
+| 📚 المادة | 📍 المسار | 🧾 المحتوى |
+|---|---|---|
+| كتب المقررات الكاملة | [`all_notes/`](../all_notes/) | ملف PDF موحّد لكل دورة من المقرر، مع نسخة بحجم الجيب في `pocket_books/` وأخرى بخط كبير في `pocket_books_1_2x/`. |
+| مجلدات المقررات | `core_*`, `supplemental_*` | ملفات PDF المنشورة وملفات README للمقررات وبعض الفصول المنفردة بصيغة PDF وملاحظات قديمة أُعدّت يدوياً. |
+| الملاحظات القابلة للتحرير | [`generated_course_notes/`](../generated_course_notes/) | ملفات TeX لكل محاضرة ولقطات جرت مراجعتها وسجلات التدقيق وملفات PDF للفصول والملفات المصدرية للكتاب الكامل. |
+| النصوص المفرّغة مع التوقيت | [`markdown/`](../markdown/) | ملفات Markdown قابلة للبحث ومرتبة حسب المحاضرة. |
+| النصوص المصاحبة للفيديو | [`subtitles/`](../subtitles/) | ملفات `.srt` المطابقة لتسجيلات المحاضرات. |
+| الملاحظات المرافقة والأرشيفية | [`theoretical_minimum_companion_notes/`](../theoretical_minimum_companion_notes/), [`the_theoretical_minimum/`](../the_theoretical_minimum/) | ملفات TeX المستوردة ووحدة فرعية للمصادر ذات الصلة ومجموعات قديمة محفوظة في مجلدات المقررات. |
+| الأدوات والقوالب | [`Video2Book/`](../Video2Book/), [`scripts/`](../scripts/), [`template/`](../template/) | برامج لتنزيل قوائم التشغيل والتفريغ وإعداد الملاحظات ونشرها، وقوالب LaTeX. |
 
-النسخة الإنجليزية هي README المعتمد. وتوجد الترجمات في `i18n/` وقد تتأخر عن الملف الإنجليزي.
+تتبع النصوص المفرّغة وملفات الترجمة والملاحظات المولّدة الترتيب نفسه: `core/` أو `supplementary/`، ثم الموضوع ودورة المقرر والمحاضرة. يحتوي مجلد المقرر عادةً على `chapters/` و`figures/` و`course.tex` والملف الموحّد `course.pdf`.
 
-## 🎬 قائمة التشغيل المصدرية
+ملف README الإنجليزي هو المرجع. قد تتأخر الترجمة في [`i18n/`](../i18n/) قليلاً عن تحديث النص الإنجليزي.
 
-الأرشيف الرئيسي للنصوص المفرغة وملفات الترجمة في هذا المستودع مشتق من قائمة تشغيل YouTube التالية:
+## 🎬 المحاضرات الأصلية
+
+تستند معظم النصوص المفرّغة إلى قائمة التشغيل التالية على YouTube:
 
 - <https://www.youtube.com/playlist?list=PLERGeJGfknBTR_nXt5QL88xJF5LhDZBnG>
 
-## 🗂️ تخطيط المستودع
+## 🚀 البناء والأتمتة
 
-<table>
-  <colgroup>
-    <col style="width: 33%">
-    <col style="width: 33%">
-    <col style="width: 34%">
-  </colgroup>
-  <thead>
-    <tr>
-      <th>📚 الطبقة</th>
-      <th>📍 المسار الرئيسي</th>
-      <th>🧾 ما الذي تحتويه</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>مجلدات المقررات المُدارة يدويًا</td>
-      <td><code>core_*</code>, <code>supplemental_*</code></td>
-      <td>مجلدات مقررات موجهة للقارئ، وملفات PDF منشورة، وملفات README، ومصادر LaTeX مختارة.</td>
-    </tr>
-    <tr>
-      <td>الترجمات</td>
-      <td><code>subtitles/</code></td>
-      <td>ملفات ترجمة المحاضرات بصيغة <code>.srt</code>.</td>
-    </tr>
-    <tr>
-      <td>التفريغات النصية بصيغة Markdown</td>
-      <td><code>markdown/</code></td>
-      <td>تفريغات محاضرات ممهورة زمنيًا تُستخدم للقراءة والبحث وتوليد الملاحظات.</td>
-    </tr>
-    <tr>
-      <td>مصادر الملاحظات المُولَّدة</td>
-      <td><code>generated_course_notes/</code></td>
-      <td>فصول TeX مشتقة من التفريغات، وأشكال، وطلبات، ومواد بناء المقررات.</td>
-    </tr>
-    <tr>
-      <td>ملفات PDF المُولَّدة والمنشورة</td>
-      <td><code>supplemental_*/</code></td>
-      <td>المخرجات المنشورة المعتمدة للمقررات المُولَّدة المكتملة، باستخدام اسم ملف PDF مدمج خاص بكل مقرر بالإضافة إلى ملفات <code>lecture_XX.pdf</code>.</td>
-    </tr>
-    <tr>
-      <td>نواتج البناء القديمة</td>
-      <td><code>core_cosmology/cosmology_ch10/artifacts/</code></td>
-      <td>مخرجات بناء محتفظ بها للمشروع الفرعي الأقدم الخاص بالفصل العاشر من الكوسمولوجيا.</td>
-    </tr>
-    <tr>
-      <td>الملاحظات المرافقة</td>
-      <td><code>theoretical_minimum_companion_notes/</code></td>
-      <td>ملاحظات TeX مرافقة مستوردة ومشتقة من مشروع <code>weka511/tm</code>.</td>
-    </tr>
-    <tr>
-      <td>القوالب والمواد المشتركة</td>
-      <td><code>template/</code>, <code>figs/</code>, <code>the_theoretical_minimum/</code>, <code>Video2Book/</code></td>
-      <td>قوالب LaTeX، وهوية/أصول مشتركة، ونسخة الوحدة الفرعية ذات الصلة، ووحدة الأتمتة الخاصة بالتنزيل والتفريغ.</td>
-    </tr>
-  </tbody>
-</table>
-
-داخل `subtitles/` و`markdown/` و`generated_course_notes/`، تُنظَّم المواد بحسب المسار (`core/` أو `supplementary/`)، ثم الموضوع، ثم تشغيل المقرر.
-
-بالنسبة للملاحظات المُولَّدة، يحتوي مجلد كل مقرر عادةً على:
-
-- `chapters/` لملفات TeX الخاصة بكل محاضرة وملفات PDF الخاصة بكل محاضرة
-- `figures/` لإطارات المحاضرات المستخرجة وأصول الأشكال
-- `course.tex` و`course.pdf` لكتاب المقرر الكامل المدمج
-
-## 🧭 مجلدات المقررات الجذرية
-
-| 🏷️ المجموعة | 📂 المجلدات |
-|---|---|
-| أساسي | `core_classical_mechanics`, `core_quantum_mechanics`, `core_special_relativity`, `core_general_relativity`, `core_cosmology`, `core_statistical_mechanics` |
-| تكميلي | `supplemental_advanced_quantum`, `supplemental_cosmology_and_black_holes`, `supplemental_higgs_boson`, `supplemental_particle_physics_1`, `supplemental_particle_physics_2`, `supplemental_particle_physics_3`, `supplemental_quantum_entanglement`, `supplemental_relativity`, `supplemental_string_theory` |
-
-## 🚀 كيفية استخدام المستودع
-
-### 📖 قراءة الملاحظات المنشورة
-
-افتح ملفات PDF داخل مجلد المقرر ذي الصلة، على سبيل المثال:
-
-- `../core_classical_mechanics/2011_fall_theoretical_minimum/classical_mechanics_theoretical_minimum.pdf`
-- `../core_classical_mechanics/2011_fall_modern_physics_stanford_partial/classical_mechanics_stanford_partial.pdf`
-- `../core_quantum_mechanics/2012_winter_theoretical_minimum/quantum_mechanics_theoretical_minimum.pdf`
-- `../core_quantum_mechanics/2012_winter_modern_physics_stanford/quantum_mechanics_modern_physics_stanford.pdf`
-- `../core_special_relativity/2012_spring_theoretical_minimum/special_relativity_theoretical_minimum.pdf`
-- `../core_general_relativity/2012_fall_theoretical_minimum/general_relativity_theoretical_minimum.pdf`
-- `../core_cosmology/2013_winter_theoretical_minimum/cosmology_theoretical_minimum.pdf`
-- `../core_cosmology/2009_winter_legacy_cosmology/cosmology_legacy.pdf`
-- `../core_statistical_mechanics/lesson_1.pdf`
-- `../supplemental_advanced_quantum/advanced_quantum_mechanics.pdf`
-- `../supplemental_cosmology_and_black_holes/topics_in_string_theory.pdf`
-- `../supplemental_higgs_boson/demystifying_the_higgs_boson.pdf`
-- `../supplemental_particle_physics_1/particle_physics_1_basic_concepts.pdf`
-- `../supplemental_particle_physics_2/particle_physics_2_standard_model.pdf`
-- `../supplemental_particle_physics_3/particle_physics_3_supersymmetry_and_grand_unification.pdf`
-- `../supplemental_quantum_entanglement/quantum_entanglement_part_1.pdf`
-- `../supplemental_quantum_entanglement/quantum_entanglement_part_3.pdf`
-- `../supplemental_string_theory/string_theory_and_m_theory.pdf`
-
-### 📝 قراءة النصوص المفرغة مباشرة
-
-استخدم:
-
-- `../subtitles/` للقراءة بأسلوب الترجمة والحفاظ على الدقة الزمنية
-- `../markdown/` لمراجعة النص، والبحث، وتوليد الملاحظات
-
-### ⬇️ تحديث قائمة التشغيل المصدرية
-
-استخدم الغلاف الأب، الذي يفوض التنفيذ إلى الوحدة الفرعية `Video2Book`:
+استنسخ المستودع الرئيسي مع وحداته الفرعية:
 
 ```bash
-./scripts/download_susskind_playlist.sh
+git clone --recurse-submodules git@github.com:lachlanchen/leonardsusskind.git
+cd leonardsusskind
+git submodule update --init --recursive
 ```
 
-### 🎙️ تشغيل طابور التفريغ
-
-استخدم الأغلفة الأبوية، التي تفوض التنفيذ إلى الوحدة الفرعية `Video2Book`:
+تستدعي البرامج النصية التي تُشغّل من جذر المستودع الأدوات المشتركة في الوحدة الفرعية `Video2Book/`:
 
 ```bash
+# Download or refresh the source playlist.
+./scripts/download_susskind_playlist.sh
+
+# Run transcription and its monitor.
 ./scripts/start_transcription_tmux.sh
 ./scripts/start_transcription_monitor_tmux.sh
-```
 
-### 🧪 العمل على الملاحظات المشتقة من النصوص المفرغة
-
-تقع مساحة عمل الملاحظات المُولَّدة تحت:
-
-- `../generated_course_notes/`
-
-داخل كل تشغيل مقرر:
-
-- يحتوي `chapters/` على مجلد واحد لكل محاضرة
-- يحتوي كل مجلد محاضرة على فصل TeX الخاص بها وملف PDF المجمّع للمحاضرة
-- `course.pdf` هو ملف PDF الكامل المدمج لذلك التشغيل
-
-شغّل منسّق الملاحظات عبر الأغلفة الأبوية، التي تفوض التنفيذ إلى الوحدة الفرعية `Video2Book`:
-
-```bash
+# Curate lecture-by-lecture TeX notes and monitor the queue.
 ./scripts/start_course_notes_tmux.sh
 ./scripts/start_course_notes_monitor_tmux.sh
-```
 
-### 📘 تصدير ملفات PDF مدمجة بصيغة الجيب
-
-ولّد نسخًا بحجم يدوي 6x9 بوصات من ملفات LaTeX الخاصة بالمقررات المُولَّدة المكتملة:
-
-```bash
+# Export compact 6x9-inch or A5 editions.
 ./scripts/export_course_pocket_pdfs.sh
 ./scripts/export_course_pocket_pdfs.sh --size a5 --suffix a5
-```
 
-تُكتب المخرجات افتراضيًا إلى `../all_notes/pocket_books/<course>_pocket.pdf` (أسماء ملفات
-معتمدة، مع لاحقة مخصصة اختيارية عبر `--suffix`).
-
-### 📚 العمل على الملاحظات المرافقة المستوردة
-
-```bash
+# Rebuild the imported companion notes.
 ./theoretical_minimum_companion_notes/build_all.sh
 ```
 
-## 🤝 التعاون
+## 🤝 المساهمة
 
-نرحب بالمساهمات التي تحسّن الجودة الرياضية والوضوح وحفظ المواد الدراسية المرتبطة بـ Leonard Susskind.
+نرحب بالمساهمات التي تحسّن الدقة الرياضية ووضوح النص وحفظ المصادر الأصلية.
 
-تشمل مجالات الأولوية:
+- صحّح المصطلحات الفيزيائية ونسبة الكلام إلى المتحدثين والتوقيتات في `subtitles/` أو `markdown/`.
+- راجع الاشتقاقات والصياغة والتنسيق والإحالات في `generated_course_notes/`.
+- تحقّق من لقطات الفيديو وأعد كتابة معادلات السبورة أو رسم المخططات باستخدام TikZ.
+- وثّق مصادر المواد واربط بين المحاضرات والكتب والملاحظات القديمة ذات الصلة.
 
-- تنظيف النصوص المفرغة
-  - إصلاح إسناد المتحدث
-  - إصلاح الطوابع الزمنية
-  - تصحيح المصطلحات الفيزيائية والأسماء والرموز
-- تحسين TeX
-  - تحويل النصوص المفرغة إلى عرض رياضي أوضح
-  - تحسين البنية والطباعة والإحالات المرجعية المتقاطعة
-  - صقل الفصول المُولَّدة لتصبح ملاحظات مقررات متينة
-- العمل على الأشكال والمعادلات
-  - التحقق من إطارات المحاضرات المستخرجة
-  - إعادة رسم المخططات باستخدام TikZ
-  - تحويل معادلات السبورة إلى LaTeX موثوق
-- أعمال أرشفة فيزيائية أوسع
-  - تحسين المواد المرافقة لـ *Theoretical Minimum*
-  - ربط محاضرات Susskind والكتب ومجموعات الملاحظات ذات الصلة
-  - المساعدة في نشر هذا الجسد من تعليم الفيزياء وحفظه بمسؤولية
+خصّص كل مساهمة لموضوع واحد وحدّد المقرر والمحاضرة بدقة. أرفق توقيت المقطع أو نتائج البناء عند الحاجة.
 
-ينبغي أن تستخدم المساهمات التزامات مركزة وأن تحدد بدقة المجلدات أو النصوص المفرغة أو تشغيلات المقررات التي تغيرت.
+## 🙏 شكر وتقدير
 
-## 🙏 الشكر والتقدير
-
-- Leonard Susskind على المحتوى الأصلي للمحاضرات.
-- تنسيق المستودع وأدوات النشر: [LazyingArt LLC](https://lazying.art)
-- Simon Crase على مستودع الملاحظات المرافقة المستورد إلى `../theoretical_minimum_companion_notes/`.
-- مستودع مصدر الملاحظات المرافقة: <https://github.com/weka511/tm>
-- مصادر الملاحظات المرجعية الموجودة:
-  - <https://www.lapasserelle.com/general_relativity/>
-  - <https://www.lapasserelle.com/cosmology/>
-  - <https://www.lapasserelle.com/statistical_mechanics/>
-- ملاحظة المصدر الخاصة بمجموعات PDF الأقدم المشتقة من La Passerelle:
-  - [`../references/lapasserelle_susskind_pdf_provenance.md`](../references/lapasserelle_susskind_pdf_provenance.md)
+- لليونارد سسكيند على المحاضرات الأصلية والتدريس.
+- لشركة [LazyingArt LLC](https://lazying.art) على تنظيم المستودع وتوفير أدوات النشر.
+- لسايمون كريس ومشروع [`weka511/tm`](https://github.com/weka511/tm) على الملاحظات المرافقة المستوردة.
+- لمؤسسة La Passerelle وأندريه كابان على الملاحظات القديمة المحفوظة هنا حول [النسبية العامة](https://www.lapasserelle.com/general_relativity/) و[علم الكونيات](https://www.lapasserelle.com/cosmology/) و[الميكانيكا الإحصائية](https://www.lapasserelle.com/statistical_mechanics/). [سجل المصادر](../references/lapasserelle_susskind_pdf_provenance.md)
 
 ## ❤️ الدعم
+
+الأرشيف متاح مجاناً، والدعم اختياري.
 
 <!-- support:start -->
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/lachlanchen)
@@ -414,12 +252,37 @@ English · 日本語 · 中文（简体） · Français · Español · Deutsch �
 
 ## الترخيص
 
-هذا المستودع مرخّص بموجب GNU General Public License v3.0. انظر [LICENSE](../LICENSE).
+يخضع هذا المستودع لرخصة GNU General Public License v3.0. راجع [LICENSE](../LICENSE).
 
 <!-- polished-translations:start -->
-## طبعات PDF
+<a name="final-polished-translations"></a>
 
-[طبعات PDF](../README.md#pdf-editions)
+## إصدارات PDF
+
+**تتوفر الكتب الـ16 جميعها بـ11 لغة، منها الإنجليزية.**
+
+اختر لغة للقراءة في المتصفح. ستجد في القارئ أيضاً رابطاً مباشراً لملف PDF.
+
+| الكتاب | English | 日本語 | 中文（简体） | Français | Español | Deutsch | 中文（繁體） | 한국어 | Tiếng Việt | Русский | العربية |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| فهم بوزون هيغز (صيف 2012) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=ar) |
+| ميكانيكا الكم المتقدمة (خريف 2013) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=ar) |
+| التشابك الكمي: الجزء الأول (خريف 2006) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=ar) |
+| التشابك الكمي: الجزء الثالث (خريف 2006) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=ar) |
+| فيزياء الجسيمات 1: المفاهيم الأساسية (خريف 2009) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=ar) |
+| فيزياء الجسيمات 2: النموذج القياسي (شتاء 2010) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=ar) |
+| فيزياء الجسيمات 3: التناظر الفائق والتوحيد العظيم (ربيع 2010) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=ar) |
+| موضوعات في نظرية الأوتار (شتاء 2011) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=ar) |
+| نظرية الأوتار ونظرية M (خريف 2010) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=ar) |
+| الميكانيكا الكلاسيكية (خريف 2011) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=ar) |
+| ميكانيكا الكم (شتاء 2012) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=ar) |
+| النسبية الخاصة (ربيع 2012) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=ar) |
+| النسبية العامة (خريف 2012) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=ar) |
+| الميكانيكا الإحصائية (ربيع 2013) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=ar) |
+| علم الكونيات (شتاء 2013) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=ar) |
+| علم الكونيات (شتاء 2009) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=en) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=ja) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=zh) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=fr) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=es) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=de) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=zh-Hant) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=ko) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=vi) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=ru) | [اقرأ](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=ar) |
+
+[ملاحظات على الإصدارات](../references/POLISHED_TRANSLATIONS.md)
 <!-- polished-translations:end -->
 
 <!-- reading-citation:start -->

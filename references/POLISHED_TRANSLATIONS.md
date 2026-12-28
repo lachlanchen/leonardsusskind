@@ -1,16 +1,16 @@
 # Final Polished Multilingual Editions
 
-This queue translates the **accepted editorial TeX**, never `draft.tex`, OCR,
-legacy unpolished PDFs, or the earlier duplicate lecture runs. It includes the
-15-course editorial queue and its completed eight-chapter Cosmology pilot: 16
-books and 145 chapters. Japanese and Simplified Chinese are complete. The next
-sequence adds French, Spanish, German, Traditional Chinese, Korean, Vietnamese,
-Russian and Arabic, one complete language at a time.
+All [16 books](../README.md#pdf-editions) are available in English, Japanese,
+Simplified Chinese, French, Spanish, German, Traditional Chinese, Korean,
+Vietnamese, Russian and Arabic. The collection contains 16 English originals
+and 160 translated PDFs. Each edition can be read on its own in the
+[PDF reader](https://learn.lazying.art/leonardsusskind-reader.html).
+[Bunko](https://lachlan.lazying.art/Bunko/) also lets you switch languages
+between aligned passages.
 
-Each language is an **independent, normally readable book**, not an interlinear
-export. The original English edition remains unchanged. Bunko also uses aligned
-English/Japanese/Chinese paragraph layers; LazyLearn links to every validated
-standalone PDF. These reader exports do not replace the standalone translations.
+The translations use the **accepted editorial TeX** for 145 chapters, not
+`draft.tex`, OCR, legacy unpolished PDFs or duplicate lecture runs. The
+original English editions remain unchanged.
 
 The short Higgs book was the first Japanese/Chinese pilot. Each added language
 must pass the same structural, semantic and PDF gates before publication. These are
@@ -48,7 +48,8 @@ error-free translation throughout a book.
    receive up to two source-bound, paragraph-only semantic repairs followed by
    a fresh review. Unresolved issues block that language's publication, not the
    remaining chapters or later books, and never create an available download.
-7. Update the README availability table, with PDF links only for validated output.
+7. Refresh the cover links and PDF tables in the English README and all ten
+   translations from the same catalogue. Only validated editions get links.
 
 No source English file is overwritten. Per-language output is under
 `translations/<course-id>/<language>/`; intermediate requests, caches, usage logs,

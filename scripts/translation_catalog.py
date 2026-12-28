@@ -5,10 +5,10 @@ import html
 import json
 from pathlib import Path
 import re
+from typing import NamedTuple
 from urllib.parse import urlencode
 
 import polished_translation as pipeline
-from publish_generated_course_pdf import CANONICAL_FILENAMES
 
 ROOT = Path(__file__).resolve().parents[1]
 READER = pipeline.PDF_READER
@@ -43,37 +43,37 @@ def citation_block(locale):
 NOTICES = {
     'en': ('Books by Language',
          '16 books from the *Theoretical Minimum* and related lectures. [Choose a PDF by book and language]({table}), or [open the online PDF reader]({reader}).',
-         'Read in Bunko', 'Read on your phone or tablet. The languages you can select depend on the book.'),
+         'Read in Bunko', 'Read on your phone or tablet and switch languages as you go.'),
     'ja': ('言語別の書籍',
          '『Theoretical Minimum』と関連講義の全16冊。[書名と言語からPDFを選ぶ]({table})、または[ブラウザーで読む]({reader})。',
-         'Bunkoで読む', 'スマートフォンやタブレットで読めます。選べる言語は書籍によって異なります。'),
+         'Bunkoで読む', 'スマートフォンやタブレットで、言語を切り替えながら読めます。'),
     'zh-Hans': ('按语言阅读',
          '《Theoretical Minimum》及相关讲座共 16 册。[按书名和语言选择 PDF]({table})，或[在线阅读]({reader})。',
-         '在 Bunko 中阅读', '可在手机或平板上阅读。可选语言因书而异。'),
+         '在 Bunko 中阅读', '在手机或平板上阅读，随时切换语言。'),
     'zh-Hant': ('依語言閱讀',
          '《Theoretical Minimum》及相關講座共 16 冊。[依書名與語言選擇 PDF]({table})，或[線上閱讀]({reader})。',
-         '在 Bunko 閱讀', '可在手機或平板上閱讀。各書提供的語言不同。'),
+         '在 Bunko 閱讀', '在手機或平板上閱讀，隨時切換語言。'),
     'de': ('Bücher nach Sprache',
          '16 Bücher zu *Theoretical Minimum* und verwandten Vorlesungen. [PDF nach Buch und Sprache wählen]({table}) oder [im Browser lesen]({reader}).',
-         'In Bunko lesen', 'Auf dem Smartphone oder Tablet lesen. Die Sprachauswahl hängt vom Buch ab.'),
+         'In Bunko lesen', 'Auf dem Smartphone oder Tablet lässt sich die Sprache beim Lesen wechseln.'),
     'es': ('Libros por idioma',
          '16 libros de *Theoretical Minimum* y cursos relacionados. [Elige un PDF por libro e idioma]({table}) o [lee en el navegador]({reader}).',
-         'Lee en Bunko', 'Lee en el móvil o la tableta. Los idiomas disponibles dependen de cada libro.'),
+         'Lee en Bunko', 'Lee en el móvil o la tableta y cambia de idioma cuando quieras.'),
     'fr': ('Livres par langue',
          '16 livres issus de *Theoretical Minimum* et de cours connexes. [Choisir un PDF par livre et par langue]({table}) ou [lire dans le navigateur]({reader}).',
-         'Lire dans Bunko', 'Lisez sur téléphone ou tablette. Les langues proposées varient selon le livre.'),
+         'Lire dans Bunko', 'Sur téléphone ou tablette, changez de langue en cours de lecture.'),
     'ko': ('언어별 도서',
          '*Theoretical Minimum*과 관련 강의 16권. [책과 언어별로 PDF 선택]({table}) 또는 [브라우저에서 읽기]({reader}).',
-         'Bunko에서 읽기', '휴대전화나 태블릿에서 읽을 수 있습니다. 선택할 수 있는 언어는 책마다 다릅니다.'),
+         'Bunko에서 읽기', '휴대전화나 태블릿에서 읽으면서 언어를 바꿀 수 있습니다.'),
     'ru': ('Книги по языкам',
          '16 книг по курсу *Theoretical Minimum* и смежным лекциям. [Выбрать PDF по книге и языку]({table}) или [открыть в браузере]({reader}).',
-         'Читайте в Bunko', 'Читайте на телефоне или планшете. Набор языков зависит от книги.'),
+         'Читайте в Bunko', 'На телефоне или планшете можно переключать язык во время чтения.'),
     'vi': ('Sách theo ngôn ngữ',
          '16 cuốn từ *Theoretical Minimum* và các bài giảng liên quan. [Chọn PDF theo sách và ngôn ngữ]({table}) hoặc [đọc trên trình duyệt]({reader}).',
-         'Đọc trong Bunko', 'Đọc trên điện thoại hoặc máy tính bảng. Mỗi cuốn hỗ trợ các ngôn ngữ khác nhau.'),
+         'Đọc trong Bunko', 'Đọc trên điện thoại hoặc máy tính bảng và chuyển ngôn ngữ ngay khi đang đọc.'),
     'ar': ('الكتب حسب اللغة',
          '16 كتاباً من سلسلة *Theoretical Minimum* ومحاضرات ذات صلة. [اختر ملف PDF بحسب الكتاب واللغة]({table}) أو [اقرأ في المتصفح]({reader}).',
-         'اقرأ في Bunko', 'اقرأ على الهاتف أو الجهاز اللوحي. تختلف اللغات المتاحة باختلاف الكتاب.'),
+         'اقرأ في Bunko', 'اقرأ على الهاتف أو الجهاز اللوحي وبدّل اللغة أثناء القراءة.'),
 }
 
 BUNKO = "https://lachlan.lazying.art/Bunko/"
@@ -85,6 +85,62 @@ EDITION_LABELS = {'en': 'English', **{
     lang: spec['label'] for lang, spec in pipeline.LANGUAGE_SPECS.items()}}
 
 
+class EditionText(NamedTuple):
+    heading: str
+    book: str
+    read: str
+    pending: str
+    notes: str
+    complete: str
+    partial: str
+    instructions: str
+
+
+PDF_TEXT = {
+    'en': EditionText('PDF Editions', 'Book', 'Read', 'In preparation', 'Edition notes',
+        'All {books} books are available in {languages} languages, including English.',
+        '{published}/{total} translated PDFs published.',
+        'Choose a language to read in your browser. The reader also has a direct PDF link.'),
+    'ja': EditionText('PDF版一覧', '書名', '読む', '準備中', '各版について',
+        '全{books}冊を英語を含む{languages}言語で読めます。', '翻訳版PDFは全{total}点のうち{published}点を公開中です。',
+        '言語を選ぶとブラウザーで開きます。閲覧画面からPDFを直接ダウンロードすることもできます。'),
+    'zh-Hans': EditionText('PDF 版本', '书名', '阅读', '准备中', '版本说明',
+        '全套 {books} 册均提供包括英语在内的 {languages} 种语言版本。', '已发布 {published}/{total} 份译本 PDF。',
+        '选择语言即可在浏览器中阅读，也可以在阅读器中直接下载 PDF。'),
+    'zh-Hant': EditionText('PDF 版本', '書名', '閱讀', '準備中', '版本說明',
+        '全套 {books} 冊均提供含英文在內的 {languages} 種語言版本。', '已發布 {published}/{total} 份譯本 PDF。',
+        '選擇語言即可在瀏覽器中閱讀，也可以在閱讀器中直接下載 PDF。'),
+    'fr': EditionText('Éditions PDF', 'Livre', 'Lire', 'En préparation', 'Notes sur les éditions',
+        'Les {books} livres sont disponibles en {languages} langues, dont l’anglais.',
+        'Traductions publiées au format PDF : {published}/{total}.',
+        'Choisissez une langue pour lire dans votre navigateur. Le lecteur propose aussi un lien direct vers le PDF.'),
+    'es': EditionText('Ediciones en PDF', 'Libro', 'Leer', 'En preparación', 'Notas sobre las ediciones',
+        'Los {books} libros están disponibles en {languages} idiomas, incluido el inglés.',
+        'Traducciones publicadas en PDF: {published}/{total}.',
+        'Elige un idioma para leer en el navegador. El lector también ofrece un enlace directo al PDF.'),
+    'de': EditionText('PDF-Ausgaben', 'Buch', 'Lesen', 'In Vorbereitung', 'Hinweise zu den Ausgaben',
+        'Alle {books} Bücher sind in {languages} Sprachen verfügbar, darunter Englisch.',
+        'Veröffentlichte PDF-Übersetzungen: {published}/{total}.',
+        'Wählen Sie eine Sprache, um im Browser zu lesen. Dort finden Sie auch einen direkten Link zur PDF-Datei.'),
+    'ko': EditionText('PDF판', '책 제목', '읽기', '준비 중', '판본 안내',
+        '총 {books}권 모두 영어를 포함한 {languages}개 언어로 읽을 수 있습니다.',
+        '번역본 PDF 공개 현황: {published}/{total}.',
+        '언어를 선택하면 브라우저에서 열립니다. 뷰어에서 PDF를 직접 내려받을 수도 있습니다.'),
+    'vi': EditionText('Các bản PDF', 'Tên sách', 'Đọc', 'Đang biên soạn', 'Thông tin về các ấn bản',
+        'Cả {books} cuốn đều có bản PDF bằng {languages} ngôn ngữ, bao gồm tiếng Anh.',
+        'Đã xuất bản {published}/{total} bản dịch PDF.',
+        'Chọn ngôn ngữ để đọc trên trình duyệt. Trình đọc cũng có liên kết trực tiếp đến tệp PDF.'),
+    'ru': EditionText('Издания в PDF', 'Книга', 'Читать', 'Готовится', 'Об изданиях',
+        'Все {books} книг доступны на {languages} языках, включая английский.',
+        'Опубликовано переводов в формате PDF: {published}/{total}.',
+        'Выберите язык, чтобы читать в браузере. В окне чтения есть и прямая ссылка на PDF.'),
+    'ar': EditionText('إصدارات PDF', 'الكتاب', 'اقرأ', 'قيد الإعداد', 'ملاحظات على الإصدارات',
+        'تتوفر الكتب الـ{books} جميعها بـ{languages} لغة، منها الإنجليزية.',
+        'الترجمات المنشورة بصيغة PDF: {published}/{total}.',
+        'اختر لغة للقراءة في المتصفح. ستجد في القارئ أيضاً رابطاً مباشراً لملف PDF.'),
+}
+
+
 def catalog():
     return pipeline.reading_catalog(pipeline.read(pipeline.MANIFEST)['books'], pipeline.status())
 
@@ -92,7 +148,7 @@ def catalog():
 def language_notice(locale):
     heading, description, app_heading, app_description = NOTICES[locale]
     prefix = '' if locale == 'en' else '../'
-    table = ('' if locale == 'en' else '../README.md') + '#final-polished-translations'
+    table = '#final-polished-translations'
     assets = prefix + 'figs/bunko/'
     return (
         f'<!-- reading-languages:start -->\n## {heading}\n\n'
@@ -106,6 +162,58 @@ def language_notice(locale):
         + f'<a href="{APP_STORE}"><img src="{assets}library-ios.png" alt="Bunko library on iPhone" width="180"></a>\n'
         + f'<a href="{PLAY_STORE}"><img src="{assets}reader-android.png" alt="Bunko multilingual reader on Android" width="180"></a>\n'
         + '</p>\n<!-- reading-languages:end -->')
+
+
+def edition_links(slug, row):
+    return {lang: READER + '?' + urlencode({'book': slug, 'lang': lang})
+            for lang in EDITION_LABELS if lang in row['editions']}
+
+
+def pdf_editions_block(data, locale):
+    words = PDF_TEXT[locale]
+    title_lang = 'zh' if locale == 'zh-Hans' else locale
+    table = ['| ' + words.book + ' | ' + ' | '.join(EDITION_LABELS.values()) + ' |',
+             '| --- |' + ' --- |' * len(EDITION_LABELS)]
+    books = data['books']
+    published = 0
+    for slug, row in books.items():
+        links = edition_links(slug, row)
+        cells = [f'[{words.read}]({links[lang]})' if lang in links else words.pending
+                 for lang in EDITION_LABELS]
+        published += sum(lang in links for lang in pipeline.LANGS)
+        title = row['titles'].get(title_lang, row['titles']['en']).replace('|', r'\|')
+        term = '_'.join(row['id'].split('--')[-1].split('_')[:2])
+        session = term.replace('_', ' ') if locale == 'en' else pipeline.localized_track(term, title_lang)
+        table.append(f'| {title} ({session}) | ' + ' | '.join(cells) + ' |')
+    total = len(books) * len(pipeline.LANGS)
+    summary = (words.complete if total and published == total else words.partial).format(
+        books=len(books), languages=len(EDITION_LABELS), published=published, total=total)
+    prefix = '' if locale == 'en' else '../'
+    return ('<!-- polished-translations:start -->\n<a name="final-polished-translations"></a>\n\n'
+            f'## {words.heading}\n\n**{summary}**\n\n{words.instructions}\n\n'
+            + '\n'.join(table) + f'\n\n[{words.notes}]({prefix}references/POLISHED_TRANSLATIONS.md)\n'
+            '<!-- polished-translations:end -->')
+
+
+def render_editions(text, locale, data):
+    """Refresh cover links and the local PDF table from the same verified snapshot."""
+    def annotate(match):
+        cell = re.sub(r'\s*<!-- edition-links -->.*?<!-- /edition-links -->', '', match[0], flags=re.S)
+        link = re.search(r'leonardsusskind-reader\.html\?book=([^"&]+)', cell)
+        if not link or link[1] not in data['books']:
+            return cell
+        urls = edition_links(link[1], data['books'][link[1]])
+        links = [f'<a href="{html.escape(url)}">{EDITION_LABELS[lang]}</a>' for lang, url in urls.items()]
+        annotation = '\n      <!-- edition-links --><br><sub>' + ' · '.join(links) + '</sub><!-- /edition-links -->\n    '
+        # A blank line ends the GFM HTML block; indented rows then become code.
+        return re.sub(r'\s*</td>$', lambda _: annotation + '</td>', cell)
+
+    text = re.sub(r'<td align="center">.*?</td>', annotate, text, flags=re.S)
+    block = pdf_editions_block(data, locale)
+    marker = r'<!-- polished-translations:start -->.*?<!-- polished-translations:end -->'
+    if '<!-- polished-translations:start -->' not in text:
+        return text.rstrip() + '\n\n' + block + '\n'
+    return re.sub(marker, lambda _: block, text, flags=re.S)
 
 
 def decorate_readmes():
@@ -122,34 +230,7 @@ def decorate_readmes():
             for line in text.split('\n'))
         text = re.sub(r'\n*<!-- reading-languages:start -->.*?<!-- reading-languages:end -->\n*', '\n\n', text, flags=re.S)
         text = re.sub(r'(^# [^\n]+\n)', lambda m: m[0] + '\n' + block + '\n', text, count=1, flags=re.M)
-        def annotate(match):
-            cell = re.sub(r'\s*<!-- edition-links -->.*?<!-- /edition-links -->', '', match[0], flags=re.S)
-            link = re.search(r'leonardsusskind-reader\.html\?book=([^"&]+)', cell)
-            if not link or link[1] not in data['books']:
-                return cell
-            row = data['books'][link[1]]
-            links = ['<a href="' + READER + '?' + html.escape(urlencode({'book': link[1], 'lang': lang})) + '">' + EDITION_LABELS[lang] + '</a>'
-                     for lang in ('en', *pipeline.LANGS) if lang in row['editions']]
-            annotation = '\n      <!-- edition-links --><br><sub>' + ' · '.join(links) + '</sub><!-- /edition-links -->\n    '
-            # A blank line ends the GFM HTML block; indented rows then become code.
-            return re.sub(r'\s*</td>$', lambda _: annotation + '</td>', cell)
-        text = re.sub(r'<td align="center">.*?</td>', annotate, text, flags=re.S)
-        # Older README translations have no cover catalog. Add one shared, compact
-        # catalog rather than leaving their language announcement disconnected.
-        text = re.sub(r'\n*<!-- language-covers:start -->.*?<!-- language-covers:end -->\n*', '\n\n', text, flags=re.S)
-        if 'readme-covers/' not in text:
-            rows = ['<!-- language-covers:start -->', '<table>']
-            for slug, row in data['books'].items():
-                stem = CANONICAL_FILENAMES[row['id'].replace('--', '/')][:-4]
-                images = [ROOT / 'figs/readme-covers' / (stem + suffix + '.png') for suffix in ('', '_first_page')]
-                cover = next(p for p in images if p.exists())
-                title_locale = 'zh' if locale == 'zh-Hans' else locale
-                title = html.escape(row['titles'].get(title_locale, row['titles']['en']))
-                links = ['<a href="' + READER + '?' + html.escape(urlencode({'book': slug, 'lang': lang})) + '">' + EDITION_LABELS[lang] + '</a>'
-                         for lang in ('en', *pipeline.LANGS) if lang in row['editions']]
-                rows.append('<tr><td><img width="85" src="../' + str(cover.relative_to(ROOT)) + '" alt="' + title + '"></td><td><strong>' + title + '</strong><br>' + ' · '.join(links) + '</td></tr>')
-            rows += ['</table>', '<!-- language-covers:end -->']
-            text = text.replace('<!-- reading-languages:end -->', '<!-- reading-languages:end -->\n\n' + '\n'.join(rows), 1)
+        text = render_editions(text, locale, data)
         text = re.sub(r'\n*<!-- reading-citation:start -->.*?<!-- reading-citation:end -->\n*', '\n\n', text, flags=re.S)
         text = text.rstrip() + '\n\n' + citation_block(locale)
         pipeline.textwrite(path, re.sub(r'^[ \t]+$', '', text, flags=re.M))

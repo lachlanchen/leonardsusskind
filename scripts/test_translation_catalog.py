@@ -1,3 +1,4 @@
+import json
 import re
 import unittest
 from html.parser import HTMLParser
@@ -30,7 +31,11 @@ class CoverTableTests(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
         self.readme = self.root / 'README.md'
-        self.data = {'books': {'sample': {'editions': {'en': {}, 'ja': {}, 'zh': {}}}}}
+        self.data = {'books': {'sample': {
+            'id': 'supplementary--higgs_boson--2012_summer',
+            'titles': {'en': 'Higgs Boson', 'zh': '希格斯玻色子'},
+            'editions': {'en': {}, 'ja': {}, 'zh': {}},
+        }}}
         self.original = (
             '# Sample\n\nOpening paragraph.\n\n<table>\n  <tr>\n'
             '    <td align="center">\n'
@@ -60,36 +65,84 @@ class CoverTableTests(unittest.TestCase):
             self.assertIn('?book=sample&amp;lang=' + lang, table)
         self.assertIn('Closing paragraph.\n\nAnother paragraph.', text)
 
-    def test_published_readmes_point_to_the_same_pdf_table(self):
+    def test_published_readmes_match_the_catalogue_on_covers_and_in_local_tables(self):
         root = catalog.ROOT / 'README.md'
-        self.assertIn('\n## PDF Editions\n', root.read_text())
-        self.assertEqual(len(catalog.NOTICES), 11)
+        data = json.loads((catalog.ROOT / 'references/reading_editions.json').read_text())
+        expected = [(slug, lang) for slug, book in data['books'].items() for lang in book['editions']]
+        self.assertEqual(set(catalog.NOTICES), set(catalog.PDF_TEXT))
         for locale in catalog.NOTICES:
             with self.subTest(locale=locale):
                 path = root if locale == 'en' else root.parent / 'i18n' / f'README.{locale}.md'
                 notice = catalog.language_notice(locale)
-                self.assertIn(notice, path.read_text())
-                table_path = '' if locale == 'en' else '../README.md'
-                self.assertIn(f']({table_path}#final-polished-translations)', notice)
+                text = path.read_text()
+                self.assertIn(notice, text)
+                self.assertIn('](#final-polished-translations)', notice)
+                self.assertEqual(text.count('name="final-polished-translations"'), 1)
+                self.assertIn(catalog.pdf_editions_block(data, locale), text)
+                covers, table = text.split('<!-- polished-translations:start -->')
+                for section, separator in ((covers, '&amp;'), (table, '&')):
+                    pattern = re.escape(catalog.READER) + r'\?book=([\w-]+)' + separator + r'lang=([\w-]+)'
+                    self.assertCountEqual(re.findall(pattern, section), expected)
+                self.assertEqual(text.count('readme-covers/'), root.read_text().count('readme-covers/'))
+                self.assertNotIn('| 0/10 |', text)
+                prefix = '' if locale == 'en' else '../'
                 self.assertIn(catalog.APP_STORE, notice)
                 self.assertIn(catalog.PLAY_STORE, notice)
                 for asset in ('icon.png', 'library-ios.png', 'reader-android.png'):
-                    self.assertIn(f'src="{table_path and "../"}figs/bunko/{asset}"', notice)
+                    self.assertIn(f'src="{prefix}figs/bunko/{asset}"', notice)
                     self.assertTrue((root.parent / 'figs/bunko' / asset).is_file())
 
     def test_pdf_table_shows_only_verified_reader_links_and_can_mark_completion(self):
-        book = {'id': 'sample', 'course': 'supplementary/higgs_boson/2012_summer',
-                'titles': {'en': 'Higgs Boson'}}
-        row = {lang + '_pdf': 'validated' for lang in catalog.pipeline.LANGS}
-        self.assertIn('All 1 books are available', catalog.pipeline.pdf_editions_block([book], [row]))
-        row['ar_pdf'] = 'blocked'
-        table = catalog.pipeline.pdf_editions_block([book], [row])
+        editions = self.data['books']['sample']['editions']
+        editions.update({lang: {} for lang in catalog.pipeline.LANGS})
+        self.assertIn('11 languages', catalog.pdf_editions_block(self.data, 'en'))
+        del editions['ar']
+        table = catalog.pdf_editions_block(self.data, 'en')
         self.assertIn('**9/10 translated PDFs published.**', table)
         self.assertIn('In preparation', table)
         for lang in ('en', 'ja', 'zh-Hant'):
-            self.assertIn(f'[Read]({catalog.READER}?book=demystifying-the-higgs-boson&lang={lang})', table)
+            self.assertIn(f'[Read]({catalog.READER}?book=sample&lang={lang})', table)
         self.assertNotIn('lang=ar', table)
         self.assertNotIn('book.pdf', table)
+
+    def test_publication_refreshes_localized_covers_and_tables_together(self):
+        p = catalog.pipeline
+        localized = self.root / 'i18n/README.zh-Hans.md'
+        localized.parent.mkdir()
+        localized.write_text(self.original)
+        manifest = self.root / 'queue.json'
+        manifest.write_text('{"books":[]}')
+        with patch.object(p, 'ROOT', self.root), patch.object(p, 'MANIFEST', manifest), \
+             patch.object(p, 'reading_catalog', return_value=self.data):
+            p.update_readmes()
+            before = localized.read_text()
+            self.assertIn('希格斯玻色子 (2012年夏季)', before)
+            self.assertIn('已发布 2/10', before)
+            self.assertNotIn('lang=ar', before)
+            self.data['books']['sample']['editions']['ar'] = {}
+            p.update_readmes()
+            for path in (self.readme, localized):
+                self.assertIn('book=sample&amp;lang=ar', path.read_text())
+                self.assertIn('book=sample&lang=ar', path.read_text())
+            self.assertIn('已发布 3/10', localized.read_text())
+            self.assertIn('](../references/POLISHED_TRANSLATIONS.md)', localized.read_text())
+            del self.data['books']['sample']['editions']['ar']
+            p.update_readmes()
+            self.assertEqual(before, localized.read_text())
+
+    def test_publisher_accepts_only_the_regenerated_readme(self):
+        p = catalog.pipeline
+        p.write(self.root / p.EDITION_CATALOG, self.data)
+        generated = catalog.render_editions(self.original, 'en', self.data)
+        with patch.object(p, 'ROOT', self.root), patch.object(p, 'validated_output', return_value=False), \
+             patch.object(p.subprocess, 'check_output', side_effect=['', self.original] * 2) as git:
+            self.readme.write_text(generated)
+            with self.assertRaisesRegex(RuntimeError, 'unvalidated edition'):
+                p.publish_book({'id': 'sample'}, ['ja'])
+            self.readme.write_text(generated.replace('Opening paragraph.', 'Unrelated draft.'))
+            with self.assertRaisesRegex(RuntimeError, 'Unrelated README changes'):
+                p.publish_book({'id': 'sample'}, ['ja'])
+            self.assertFalse(any(call.args[0][1] == 'add' for call in git.call_args_list))
 
     def test_every_validated_language_is_linked(self):
         self.data['books']['sample']['editions'].update({'fr': {}, 'zh-Hant': {}, 'ar': {}})

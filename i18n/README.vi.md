@@ -1,15 +1,13 @@
 [English](../README.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md) · [中文 (简体)](README.zh-Hans.md) · [中文（繁體）](README.zh-Hant.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-
-
 [![LazyingArt banner — apps and four buddies](https://lazying.art/media/brand/lazyingart-intro.gif)](https://lazying.art)
 
-# Kho Lưu Trữ Ghi Chú Bài Giảng Leonard Susskind
+# Kho ghi chép bài giảng của Leonard Susskind
 
 <!-- reading-languages:start -->
 ## Sách theo ngôn ngữ
 
-16 cuốn từ *Theoretical Minimum* và các bài giảng liên quan. [Chọn PDF theo sách và ngôn ngữ](../README.md#final-polished-translations) hoặc [đọc trên trình duyệt](https://learn.lazying.art/leonardsusskind-reader.html).
+16 cuốn từ *Theoretical Minimum* và các bài giảng liên quan. [Chọn PDF theo sách và ngôn ngữ](#final-polished-translations) hoặc [đọc trên trình duyệt](https://learn.lazying.art/leonardsusskind-reader.html).
 
 English · 日本語 · 中文（简体） · Français · Español · Deutsch · 中文（繁體） · 한국어 · Tiếng Việt · Русский · العربية
 
@@ -17,7 +15,7 @@ English · 日本語 · 中文（简体） · Français · Español · Deutsch �
 
 <a href="https://lachlan.lazying.art/Bunko/"><img src="../figs/bunko/icon.png" alt="Bunko" width="72"></a>
 
-Đọc trên điện thoại hoặc máy tính bảng. Mỗi cuốn hỗ trợ các ngôn ngữ khác nhau.
+Đọc trên điện thoại hoặc máy tính bảng và chuyển ngôn ngữ ngay khi đang đọc.
 
 **[App Store](https://apps.apple.com/app/id6815137919)** · **[Google Play](https://play.google.com/store/apps/details?id=art.lazying.bunko)** · [Bunko Web](https://lachlan.lazying.art/Bunko/)
 
@@ -27,373 +25,223 @@ English · 日本語 · 中文（简体） · Français · Español · Deutsch �
 </p>
 <!-- reading-languages:end -->
 
-<!-- language-covers:start -->
+Bộ ghi chép này được biên soạn độc lập với sự hỗ trợ của AI, gồm các phương trình, hình vẽ trên bảng, mã nguồn LaTeX có thể chỉnh sửa và bản chép lời có mốc thời gian. Bản chép lời có thể có lỗi nhận dạng giọng nói. Đây không phải tài liệu chính thức và không được giảng viên xác nhận. [Nguồn tư liệu và hình minh họa](../references/editorial_revision_status.md)
+
+Kho chính: [lachlanchen/leonardsusskind](https://github.com/lachlanchen/leonardsusskind) · Công cụ chép lời: [Video2Book](https://github.com/lachlanchen/Video2Book)
+
+## 📚 Sách đã xuất bản
+
+PDF bỏ túi: [Cỡ chữ chuẩn](../all_notes/pocket_books/) · [Chữ lớn](../all_notes/pocket_books_1_2x/)
+
 <table>
-<tr><td><img width="85" src="../figs/readme-covers/demystifying_the_higgs_boson.png" alt="Tìm hiểu về boson Higgs"></td><td><strong>Tìm hiểu về boson Higgs</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ar">العربية</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/advanced_quantum_mechanics.png" alt="Cơ học lượng tử nâng cao"></td><td><strong>Cơ học lượng tử nâng cao</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ar">العربية</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/quantum_entanglement_part_1.png" alt="Rối lượng tử, Phần 1"></td><td><strong>Rối lượng tử, Phần 1</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/quantum_entanglement_part_3.png" alt="Rối lượng tử, Phần 3"></td><td><strong>Rối lượng tử, Phần 3</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/particle_physics_1_basic_concepts.png" alt="Vật lý hạt 1: Các khái niệm cơ bản"></td><td><strong>Vật lý hạt 1: Các khái niệm cơ bản</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/particle_physics_2_standard_model.png" alt="Vật lý hạt 2: Mô hình Chuẩn"></td><td><strong>Vật lý hạt 2: Mô hình Chuẩn</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/particle_physics_3_supersymmetry_and_grand_unification.png" alt="Vật lý hạt 3: Siêu đối xứng và thống nhất lớn"></td><td><strong>Vật lý hạt 3: Siêu đối xứng và thống nhất lớn</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/topics_in_string_theory.png" alt="Các chủ đề trong lý thuyết dây"></td><td><strong>Các chủ đề trong lý thuyết dây</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/string_theory_and_m_theory.png" alt="Lý thuyết dây và M-lý thuyết"></td><td><strong>Lý thuyết dây và M-lý thuyết</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/classical_mechanics_theoretical_minimum.png" alt="Cơ học cổ điển"></td><td><strong>Cơ học cổ điển</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/quantum_mechanics_theoretical_minimum.png" alt="Cơ học lượng tử"></td><td><strong>Cơ học lượng tử</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/special_relativity_theoretical_minimum.png" alt="Thuyết tương đối hẹp"></td><td><strong>Thuyết tương đối hẹp</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/general_relativity_theoretical_minimum.png" alt="Thuyết tương đối rộng"></td><td><strong>Thuyết tương đối rộng</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/statistical_mechanics_theoretical_minimum.png" alt="Cơ học thống kê"></td><td><strong>Cơ học thống kê</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/cosmology_theoretical_minimum.png" alt="Vũ trụ học"></td><td><strong>Vũ trụ học</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ru">Русский</a></td></tr>
-<tr><td><img width="85" src="../figs/readme-covers/cosmology_legacy.png" alt="Vũ trụ học"></td><td><strong>Vũ trụ học</strong><br><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ru">Русский</a></td></tr>
+  <tr>
+    <td colspan="4"><strong>Các khóa học chính</strong> · Cơ học cổ điển → Cơ học lượng tử → Thuyết tương đối hẹp → Thuyết tương đối rộng → Cơ học thống kê → Vũ trụ học</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum"><img src="../figs/readme-covers/classical_mechanics_theoretical_minimum.png" width="170" alt="Cơ học cổ điển"></a><br>
+      <strong>Cơ học cổ điển</strong><br>
+      <sub>mùa thu 2011 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-stanford-partial"><img src="../figs/readme-covers/classical_mechanics_stanford_partial.png" width="170" alt="Cơ học cổ điển"></a><br>
+      <strong>Cơ học cổ điển</strong><br>
+      <sub>Một phần khóa học tại Stanford</sub>
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum"><img src="../figs/readme-covers/quantum_mechanics_theoretical_minimum.png" width="170" alt="Cơ học lượng tử"></a><br>
+      <strong>Cơ học lượng tử</strong><br>
+      <sub>mùa đông 2012 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-modern-physics-stanford"><img src="../figs/readme-covers/quantum_mechanics_modern_physics_stanford_first_page.png" width="170" alt="Cơ học lượng tử"></a><br>
+      <strong>Cơ học lượng tử</strong><br>
+      <sub>mùa đông 2012 · Vật lý hiện đại tại Stanford</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum"><img src="../figs/readme-covers/special_relativity_theoretical_minimum.png" width="170" alt="Thuyết tương đối hẹp"></a><br>
+      <strong>Thuyết tương đối hẹp</strong><br>
+      <sub>mùa xuân 2012 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum"><img src="../figs/readme-covers/general_relativity_theoretical_minimum.png" width="170" alt="Thuyết tương đối rộng"></a><br>
+      <strong>Thuyết tương đối rộng</strong><br>
+      <sub>mùa thu 2012 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-einstein-2008"><img src="../figs/readme-covers/general_relativity_2008_fall_einsteins_general_theory_of_relativity_first_page.png" width="170" alt="Thuyết tương đối rộng"></a><br>
+      <strong>Thuyết tương đối rộng</strong><br>
+      <sub>mùa thu 2008 · Thuyết tương đối rộng của Einstein</sub>
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum"><img src="../figs/readme-covers/statistical_mechanics_theoretical_minimum_first_page.png" width="170" alt="Cơ học thống kê"></a><br>
+      <strong>Cơ học thống kê</strong><br>
+      <sub>mùa xuân 2013 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum"><img src="../figs/readme-covers/cosmology_theoretical_minimum_first_page.png" width="170" alt="Vũ trụ học"></a><br>
+      <strong>Vũ trụ học</strong><br>
+      <sub>mùa đông 2013 · Theoretical Minimum</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy"><img src="../figs/readme-covers/cosmology_legacy.png" width="170" alt="Vũ trụ học"></a><br>
+      <strong>Vũ trụ học</strong><br>
+      <sub>mùa đông 2009</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="4"><strong>Các khóa bổ sung</strong> · Lượng tử · Vật lý hạt · Lý thuyết dây · Boson Higgs</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics"><img src="../figs/readme-covers/advanced_quantum_mechanics.png" width="170" alt="Cơ học lượng tử nâng cao"></a><br>
+      <strong>Cơ học lượng tử nâng cao</strong><br>
+      <sub>mùa thu 2013</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1"><img src="../figs/readme-covers/quantum_entanglement_part_1.png" width="170" alt="Rối lượng tử, Phần 1"></a><br>
+      <strong>Rối lượng tử, Phần 1</strong><br>
+      <sub>mùa thu 2006</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3"><img src="../figs/readme-covers/quantum_entanglement_part_3.png" width="170" alt="Rối lượng tử, Phần 3"></a><br>
+      <strong>Rối lượng tử, Phần 3</strong><br>
+      <sub>mùa thu 2006</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts"><img src="../figs/readme-covers/particle_physics_1_basic_concepts.png" width="170" alt="Vật lý hạt 1: Các khái niệm cơ bản"></a><br>
+      <strong>Vật lý hạt 1: Các khái niệm cơ bản</strong><br>
+      <sub>mùa thu 2009</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model"><img src="../figs/readme-covers/particle_physics_2_standard_model.png" width="170" alt="Vật lý hạt 2: Mô hình Chuẩn"></a><br>
+      <strong>Vật lý hạt 2: Mô hình Chuẩn</strong><br>
+      <sub>mùa đông 2010</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification"><img src="../figs/readme-covers/particle_physics_3_supersymmetry_and_grand_unification.png" width="170" alt="Vật lý hạt 3: Siêu đối xứng và thống nhất lớn"></a><br>
+      <strong>Vật lý hạt 3: Siêu đối xứng và thống nhất lớn</strong><br>
+      <sub>mùa xuân 2010</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory"><img src="../figs/readme-covers/topics_in_string_theory_first_page.png" width="170" alt="Các chủ đề trong lý thuyết dây"></a><br>
+      <strong>Các chủ đề trong lý thuyết dây</strong><br>
+      <sub>mùa đông 2011</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory"><img src="../figs/readme-covers/string_theory_and_m_theory.png" width="170" alt="Lý thuyết dây và M-lý thuyết"></a><br>
+      <strong>Lý thuyết dây và M-lý thuyết</strong><br>
+      <sub>mùa thu 2010</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+    <td align="center">
+      <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson"><img src="../figs/readme-covers/demystifying_the_higgs_boson.png" width="170" alt="Tìm hiểu về boson Higgs"></a><br>
+      <strong>Tìm hiểu về boson Higgs</strong><br>
+      <sub>mùa hè 2012</sub>
+      <!-- edition-links --><br><sub><a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=en">English</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ja">日本語</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=zh">中文（简体）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=fr">Français</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=es">Español</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=de">Deutsch</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=zh-Hant">中文（繁體）</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ko">한국어</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=vi">Tiếng Việt</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ru">Русский</a> · <a href="https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&amp;lang=ar">العربية</a></sub><!-- /edition-links -->
+    </td>
+  </tr>
 </table>
-<!-- language-covers:end -->
 
-![License](https://img.shields.io/badge/license-GPL--3.0-blue.svg)
-![Content Type](https://img.shields.io/badge/content-Lecture%20Notes%20%26%20LaTeX-informational)
-![Status](https://img.shields.io/badge/status-Active%20Archive-success)
-![LaTeX](https://img.shields.io/badge/tooling-LaTeX-008080)
-![Core Tracks](https://img.shields.io/badge/core_tracks-6-1f6feb)
-![Supplemental Tracks](https://img.shields.io/badge/supplemental_tracks-9-9a6700)
-![i18n](https://img.shields.io/badge/i18n-10%20translations%20%2B%20English-orange)
-![Stars](https://img.shields.io/github/stars/lachlanchen/leonardsusskind?style=flat-square&logo=github&label=stars&color=22c55e)
-![Forks](https://img.shields.io/github/forks/lachlanchen/leonardsusskind?style=flat-square&logo=github&label=forks&color=3b82f6)
-![Last Commit](https://img.shields.io/github/last-commit/lachlanchen/leonardsusskind?style=flat-square&color=8b5cf6)
+## 🗂️ Tra cứu tài liệu
 
-> 🎓 Kho tài liệu đa ngôn ngữ cho các ghi chú bài giảng của Leonard Susskind, bảo toàn cả bản PDF đã hoàn thiện và nguồn LaTeX có thể chỉnh sửa để học tập, tái sử dụng và tra cứu.
+| 📚 Tài liệu | 📍 Đường dẫn | 🧾 Nội dung |
+|---|---|---|
+| Sách trọn khóa | [`all_notes/`](../all_notes/) | Mỗi đợt giảng có một bản PDF gộp, kèm bản bỏ túi `pocket_books/` và bản chữ lớn `pocket_books_1_2x/`. |
+| Thư mục khóa học | `core_*`, `supplemental_*` | Các bản PDF, README của từng khóa, một số chương PDF riêng và ghi chép cũ được biên soạn thủ công. |
+| Ghi chép có thể chỉnh sửa | [`generated_course_notes/`](../generated_course_notes/) | Mã TeX theo bài, khung hình đã kiểm tra, biên bản rà soát, PDF từng chương và mã nguồn bản gộp. |
+| Bản chép lời có mốc thời gian | [`markdown/`](../markdown/) | Các tệp Markdown có thể tìm kiếm theo từng bài giảng. |
+| Phụ đề | [`subtitles/`](../subtitles/) | Tệp `.srt` tương ứng với video bài giảng. |
+| Ghi chép bổ trợ và tư liệu cũ | [`theoretical_minimum_companion_notes/`](../theoretical_minimum_companion_notes/), [`the_theoretical_minimum/`](../the_theoretical_minimum/) | Các tệp TeX bổ trợ đã nhập, mô-đun con chứa mã nguồn liên quan và ghi chép cũ lưu trong thư mục khóa học. |
+| Công cụ và mẫu | [`Video2Book/`](../Video2Book/), [`scripts/`](../scripts/), [`template/`](../template/) | Tập lệnh tải danh sách phát, chép lời, tạo và xuất bản ghi chép cùng các mẫu LaTeX. |
 
----
+Bản chép lời, phụ đề và ghi chép được tạo theo cùng cấu trúc: `core/` hoặc `supplementary/`, tiếp đến là chủ đề, đợt giảng và bài học. Thư mục khóa học thường có `chapters/`, `figures/`, `course.tex` và bản gộp `course.pdf`.
 
-## Tổng quan
-Kho lưu trữ này là kho tài liệu trọng tâm cho các ghi chú giảng dạy của Giáo sư Leonard Susskind.
+README tiếng Anh là bản gốc. Các bản dịch trong [`i18n/`](../i18n/) có thể được cập nhật muộn hơn một chút.
 
-> Đây là các ghi chú bài giảng của Giáo sư Leonard Susskind. Nếu điều này vi phạm bản quyền, vui lòng liên hệ để tôi xóa kho này. Giáo sư Susskind không chịu trách nhiệm cho lỗi hay thông tin sai trong các ghi chú, tôi cũng vậy.
+## 🎬 Bài giảng gốc
 
-> **Lưu ý về ấn bản:** bản chép lời có dấu thời gian được tạo tự động và có thể chứa lỗi nhận dạng. Các sách PDF là ghi chú đồng hành được biên tập độc lập với sự hỗ trợ của AI, tái dựng từ bản chép lời và hình ảnh bảng; chúng không phải bản chép nguyên văn, bản thảo gốc hay ấn bản được Leonard Susskind phê duyệt. Đợt [biên tập lại](../references/editorial_revision_status.md) đang ghi nguồn và xuất xứ hình ảnh cho từng chương.
+Các bản chép lời chủ yếu dựa trên danh sách phát YouTube sau:
 
-Nó kết hợp ba lớp tại cùng một nơi:
+- <https://www.youtube.com/playlist?list=PLERGeJGfknBTR_nXt5QL88xJF5LhDZBnG>
 
-- Theo dõi chuyên mục ghi chú và tiến độ theo khóa học.
-- Tài liệu đã xuất bản (`.pdf`) để đọc và chia sẻ.
-- Tệp nguồn (`.tex`, `.bib`, template) cho những ai duy trì hoặc mở rộng kho.
+## 🚀 Biên dịch và tự động hóa
 
-### Mục tiêu chính
-- Tập hợp ghi chú khóa học và tiến trình tại một điểm duy nhất.
-- Duy trì khả năng theo dõi tiến độ bản thảo/ghi chú cho cả nhánh cốt lõi và bổ sung.
-- Cung cấp tài liệu nguồn (PDF, TeX, BibTeX, template) để tiếp tục soạn thảo.
+Sao chép kho chính cùng các mô-đun con:
 
-## Tính năng
-- 📚 Theo dõi khóa học cốt lõi và tài liệu tham chiếu.
-- 📌 Theo dõi tiến độ khóa học bổ sung.
-- 📄 Các PDF bài học đã có cho nhiều nhánh cốt lõi.
-- 🧪 Nguồn LaTeX ở một số nhánh được chọn.
-- 🧷 Các template LaTeX tái sử dụng trong `template/tuftle` và `template/kaobook`.
-- 🎨 Hình ảnh nhận diện trong `figs/`.
-- 🌐 Bộ README đa ngôn ngữ trong `i18n/`.
-
-## Bức tranh nhanh
-| Khu vực | Nội dung có sẵn |
-|---|---|
-| 📝 Ghi chú | Nhiều bộ ghi chú theo khóa học kèm theo theo dõi tiến độ |
-| 🧾 Nguồn | Nguồn TeX/BibTeX trong các dự án con đã chọn |
-| 🧱 Template | `template/tuftle` và `template/kaobook` |
-| 🎨 Nhận diện | `figs/banner.*`, `figs/logo.*`, `figs/logo-w-text.*` |
-| 🌍 i18n | Các biến thể `i18n/README.*.md` |
-
-## Mục lục
-- [Tổng quan](#tổng-quan)
-- [Tính năng](#tính-năng)
-- [Bức tranh nhanh](#bức-tranh-nhanh)
-- [Cấu trúc dự án](#cấu-trúc-dự-án)
-- [Yêu cầu tiền đề](#yêu-cầu-tiền-đề)
-- [Cài đặt](#cài-đặt)
-- [Sử dụng](#sử-dụng)
-- [Cấu hình](#cấu-hình)
-- [Ví dụ](#ví-dụ)
-- [Ghi chú phát triển](#ghi-chú-phát-triển)
-- [Tiến độ khóa học chuẩn (được bảo toàn và tái tổ chức)](#tiến-độ-khóa-học-chuẩn-được-bảo-quản-và-tái-tổ-chức)
-- [Khắc phục sự cố](#khắc-phục-sự-cố)
-- [Lộ trình](#lộ-trình)
-- [Đóng góp](#đóng-góp)
-- [❤️ Support](#-support)
-- [Lời cảm ơn](#lời-cảm-ơn)
-- [Giấy phép](#giấy-phép)
-
-## Cấu trúc dự án
-```text
-leonardsusskind/
-├── README.md
-├── LICENSE
-├── tuftle_book_guide.pdf
-├── figs/
-│   ├── banner.(png|svg)
-│   ├── logo.(png|svg)
-│   └── logo-w-text.(png|svg)
-├── i18n/
-│   ├── README.ar.md
-│   ├── README.de.md
-│   ├── README.es.md
-│   ├── README.fr.md
-│   ├── README.ja.md
-│   ├── README.ko.md
-│   ├── README.ru.md
-│   ├── README.vi.md
-│   ├── README.zh-Hans.md
-│   └── README.zh-Hant.md
-├── core_classical_mechanics/
-│   └── README.md
-├── core_quantum_mechanics/
-│   └── README.md
-├── core_special_relativity/
-│   └── README.md
-├── core_general_relativity/
-│   ├── README.md
-│   └── lesson_1.pdf ... lesson_10.pdf
-├── core_cosmology/
-│   ├── README.md
-│   ├── lesson_1.pdf ... lesson_9.pdf
-│   └── cosmology_ch10/
-│       ├── cosmology_ch10.tex
-│       └── ref.bib
-├── core_statistical_mechanics/
-│   ├── README.md
-│   └── lesson_1.pdf ... lesson_11.pdf
-├── supplemental_advanced_quantum/
-│   ├── README.md
-│   └── ch1/
-│       ├── main.tex
-│       ├── book_1_template.tex
-│       └── bibliography.bib
-├── supplemental_cosmology_and_black_holes/
-│   └── README.md
-├── supplemental_higgs_boson/
-│   └── README.md
-├── supplemental_particle_physics_1/
-│   ├── README.md
-│   ├── ch1/
-│   │   ├── main.tex
-│   │   ├── book_1_template.tex
-│   │   └── bibliography.bib
-│   └── lecture transcript .txt files
-├── supplemental_particle_physics_2/
-│   ├── README.md
-│   ├── NumberTheory.pdf
-│   └── lecture transcript .txt files
-├── supplemental_particle_physics_3/
-│   └── README.md
-├── supplemental_quantum_entanglement/
-│   └── README.md
-├── supplemental_relativity/
-│   └── README.md
-├── supplemental_string_theory/
-│   └── README.md
-└── template/
-    ├── kaobook/
-    │   ├── main.tex
-    │   ├── structure.tex
-    │   └── bibliography.bib
-    └── tuftle/
-        ├── main.tex
-        ├── book_1_template.tex
-        └── bibliography.bib
-```
-
-## Yêu cầu tiền đề
-Để đọc:
-- 📖 Trình đọc PDF (trên máy hoặc ứng dụng).
-
-Để chỉnh sửa/xây dựng tài liệu TeX:
-- 📦 Bộ phân phối LaTeX (`TeX Live` / `MiKTeX`).
-- ⚙️ `pdflatex`.
-- 🗂️ `bibtex` hoặc `biber` tùy dự án con.
-- 🔎 `makeindex` cho các dự án có mục lục chỉ mục.
-
----
-
-### Ghi chú giả định:
-- Không có hệ thống build gốc duy nhất (`Makefile`, `package.json`, `pyproject.toml`) hiển thị ở cấp repository này.
-- Các workflow build dự kiến chạy từ từng thư mục con.
-
-## Cài đặt
 ```bash
-# Clone the repository
-git clone https://github.com/lachlanchen/leonardsusskind.git
+git clone --recurse-submodules git@github.com:lachlanchen/leonardsusskind.git
 cd leonardsusskind
+git submodule update --init --recursive
 ```
 
-Kho này theo hướng tiếp cận nội dung trước tiên. Nếu bị sao chép hoặc fork, hãy thay `remote` bằng bản sao của bạn.
-
-Không cần cài đặt package toàn cục để đọc các ghi chú hiện có.
-
-## Sử dụng
-### 1) Đọc ghi chú hiện có
-Mở PDF trong các thư mục tương ứng, ví dụ:
-- `core_general_relativity/lesson_1.pdf`
-- `core_cosmology/lesson_1.pdf`
-- `core_statistical_mechanics/lesson_1.pdf`
-- `supplemental_particle_physics_2/NumberTheory.pdf`
-
-### 2) Tạo mới hoặc mở rộng tài liệu LaTeX
-- Chỉnh sửa tệp `.tex` và `.bib` trong thư mục khóa học/template mục tiêu.
-- Biên dịch theo workflow đã quy định của từng thư mục.
-- Build tại chỗ để tài nguyên tương đối và style resolve đúng.
-
-### 3) Di chuyển theo điểm vào theo từng nhánh
-Mỗi nhánh chính có `README.md` riêng với ghi chú phạm vi, tham khảo và tiến độ.
-
-## Cấu hình
-Không có tệp cấu hình toàn cục.
-
-Cấu hình nằm cục bộ trong từng dự án TeX. Các điều chỉnh phổ biến thường nằm trong nguồn tài liệu, gồm:
-- Lớp tài liệu và thiết lập package trong `template/kaobook/main.tex`
-- Style/structure tái sử dụng trong `template/kaobook/`
-- Backend tài liệu tham khảo và kiểu trích dẫn trong cặp `main.tex`/`ref.bib` cục bộ
-- Đường dẫn include cho ảnh và tài nguyên theo chương trong từng dự án
-
-Các điểm cấu hình cục bộ tiêu biểu:
-- `template/kaobook/main.tex`
-- `template/tuftle/main.tex`
-- `core_cosmology/cosmology_ch10/cosmology_ch10.tex`
-- `supplemental_particle_physics_1/ch1/main.tex`
-- `supplemental_advanced_quantum/ch1/main.tex`
-
-## Ví dụ
-### Ví dụ A: Build `template/kaobook`
-`template/kaobook/main.tex` mô tả chuỗi biên dịch sau:
+Các tập lệnh chạy từ thư mục gốc dùng chung các công cụ trong mô-đun con `Video2Book/`:
 
 ```bash
-cd template/kaobook
-pdflatex main
-makeindex main.idx -s StyleInd.ist
-biber main
-pdflatex main
-pdflatex main
+# Download or refresh the source playlist.
+./scripts/download_susskind_playlist.sh
+
+# Run transcription and its monitor.
+./scripts/start_transcription_tmux.sh
+./scripts/start_transcription_monitor_tmux.sh
+
+# Curate lecture-by-lecture TeX notes and monitor the queue.
+./scripts/start_course_notes_tmux.sh
+./scripts/start_course_notes_monitor_tmux.sh
+
+# Export compact 6x9-inch or A5 editions.
+./scripts/export_course_pocket_pdfs.sh
+./scripts/export_course_pocket_pdfs.sh --size a5 --suffix a5
+
+# Rebuild the imported companion notes.
+./theoretical_minimum_companion_notes/build_all.sh
 ```
 
-### Ví dụ B: Build `core_cosmology/cosmology_ch10`
-`cosmology_ch10.tex` dùng luồng làm việc kiểu BibTeX:
+## 🤝 Đóng góp
 
-```bash
-cd core_cosmology/cosmology_ch10
-pdflatex cosmology_ch10.tex
-bibtex cosmology_ch10
-pdflatex cosmology_ch10.tex
-pdflatex cosmology_ch10.tex
-```
+Bạn có thể giúp kiểm tra tính chính xác của các công thức, làm rõ nội dung và bảo tồn tư liệu gốc.
 
-### Ví dụ C: Build `supplemental_particle_physics_1/ch1`
-```bash
-cd supplemental_particle_physics_1/ch1
-pdflatex main.tex
-bibtex main
-makeindex main.idx
-pdflatex main.tex
-pdflatex main.tex
-```
+- Sửa thuật ngữ vật lý, tên người nói và mốc thời gian trong `subtitles/` hoặc `markdown/`.
+- Chỉnh sửa các phép suy diễn, câu văn, cách dàn trang và tham chiếu chéo trong `generated_course_notes/`.
+- Kiểm tra khung hình trích từ video, khôi phục phương trình trên bảng hoặc vẽ lại sơ đồ bằng TikZ.
+- Bổ sung thông tin nguồn và liên kết các bài giảng, sách và ghi chép cũ có liên quan.
 
-### Ví dụ D: Build `supplemental_advanced_quantum/ch1`
-```bash
-cd supplemental_advanced_quantum/ch1
-pdflatex main.tex
-bibtex main
-makeindex main.idx
-pdflatex main.tex
-pdflatex main.tex
-```
+Mỗi đóng góp nên tập trung vào một vấn đề, ghi rõ khóa học và bài giảng, kèm mốc thời gian hoặc kết quả biên dịch khi cần.
 
-### Ví dụ E: Xem đầu ra cục bộ
-```bash
-xdg-open supplemental_particle_physics_1/ch1/main.pdf
-```
+## 🙏 Lời cảm ơn
 
-## Ghi chú phát triển
-- Đây chủ yếu là repository tài liệu/ghi chú, không phải code ứng dụng.
-- Một số thư mục có artifact TeX đã sinh (`.aux`, `.log`, `.toc`, `.bbl`, v.v.) được commit trong repo.
-- Lệnh build có thể khác nhau theo từng thư mục con; hãy theo quy ước `.tex` cục bộ.
-- Các file `README.md` theo từng khóa học tồn tại trên cả core và supplemental, nên giữ đồng bộ với tuyên bố tiến độ của root README.
-- `i18n/` đang được dùng cho các biến thể README đa ngôn ngữ.
-- README gốc được xem là chuẩn; các file bản địa hóa nên bám sát khi cập nhật.
+- Leonard Susskind đã giảng dạy các khóa học gốc.
+- [LazyingArt LLC](https://lazying.art) quản lý kho tư liệu và cung cấp công cụ xuất bản.
+- Simon Crase và dự án [`weka511/tm`](https://github.com/weka511/tm) cung cấp các ghi chép bổ trợ.
+- La Passerelle và André Cabannes cung cấp các bộ ghi chép cũ về [thuyết tương đối rộng](https://www.lapasserelle.com/general_relativity/), [vũ trụ học](https://www.lapasserelle.com/cosmology/) và [cơ học thống kê](https://www.lapasserelle.com/statistical_mechanics/) được lưu tại đây. [Hồ sơ nguồn tư liệu](../references/lapasserelle_susskind_pdf_provenance.md)
 
-## Tiến độ khóa học chuẩn (được bảo toàn và tái tổ chức)
+## ❤️ Ủng hộ
 
-### Các khóa học cốt lõi
-
-#### Cơ học cổ điển
-Sách giáo khoa của khóa học này, [Classical Mechanics](https://www.amazon.com/gp/product/0465075681?ie=UTF8&tag=lachlanchen-20&camp=1789&linkCode=xm2&creativeASIN=0465075681), đã được xuất bản. Bạn có thể mua trên Amazon tại [Classical Mechanics](https://www.amazon.com/gp/product/0465075681?ie=UTF8&tag=lachlanchen-20&camp=1789&linkCode=xm2&creativeASIN=0465075681).
-
-#### Cơ học lượng tử
-Sách giáo khoa của khóa học này, [Quantum Mechanics](https://www.amazon.com/gp/product/0465062903?ie=UTF8&tag=lachlanchen-20&camp=1789&linkCode=xm2&creativeASIN=0465062903), đã được xuất bản. Bạn có thể mua trên Amazon tại [Quantum Mechanics](https://www.amazon.com/gp/product/0465062903?ie=UTF8&tag=lachlanchen-20&camp=1789&linkCode=xm2&creativeASIN=0465062903).
-
-#### Tương đối hẹp và Điện động lực học
-Sách giáo khoa của khóa học này, [Special Relativity and Electrodynamics](https://www.amazon.com/gp/product/1541674065?ie=UTF8&tag=lachlanchen-20&camp=1789&linkCode=xm2&creativeASIN=1541674065), đã được xuất bản. Bạn có thể mua trên Amazon tại [Special Relativity and Electrodynamics](https://www.amazon.com/gp/product/1541674065?ie=UTF8&tag=lachlanchen-20&camp=1789&linkCode=xm2&creativeASIN=1541674065).
-
-#### Bảng tiến độ cốt lõi
-| Khóa học | Tiến độ bản thảo | Tiến độ ghi chú | Ghi chú/Tài liệu tham khảo |
-|---|---:|---:|---|
-| Thuyết tương đối tổng quát | 10/10 | 10/10 | Các ghi chú bài giảng đã được lấy từ https://www.lapasserelle.com/general_relativity/ . |
-| Vũ trụ học | 10/10 | 9/10 | Các ghi chú bài giảng, từ chương 1 đến 9, đã được lấy từ https://www.lapasserelle.com/cosmology/ . Chương 10 đang được thực hiện. |
-| Cơ học thống kê | 11/11 | 10/10 | Các ghi chú bài giảng đã được lấy từ https://www.lapasserelle.com/statistical_mechanics/. |
-
-### Các khóa học bổ sung
-| Khóa học | Tiến độ bản thảo | Tiến độ ghi chú |
-|---|---:|---:|
-| Cơ học lượng tử tiên tiến | 0/10 | 0/10 |
-| Higgs Boson | 0/1 | 0/1 |
-| Rối lượng tử | 0/9 | 0/9 |
-| Tương đối | 0/9 | 0/9 |
-| Vật lý hạt nhân 1: Khái niệm cơ bản | 6/10 | 0/10 |
-| Vật lý hạt nhân 2: Mô hình chuẩn | 0/10 | 0/10 |
-| Vật lý hạt nhân 3: Siêu đối xứng và hợp nhất đại | 0/10 | 0/10 |
-| Lý thuyết dây | 0/11 | 10/10 |
-| Vũ trụ học và lỗ đen | 0/8 | 0/10 |
-
-### Ghi chú về tính toàn vẹn tiến độ
-- Các bảng tiến độ ở trên được giữ nguyên từ văn bản README chuẩn.
-- Repository chứa cả nhánh đã hoàn thiện và nhánh mẫu; nếu một mục trong bảng và trạng thái thư mục không khớp, hãy coi bảng là ý định đã ghi lại và cập nhật cả hai cùng lúc trong các bản chỉnh sửa tiếp theo.
-
-## Khắc phục sự cố
-| Vấn đề | Cách xử lý |
-|---|---|
-| `pdflatex: command not found` | Cài đặt một bản phân phối LaTeX và đảm bảo các binary có trong `PATH`. |
-| Mục lục/bibliography không xuất hiện | Chạy backend bắt buộc (`bibtex` hoặc `biber`) và `makeindex` nếu dùng, sau đó chạy lại `pdflatex`. |
-| Thiếu lỗi tệp style/lớp | Hãy build từ thư mục dự án đúng để đường dẫn tương đối tới tài nguyên cục bộ được resolve chính xác. |
-| Kết quả build khác nhau giữa các môi trường | Repository chứa tài liệu sinh trong các môi trường khác nhau; đồng bộ phiên bản package khi có thể. |
-| Liên kết đa ngôn ngữ lỗi thời hoặc thiếu README ngôn ngữ | Đảm bảo dòng chuyển đổi ngôn ngữ đầu file và các file trong `i18n/` luôn đồng bộ. |
-| Không khớp liên kết Markdown trên GitHub sau khi đổi tên thư mục | Kiểm tra lại toàn bộ liên kết ngôn ngữ tại root và tất cả tham chiếu `i18n/README.*.md` trong một lượt. |
-
-## Lộ trình
-- Tiếp tục mở rộng các khóa học bổ sung với nội dung chương thật và tệp nguồn.
-- Nâng độ nhất quán của các README theo từng khóa học.
-- Mở rộng và duy trì các README đa ngôn ngữ trong `i18n/` và giữ đồng bộ bộ chọn ngôn ngữ.
-- Thêm phần hướng dẫn xây dựng cấp repository cho mỗi dự án con có nguồn TeX.
-- Thêm snippet compile cục bộ khi sự khác biệt toolchain giữa các nhánh.
-- Thêm tự động hóa tối thiểu để kiểm tra tính toàn vẹn liên kết README/i18n.
-
-## Đóng góp
-Bạn có thể đóng góp cho dự án này bằng cách fork repo và gửi pull request.
-
-Phạm vi đóng góp đề xuất:
-- Thêm hoặc cải thiện ghi chú chương và tham khảo.
-- Nâng cao chất lượng nguồn LaTeX và hướng dẫn build tái lập.
-- Giữ cho tuyên bố tiến độ trong root README và README theo từng khóa học luôn đồng bộ.
-- Duy trì tính tương đương ngôn ngữ cho các README trong `i18n/`.
-
-Khuyến nghị quy trình pull request:
-- Ghi rõ chính xác thư mục khóa học đã thay đổi.
-- Đính kèm lệnh compile LaTeX đã dùng (nếu chỉnh sửa file nguồn).
-- Cập nhật các bảng tiến độ liên quan khi trạng thái chương thay đổi.
-- Cập nhật `i18n/` sau khi README tiếng Anh chuẩn thay đổi.
-
-## Lời cảm ơn
-- Giáo sư Leonard Susskind cho nội dung bài giảng gốc.
-- Nguồn ghi chú tham khảo hiện có: https://www.lapasserelle.com/general_relativity/
-- Nguồn ghi chú tham khảo hiện có: https://www.lapasserelle.com/cosmology/
-- Nguồn ghi chú tham khảo hiện có: https://www.lapasserelle.com/statistical_mechanics/
-
-## Giấy phép
-Kho này được cấp phép theo Giấy phép Công cộng GNU v3.0. Xem [LICENSE](../LICENSE).
-
-
-## ❤️ Support
+Kho tư liệu được cung cấp miễn phí. Việc ủng hộ là tự nguyện.
 
 <!-- support:start -->
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/lachlanchen)
@@ -402,10 +250,39 @@ Kho này được cấp phép theo Giấy phép Công cộng GNU v3.0. Xem [LICE
 [![Stripe Support](https://img.shields.io/badge/Stripe-Support-635BFF?style=for-the-badge&logo=stripe&logoColor=white)](https://buy.stripe.com/aFadR8gIaflgfQV6T4fw400)
 <!-- support:end -->
 
+## Giấy phép
+
+Kho tư liệu này được cấp phép theo GNU General Public License v3.0. Xem [LICENSE](../LICENSE).
+
 <!-- polished-translations:start -->
+<a name="final-polished-translations"></a>
+
 ## Các bản PDF
 
-[Các bản PDF](../README.md#pdf-editions)
+**Cả 16 cuốn đều có bản PDF bằng 11 ngôn ngữ, bao gồm tiếng Anh.**
+
+Chọn ngôn ngữ để đọc trên trình duyệt. Trình đọc cũng có liên kết trực tiếp đến tệp PDF.
+
+| Tên sách | English | 日本語 | 中文（简体） | Français | Español | Deutsch | 中文（繁體） | 한국어 | Tiếng Việt | Русский | العربية |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Tìm hiểu về boson Higgs (mùa hè 2012) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=demystifying-the-higgs-boson&lang=ar) |
+| Cơ học lượng tử nâng cao (mùa thu 2013) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=advanced-quantum-mechanics&lang=ar) |
+| Rối lượng tử, Phần 1 (mùa thu 2006) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-1&lang=ar) |
+| Rối lượng tử, Phần 3 (mùa thu 2006) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-entanglement-part-3&lang=ar) |
+| Vật lý hạt 1: Các khái niệm cơ bản (mùa thu 2009) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-1-basic-concepts&lang=ar) |
+| Vật lý hạt 2: Mô hình Chuẩn (mùa đông 2010) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-2-standard-model&lang=ar) |
+| Vật lý hạt 3: Siêu đối xứng và thống nhất lớn (mùa xuân 2010) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=particle-physics-3-supersymmetry-and-grand-unification&lang=ar) |
+| Các chủ đề trong lý thuyết dây (mùa đông 2011) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=topics-in-string-theory&lang=ar) |
+| Lý thuyết dây và M-lý thuyết (mùa thu 2010) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=string-theory-and-m-theory&lang=ar) |
+| Cơ học cổ điển (mùa thu 2011) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=classical-mechanics-theoretical-minimum&lang=ar) |
+| Cơ học lượng tử (mùa đông 2012) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=quantum-mechanics-theoretical-minimum&lang=ar) |
+| Thuyết tương đối hẹp (mùa xuân 2012) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=special-relativity-theoretical-minimum&lang=ar) |
+| Thuyết tương đối rộng (mùa thu 2012) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=general-relativity-theoretical-minimum&lang=ar) |
+| Cơ học thống kê (mùa xuân 2013) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=statistical-mechanics-theoretical-minimum&lang=ar) |
+| Vũ trụ học (mùa đông 2013) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-theoretical-minimum&lang=ar) |
+| Vũ trụ học (mùa đông 2009) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=en) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=ja) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=zh) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=fr) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=es) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=de) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=zh-Hant) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=ko) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=vi) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=ru) | [Đọc](https://learn.lazying.art/leonardsusskind-reader.html?book=cosmology-legacy&lang=ar) |
+
+[Thông tin về các ấn bản](../references/POLISHED_TRANSLATIONS.md)
 <!-- polished-translations:end -->
 
 <!-- reading-citation:start -->

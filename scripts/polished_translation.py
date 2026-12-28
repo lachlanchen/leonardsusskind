@@ -1896,55 +1896,16 @@ def reading_catalog(books, rows):
     return result
 
 
-def pdf_editions_block(books, rows):
-    labels = ['English', *(LANGUAGE_SPECS[lang]['label'] for lang in LANGS)]
-    table = ['| Book | ' + ' | '.join(labels) + ' |',
-             '| --- | ' + ' | '.join('---' for _ in labels) + ' |']
-    published = 0
-    for book, st in zip(books, rows):
-        cells = [f'[Read]({pdf_reader_url(book["course"], "en")})']
-        for lang in LANGS:
-            if st[lang + '_pdf'] == 'validated':
-                cells.append(f'[Read]({pdf_reader_url(book["course"], lang)})')
-                published += 1
-            else:
-                cells.append('In preparation')
-        session = ' '.join(book['course'].split('/')[-1].split('_')[:2])
-        table.append(f'| {book["titles"]["en"]} ({session}) | ' + ' | '.join(cells) + ' |')
-    count = len(books) * len(LANGS)
-    status = (f'All {len(books)} books are available in English and all {len(LANGS)} translation languages.'
-              if published == count else f'**{published}/{count} translated PDFs published.**')
-    return ('<!-- polished-translations:start -->\n<a name="final-polished-translations"></a>\n\n'
-            '## PDF Editions\n\n' + status + '\n\n'
-            'Choose a language to read in your browser. The reader also has a direct PDF link.\n\n'
-            + '\n'.join(table) + '\n\n[Edition notes](references/POLISHED_TRANSLATIONS.md)\n'
-            '<!-- polished-translations:end -->')
-
-
 def update_readmes():
+    from translation_catalog import render_editions
+
     if not MANIFEST.exists():
         return
-    books, rows = read(MANIFEST)['books'], status()
-    block = pdf_editions_block(books, rows)
-    write(ROOT / EDITION_CATALOG, reading_catalog(books, rows))
-    labels = {
-        'ja': 'PDF版一覧', 'zh-Hans': 'PDF 版本', 'zh-Hant': 'PDF 版本', 'de': 'PDF-Ausgaben',
-        'es': 'Ediciones en PDF', 'fr': 'Éditions PDF', 'ko': 'PDF판', 'ru': 'Издания в PDF',
-        'vi': 'Các bản PDF', 'ar': 'طبعات PDF',
-    }
+    data = reading_catalog(read(MANIFEST)['books'], status())
+    write(ROOT / EDITION_CATALOG, data)
     for path in [ROOT / 'README.md', *sorted((ROOT / 'i18n').glob('README.*.md'))]:
-        content = path.read_text()
-        adjusted = block
-        if path.parent.name == 'i18n':
-            label = labels[path.name.removeprefix('README.').removesuffix('.md')]
-            adjusted = ('<!-- polished-translations:start -->\n## ' + label + '\n\n'
-                        f'[{label}](../README.md#pdf-editions)\n'
-                        '<!-- polished-translations:end -->')
-        if '<!-- polished-translations:start -->' in content:
-            content = re.sub(r'<!-- polished-translations:start -->.*?<!-- polished-translations:end -->', lambda m: adjusted, content, flags=re.S)
-        else:
-            content += '\n\n' + adjusted + '\n'
-        textwrite(path, content)
+        locale = 'en' if path.parent == ROOT else path.name[7:-3]
+        textwrite(path, render_editions(path.read_text(), locale, data))
 
 
 def verify_sources(book):
@@ -1996,7 +1957,9 @@ def push_publication_remotes(git):
 
 
 def publish_book(book, languages):
-    """Publish only owned outputs; refuse a dirty index or edits outside README markers."""
+    """Publish only owned outputs; refuse a dirty index or unrelated README edits."""
+    from translation_catalog import render_editions
+
     def git(*args):
         return subprocess.check_output(['git', *args], cwd=ROOT, text=True, stderr=subprocess.STDOUT,
                                        timeout=900 if args[0] == 'push' else 60,
@@ -2004,11 +1967,13 @@ def publish_book(book, languages):
     if git('diff', '--cached', '--name-only').strip():
         raise RuntimeError('Index has staged changes; automatic publication deferred')
     paths = ['README.md', *[str(p.relative_to(ROOT)) for p in (ROOT / 'i18n').glob('README.*.md')]]
-    marker = r'\s*<!-- polished-translations:start -->.*?<!-- polished-translations:end -->\s*'
+    data = read(ROOT / EDITION_CATALOG) if (ROOT / EDITION_CATALOG).is_file() else None
     for name in paths:
         previous = git('show', 'HEAD:' + name)
         current = (ROOT / name).read_text()
-        if re.sub(marker, '', previous, flags=re.S).strip() != re.sub(marker, '', current, flags=re.S).strip():
+        locale = 'en' if name == 'README.md' else Path(name).name[7:-3]
+        expected = render_editions(previous, locale, data) if data else previous
+        if current != expected:
             raise RuntimeError(f'Unrelated README changes: {name}; publication deferred')
     for lang in languages:
         if not validated_output(book, lang):
