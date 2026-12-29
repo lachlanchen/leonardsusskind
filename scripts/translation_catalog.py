@@ -80,6 +80,24 @@ BUNKO = "https://lachlan.lazying.art/Bunko/"
 APP_STORE = "https://apps.apple.com/app/id6815137919"
 PLAY_STORE = "https://play.google.com/store/apps/details?id=art.lazying.bunko"
 
+RELEASES = 'https://github.com/lachlanchen/leonardsusskind/releases'
+ZIP_VERSION = 'v1.2.0'
+# The tagged collection stays fixed even when a new language enters the live reader.
+ZIP_LANGUAGES = ('en', 'ja', 'zh', 'fr', 'es', 'de', 'zh-Hant', 'ko', 'vi', 'ru', 'ar')
+ZIP_LABELS = {
+    'en': 'Download all 16 books in one language',
+    'ja': '言語別に全16冊をダウンロード',
+    'zh-Hans': '按语言下载全套 16 册',
+    'zh-Hant': '依語言下載全套 16 冊',
+    'fr': 'Télécharger les 16 livres dans la langue de votre choix',
+    'es': 'Descarga los 16 libros en el idioma que elijas',
+    'de': 'Alle 16 Bücher in einer Sprache herunterladen',
+    'ko': '언어별로 16권 모두 다운로드',
+    'vi': 'Tải cả 16 cuốn theo ngôn ngữ',
+    'ru': 'Скачать все 16 книг на выбранном языке',
+    'ar': 'نزّل الكتب الـ16 كلها بلغة واحدة',
+}
+
 SCREENSHOT_LABELS = {
     'en': ('Leonard Susskind’s books on the Physics shelf', 'Quantum Mechanics: orthogonality in English and Chinese'),
     'ja': ('物理学の本棚に並ぶレナード・サスキンドの講義ノート', '量子力学：英語と中国語で読む直交性の解説'),
@@ -165,10 +183,14 @@ def language_notice(locale):
     prefix = '' if locale == 'en' else '../'
     table = '#final-polished-translations'
     assets = prefix + 'figs/bunko/'
+    bundle = f'{RELEASES}/download/{ZIP_VERSION}/leonardsusskind-{ZIP_VERSION}-'
+    downloads = [f'[{EDITION_LABELS[lang]}]({bundle}{"zh-Hans" if lang == "zh" else lang}.zip)'
+                 for lang in ZIP_LANGUAGES]
     return (
         f'<!-- reading-languages:start -->\n## {heading}\n\n'
         + description.format(table=table, reader=READER) + '\n\n'
-        + ' · '.join(EDITION_LABELS[lang] for lang in ('en', *pipeline.LANGS)) + '\n\n'
+        + f'**[{ZIP_LABELS[locale]}]({RELEASES}/tag/{ZIP_VERSION})** (ZIP, 310-407 MiB)\n\n'
+        + ' · '.join(downloads) + '\n\n'
         + f'## {app_heading}\n\n'
         + f'<a href="{BUNKO}"><img src="{assets}icon.png" alt="Bunko" width="72"></a>\n\n'
         + app_description + '\n\n'

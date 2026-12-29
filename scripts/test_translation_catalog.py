@@ -96,6 +96,17 @@ class CoverTableTests(unittest.TestCase):
                     self.assertIn(f'src="{prefix}figs/bunko/{asset}"', notice)
                     self.assertTrue((root.parent / 'figs/bunko' / asset).is_file())
 
+    def test_zip_links_are_distinct_from_readme_navigation(self):
+        codes = ('en', 'ja', 'zh-Hans', 'fr', 'es', 'de', 'zh-Hant', 'ko', 'vi', 'ru', 'ar')
+        version = catalog.ZIP_VERSION
+        for locale in catalog.NOTICES:
+            with self.subTest(locale=locale):
+                notice = catalog.language_notice(locale)
+                self.assertIn(f']({catalog.RELEASES}/tag/{version})', notice)
+                self.assertEqual(re.findall(r'\]\((https://[^)]+\.zip)\)', notice), [
+                    f'{catalog.RELEASES}/download/{version}/leonardsusskind-{version}-{code}.zip'
+                    for code in codes])
+
     def test_pdf_table_shows_only_verified_reader_links_and_can_mark_completion(self):
         editions = self.data['books']['sample']['editions']
         editions.update({lang: {} for lang in catalog.pipeline.LANGS})

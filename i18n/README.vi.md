@@ -9,7 +9,9 @@
 
 16 cuốn từ *Theoretical Minimum* và các bài giảng liên quan. [Chọn PDF theo sách và ngôn ngữ](#final-polished-translations) hoặc [đọc trên trình duyệt](https://learn.lazying.art/leonardsusskind-reader.html).
 
-English · 日本語 · 中文（简体） · Français · Español · Deutsch · 中文（繁體） · 한국어 · Tiếng Việt · Русский · العربية
+**[Tải cả 16 cuốn theo ngôn ngữ](https://github.com/lachlanchen/leonardsusskind/releases/tag/v1.2.0)** (ZIP, 310-407 MiB)
+
+[English](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-en.zip) · [日本語](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-ja.zip) · [中文（简体）](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-zh-Hans.zip) · [Français](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-fr.zip) · [Español](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-es.zip) · [Deutsch](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-de.zip) · [中文（繁體）](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-zh-Hant.zip) · [한국어](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-ko.zip) · [Tiếng Việt](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-vi.zip) · [Русский](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-ru.zip) · [العربية](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-ar.zip)
 
 ## Đọc trong Bunko
 

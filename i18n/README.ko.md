@@ -9,7 +9,9 @@
 
 *Theoretical Minimum*과 관련 강의 16권. [책과 언어별로 PDF 선택](#final-polished-translations) 또는 [브라우저에서 읽기](https://learn.lazying.art/leonardsusskind-reader.html).
 
-English · 日本語 · 中文（简体） · Français · Español · Deutsch · 中文（繁體） · 한국어 · Tiếng Việt · Русский · العربية
+**[언어별로 16권 모두 다운로드](https://github.com/lachlanchen/leonardsusskind/releases/tag/v1.2.0)** (ZIP, 310-407 MiB)
+
+[English](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-en.zip) · [日本語](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-ja.zip) · [中文（简体）](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-zh-Hans.zip) · [Français](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-fr.zip) · [Español](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-es.zip) · [Deutsch](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-de.zip) · [中文（繁體）](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-zh-Hant.zip) · [한국어](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-ko.zip) · [Tiếng Việt](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-vi.zip) · [Русский](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-ru.zip) · [العربية](https://github.com/lachlanchen/leonardsusskind/releases/download/v1.2.0/leonardsusskind-v1.2.0-ar.zip)
 
 ## Bunko에서 읽기
 
