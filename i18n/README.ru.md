@@ -19,9 +19,8 @@ English · 日本語 · 中文（简体） · Français · Español · Deutsch �
 
 **[App Store](https://apps.apple.com/app/id6815137919)** · **[Google Play](https://play.google.com/store/apps/details?id=art.lazying.bunko)** · [Bunko Web](https://lachlan.lazying.art/Bunko/)
 
-<p>
-<a href="https://apps.apple.com/app/id6815137919"><img src="../figs/bunko/library-ios.png" alt="Bunko library on iPhone" width="180"></a>
-<a href="https://play.google.com/store/apps/details?id=art.lazying.bunko"><img src="../figs/bunko/reader-android.png" alt="Bunko multilingual reader on Android" width="180"></a>
+<p align="center">
+<a href="https://apps.apple.com/app/id6815137919"><img src="../figs/bunko/physics-library.png" alt="Книги Леонарда Сасскинда в разделе физики" width="49%"></a> <a href="https://play.google.com/store/apps/details?id=art.lazying.bunko"><img src="../figs/bunko/quantum-mechanics.png" alt="Квантовая механика: ортогональность на английском и китайском" width="49%"></a>
 </p>
 <!-- reading-languages:end -->
 

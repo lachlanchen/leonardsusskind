@@ -80,6 +80,20 @@ BUNKO = "https://lachlan.lazying.art/Bunko/"
 APP_STORE = "https://apps.apple.com/app/id6815137919"
 PLAY_STORE = "https://play.google.com/store/apps/details?id=art.lazying.bunko"
 
+SCREENSHOT_LABELS = {
+    'en': ('Leonard Susskind’s books on the Physics shelf', 'Quantum Mechanics: orthogonality in English and Chinese'),
+    'ja': ('物理学の本棚に並ぶレナード・サスキンドの講義ノート', '量子力学：英語と中国語で読む直交性の解説'),
+    'zh-Hans': ('物理书架上的伦纳德·萨斯坎德讲义', '量子力学：正交性的中英对照讲解'),
+    'zh-Hant': ('物理書架上的李奧納德·薩斯坎德講義', '量子力學：正交性的中英對照說明'),
+    'fr': ('Les livres de Leonard Susskind dans la section Physique', 'Mécanique quantique : l’orthogonalité en anglais et en chinois'),
+    'es': ('Libros de Leonard Susskind en la sección de física', 'Mecánica cuántica: ortogonalidad en inglés y chino'),
+    'de': ('Leonard Susskinds Bücher im Physikregal', 'Quantenmechanik: Orthogonalität auf Englisch und Chinesisch'),
+    'ko': ('물리학 서가의 레너드 서스킨드 강의록', '양자역학: 영어와 중국어로 읽는 직교성'),
+    'vi': ('Sách của Leonard Susskind trên kệ Vật lý', 'Cơ học lượng tử: tính trực giao bằng tiếng Anh và tiếng Trung'),
+    'ru': ('Книги Леонарда Сасскинда в разделе физики', 'Квантовая механика: ортогональность на английском и китайском'),
+    'ar': ('كتب ليونارد سسكيند في قسم الفيزياء', 'ميكانيكا الكم: التعامد بالإنجليزية والصينية'),
+}
+
 
 EDITION_LABELS = {'en': 'English', **{
     lang: spec['label'] for lang, spec in pipeline.LANGUAGE_SPECS.items()}}
@@ -147,6 +161,7 @@ def catalog():
 
 def language_notice(locale):
     heading, description, app_heading, app_description = NOTICES[locale]
+    shelf, reader = SCREENSHOT_LABELS[locale]
     prefix = '' if locale == 'en' else '../'
     table = '#final-polished-translations'
     assets = prefix + 'figs/bunko/'
@@ -158,9 +173,9 @@ def language_notice(locale):
         + f'<a href="{BUNKO}"><img src="{assets}icon.png" alt="Bunko" width="72"></a>\n\n'
         + app_description + '\n\n'
         + f'**[App Store]({APP_STORE})** · **[Google Play]({PLAY_STORE})** · [Bunko Web]({BUNKO})\n\n'
-        + '<p>\n'
-        + f'<a href="{APP_STORE}"><img src="{assets}library-ios.png" alt="Bunko library on iPhone" width="180"></a>\n'
-        + f'<a href="{PLAY_STORE}"><img src="{assets}reader-android.png" alt="Bunko multilingual reader on Android" width="180"></a>\n'
+        + '<p align="center">\n'
+        + f'<a href="{APP_STORE}"><img src="{assets}physics-library.png" alt="{html.escape(shelf)}" width="49%"></a> '
+        + f'<a href="{PLAY_STORE}"><img src="{assets}quantum-mechanics.png" alt="{html.escape(reader)}" width="49%"></a>\n'
         + '</p>\n<!-- reading-languages:end -->')
 
 

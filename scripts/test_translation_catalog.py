@@ -88,7 +88,11 @@ class CoverTableTests(unittest.TestCase):
                 prefix = '' if locale == 'en' else '../'
                 self.assertIn(catalog.APP_STORE, notice)
                 self.assertIn(catalog.PLAY_STORE, notice)
-                for asset in ('icon.png', 'library-ios.png', 'reader-android.png'):
+                row = re.search(r'<p align="center">\n(.+)\n</p>', notice)[1]
+                self.assertEqual(row.count('width="49%"'), 2)
+                self.assertIn('physics-library.png', row)
+                self.assertIn('quantum-mechanics.png', row)
+                for asset in ('icon.png', 'physics-library.png', 'quantum-mechanics.png'):
                     self.assertIn(f'src="{prefix}figs/bunko/{asset}"', notice)
                     self.assertTrue((root.parent / 'figs/bunko' / asset).is_file())
 
