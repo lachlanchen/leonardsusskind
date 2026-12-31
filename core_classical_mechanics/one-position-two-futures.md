@@ -8,12 +8,12 @@ Try these three predictions before opening the answers. You'll need a pencil or 
 
 Two identical carts on separate tracks are both at zero. Cart A is moving right at 2 m/s. Cart B is moving left at 2 m/s. Right counts as positive.
 
-Draw the two positions just **0.01 seconds later**. Which cart has the larger acceleration at the instant of the photo?
+Sketch which way each cart moves in the instant after the photo. Which cart has the larger acceleration at the instant of the photo?
 
 <details>
 <summary>Check the force first</summary>
 
-At zero displacement the spring force is zero for both carts, so their initial accelerations are equal. The carts keep moving. For a sufficiently short interval, the displacements are approximately +2 cm and −2 cm respectively. The exact positions depend on the spring and mass, which we'll specify next.
+At zero displacement the spring force is zero for both carts, so their initial accelerations are equal. The carts keep moving. A moves right and B moves left. With the mass and spring specified below, after 0.01 seconds their displacements are approximately +2 cm and −2 cm.
 
 A second photograph taken just before the first would give you a clue about the missing velocity.
 
@@ -60,4 +60,9 @@ To make your own variation, double the spring constant while keeping the startin
 
 **Read alongside** [Lecture 1 on states and kinematics](2011_fall_theoretical_minimum/lecture_01.pdf) and [Lecture 2 on phase space](2011_fall_theoretical_minimum/lecture_02.pdf). This exercise is an independent LazyingArt study aid. It has no affiliation with or endorsement from the lecturer or university.
 
-**Optional study tools from LazyingArt.** Read the companion notes on the Physics shelf in [Bunko](https://apps.apple.com/app/id6815137919), or save your prediction in [AiMemo on the web](https://aimemo.lazying.art/). Manual web notes are free. If you want extra practice, try asking the assistant “Change one initial condition and ask me to predict what changes. Wait for my answer.” [Estimate your monthly AI usage](https://lazying.art/aimemo-plans/). Both [AiMemo for iPhone](https://apps.apple.com/app/id6757573920) and Bunko cost US$0.99 each on the US App Store at publication. Local prices vary. No purchase is needed for the exercises.
+**Optional tools we make at LazyingArt**
+
+- Read the notes on the Physics shelf in [Bunko](https://apps.apple.com/app/id6815137919), or save predictions in [AiMemo](https://apps.apple.com/app/id6757573920). Each app costs US$0.99 on the US App Store at publication. Regional prices vary.
+- [AiMemo web](https://aimemo.lazying.art/) offers free manual notes. For another practice round, ask the assistant “Change one initial condition. Ask me to predict what changes and wait for my answer.” [Check the free allowance and paid plans](https://lazying.art/aimemo-plans/).
+
+You can do every exercise on paper.
