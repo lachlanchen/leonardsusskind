@@ -2,6 +2,25 @@
 
 📘 Root publication folder for the core quantum mechanics material in this archive.
 
+## Before you read about spin
+
+Prepare a spin-½ particle in the +z state. Let the first detector point 60° away from +z. If it gives +, stop. If it gives −, measure that particle along +z. Either + counts as a pass. Assume ideal measurements and no intervening spin evolution.
+
+Now point the first detector at 120° instead. **Which setup passes more particles? Which sends more to the second detector?**
+
+<details>
+<summary>Check both predictions</summary>
+
+Out of 16 particles on average, the 60° setup passes 12 on the first test. Four reach the second test, where each has a 1 in 4 chance. That adds one more pass.
+
+At 120°, just four pass straight away. Twelve reach the second test, where each has a 3 in 4 chance. That adds nine passes.
+
+Both setups pass 13 out of 16 on average. The 120° setup uses the second detector three times as often.
+
+</details>
+
+[Turn the detector yourself](https://lazying.art/spin/) · [中文互动实验](https://lazying.art/spin/zh.html). This optional exercise is a community addition. No sign-in is needed.
+
 ## ✅ Published Output
 
 <p align="center">
