@@ -4,6 +4,10 @@ A camera catches a cart at the center of a track. The cart is attached to an ide
 
 Try these three predictions before opening the answers. You'll need a pencil or a blank note. The examples use a frictionless track and measure position from the spring's equilibrium point.
 
+**[Try the moving cart](https://lazying.art/rewind/)** · [繁體中文](https://lazying.art/rewind/zh.html) · [简体中文](https://lazying.art/rewind/hans.html)
+
+Pause at zero, then ask for one clue. Would you take a force reading, an energy reading or the frame from a tenth of a second earlier? You can run the experiment without an account.
+
 ## 1. What did the camera miss?
 
 Two identical carts on separate tracks are both at zero. Cart A is moving right at 2 m/s. Cart B is moving left at 2 m/s. Right counts as positive.
@@ -34,6 +38,8 @@ Which belongs to A? How can you check without plotting either curve?
 The first curve has velocity $2\cos(2t)$, so it starts at +2 m/s. That's A. The other starts at −2 m/s. At one second, the carts are at approximately +0.909 m and −0.909 m.
 
 Both curves obey $x'' = -4x$. The equation and the initial position alone leave both answers possible.
+
+Now advance the film from 0.80 s to 1.00 s. A stays on the right, but its distance from the center shrinks. It turned around at $t = \pi/4$ seconds. At one second its velocity is $2\cos(2) \approx -0.832$ m/s. A positive position and a negative velocity make a perfectly good pair.
 
 </details>
 

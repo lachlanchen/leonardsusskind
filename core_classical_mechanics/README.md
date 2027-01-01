@@ -2,7 +2,7 @@
 
 📘 Root publication folder for the core classical mechanics material in this archive.
 
-**[One position, two futures](one-position-two-futures.md)** — Try three short predictions about a spring and two carts. Open each answer after making your prediction. Pairs with lectures 1 and 2.
+**[One position, two futures](one-position-two-futures.md)** — Try three short predictions about a spring and two carts. Open each answer after making your prediction. Pairs with lectures 1 and 2. [Rewind the cart and choose a clue.](https://lazying.art/rewind/)
 
 ## ✨ Published Runs
 
