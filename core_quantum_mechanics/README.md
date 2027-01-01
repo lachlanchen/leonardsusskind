@@ -38,6 +38,25 @@ These PDFs are hard-linked from:
 - `generated_course_notes/core/quantum_mechanics/2012_winter_theoretical_minimum_alt_title/`
 - `generated_course_notes/core/quantum_mechanics/2012_winter_modern_physics_stanford/`
 
+## Lecture 5 · Where does the extra light come from?
+
+Start with two ideal linear polarizers, one vertical and the other horizontal. No light gets through both. Slip a third polarizer between them at 45°. Now the screen lights up.
+
+**Move that same 45° sheet to the end. Will the screen stay bright?** Draw the electric field after each sheet before checking.
+
+<details>
+<summary>Follow the light through both arrangements</summary>
+
+Call the intensity just after the vertical sheet 100%. In the middle, the diagonal sheet transmits 50% and leaves the field pointing diagonally. The horizontal sheet transmits half of that, so 25% reaches the screen.
+
+At the end, the diagonal sheet receives no light. The horizontal sheet has already blocked the vertical field. Even with the same three sheets, the order of the projections matters.
+
+</details>
+
+[Turn the middle sheet](https://lazying.art/spin/light.html) · [繁體](https://lazying.art/spin/light-zh.html) · [简体](https://lazying.art/spin/light-hans.html)
+
+For the physics behind this community exercise, see page 11 of the [Modern Physics lecture 5 notes](2012_winter_modern_physics_stanford/lecture_05.pdf) or [watch the lecture from 1:04:21](https://www.youtube.com/watch?v=LBFBQr_xKEM&t=3861s). [UC Santa Barbara's demonstration](https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/84.36.html) shows the light and dark regions in one photo.
+
 ## 🧭 Source Archive Paths
 
 - `markdown/core/quantum_mechanics/`
