@@ -1,6 +1,6 @@
 # Classical Mechanics
 
-📘 Root publication folder for the core classical mechanics material in this archive.
+**[Pick one of ten questions](2011_fall_theoretical_minimum/README.md)** · Start with a coin that forgets its past, a spring on a timer or a puck above a turntable. Each question has a short answer, an individual PDF and a timestamp in the corresponding Stanford lecture.
 
 **[One position, two futures](one-position-two-futures.md)** — Try three short predictions about a spring and two carts. Open each answer after making your prediction. Pairs with lectures 1 and 2. [Rewind the cart and choose a clue.](https://lazying.art/rewind/)
 
