@@ -43,42 +43,63 @@ def citation_block(locale):
 NOTICES = {
     'en': ('Books by Language',
          '16 books from the *Theoretical Minimum* and related lectures. [Choose a PDF by book and language]({table}), or [open the online PDF reader]({reader}).',
-         'Read in Bunko', 'Read on your phone or tablet and switch languages as you go.'),
+         'Read in Bunko', 'Open [Classical Mechanics]({example}) and choose chapter 3. Select two languages in Settings to see how each describes stationary action. Reading on the web is free. The apps below are paid.'),
     'ja': ('言語別の書籍',
          '『Theoretical Minimum』と関連講義の全16冊。[書名と言語からPDFを選ぶ]({table})、または[ブラウザーで読む]({reader})。',
-         'Bunkoで読む', 'スマートフォンやタブレットで、言語を切り替えながら読めます。'),
+         'Bunkoで読む', '[古典力学]({example})の第3章を開き、設定で2言語を選ぶと、作用の停留についての説明を読み比べられます。ウェブ版での閲覧は無料です。下記のアプリは有料です。'),
     'zh-Hans': ('按语言阅读',
          '《Theoretical Minimum》及相关讲座共 16 册。[按书名和语言选择 PDF]({table})，或[在线阅读]({reader})。',
-         '在 Bunko 中阅读', '在手机或平板上阅读，随时切换语言。'),
+         '在 Bunko 中阅读', '打开《[经典力学]({example})》第 3 章，在设置里选两种语言，对照着读一读作用量取驻值是什么意思。网页版可以免费阅读，下面的应用需要付费购买。'),
     'zh-Hant': ('依語言閱讀',
          '《Theoretical Minimum》及相關講座共 16 冊。[依書名與語言選擇 PDF]({table})，或[線上閱讀]({reader})。',
-         '在 Bunko 閱讀', '在手機或平板上閱讀，隨時切換語言。'),
+         '在 Bunko 閱讀', '打開《[經典力學]({example})》第 3 章，在設定裡選兩種語言，對照著讀「作用量取駐值」是什麼意思。網頁版可免費閱讀，以下 App 需付費購買。'),
     'de': ('Bücher nach Sprache',
          '16 Bücher zu *Theoretical Minimum* und verwandten Vorlesungen. [PDF nach Buch und Sprache wählen]({table}) oder [im Browser lesen]({reader}).',
-         'In Bunko lesen', 'Auf dem Smartphone oder Tablet lässt sich die Sprache beim Lesen wechseln.'),
+         'In Bunko lesen', 'Öffnen Sie [Klassische Mechanik]({example}) und wählen Sie Kapitel 3. Wählen Sie in den Einstellungen zwei Sprachen, um die Erklärungen zur stationären Wirkung zu vergleichen. Das Lesen im Browser ist kostenlos. Die Apps sind kostenpflichtig.'),
     'es': ('Libros por idioma',
          '16 libros de *Theoretical Minimum* y cursos relacionados. [Elige un PDF por libro e idioma]({table}) o [lee en el navegador]({reader}).',
-         'Lee en Bunko', 'Lee en el móvil o la tableta y cambia de idioma cuando quieras.'),
+         'Lee en Bunko', 'Abre [Mecánica clásica]({example}) y elige el capítulo 3. Selecciona dos idiomas en los ajustes para comparar cómo se explica la acción estacionaria. Leer en la web es gratis. Las aplicaciones de las tiendas son de pago.'),
     'fr': ('Livres par langue',
          '16 livres issus de *Theoretical Minimum* et de cours connexes. [Choisir un PDF par livre et par langue]({table}) ou [lire dans le navigateur]({reader}).',
-         'Lire dans Bunko', 'Sur téléphone ou tablette, changez de langue en cours de lecture.'),
+         'Lire dans Bunko', 'Ouvrez [Mécanique classique]({example}) au chapitre 3. Choisissez deux langues dans les réglages pour comparer les explications du principe de l’action stationnaire. La lecture en ligne est gratuite. Les applications ci-dessous sont payantes.'),
     'ko': ('언어별 도서',
          '*Theoretical Minimum*과 관련 강의 16권. [책과 언어별로 PDF 선택]({table}) 또는 [브라우저에서 읽기]({reader}).',
-         'Bunko에서 읽기', '휴대전화나 태블릿에서 읽으면서 언어를 바꿀 수 있습니다.'),
+         'Bunko에서 읽기', '[고전역학]({example})에서 3장을 열어 보세요. 설정에서 두 언어를 고르면 정지작용을 각 언어로 어떻게 설명하는지 비교하며 읽을 수 있습니다. 웹에서 읽기는 무료이며 아래 앱은 유료입니다.'),
     'ru': ('Книги по языкам',
          '16 книг по курсу *Theoretical Minimum* и смежным лекциям. [Выбрать PDF по книге и языку]({table}) или [открыть в браузере]({reader}).',
-         'Читайте в Bunko', 'На телефоне или планшете можно переключать язык во время чтения.'),
+         'Читайте в Bunko', 'Откройте [книгу по классической механике]({example}) и перейдите к главе 3. Выберите в настройках два языка, чтобы сравнить объяснения принципа стационарного действия. В браузере можно читать бесплатно. Приложения в магазинах платные.'),
     'vi': ('Sách theo ngôn ngữ',
          '16 cuốn từ *Theoretical Minimum* và các bài giảng liên quan. [Chọn PDF theo sách và ngôn ngữ]({table}) hoặc [đọc trên trình duyệt]({reader}).',
-         'Đọc trong Bunko', 'Đọc trên điện thoại hoặc máy tính bảng và chuyển ngôn ngữ ngay khi đang đọc.'),
+         'Đọc trong Bunko', 'Mở [Cơ học cổ điển]({example}) và chọn chương 3. Trong phần cài đặt, chọn hai ngôn ngữ để đối chiếu cách giải thích nguyên lý tác dụng dừng. Bạn có thể đọc miễn phí trên web. Các ứng dụng bên dưới có tính phí.'),
     'ar': ('الكتب حسب اللغة',
          '16 كتاباً من سلسلة *Theoretical Minimum* ومحاضرات ذات صلة. [اختر ملف PDF بحسب الكتاب واللغة]({table}) أو [اقرأ في المتصفح]({reader}).',
-         'اقرأ في Bunko', 'اقرأ على الهاتف أو الجهاز اللوحي وبدّل اللغة أثناء القراءة.'),
+         'اقرأ في Bunko', 'افتح كتاب [الميكانيكا الكلاسيكية]({example}) واختر الفصل الثالث. حدّد لغتين في الإعدادات لمقارنة شرح مبدأ الفعل الساكن فيهما. القراءة على الويب مجانية، والتطبيقات أدناه مدفوعة.'),
 }
 
 BUNKO = "https://lachlan.lazying.art/Bunko/"
 APP_STORE = "https://apps.apple.com/app/id6815137919"
 PLAY_STORE = "https://play.google.com/store/apps/details?id=art.lazying.bunko"
+
+# Match the edition ID to the translations reference in each published
+# bunko-books/books/physics-*/rights.json. Different courses can share a title.
+BUNKO_EDITIONS = {
+    'core--classical_mechanics--2011_fall_theoretical_minimum': 'physics-classical-mechanics',
+    'core--cosmology--2009_winter_legacy_cosmology': 'physics-cosmology-legacy',
+    'core--cosmology--2013_winter_theoretical_minimum': 'physics-cosmology',
+    'core--general_relativity--2012_fall_theoretical_minimum': 'physics-general-relativity',
+    'core--quantum_mechanics--2012_winter_theoretical_minimum_alt_title': 'physics-quantum-mechanics',
+    'core--special_relativity--2012_spring_theoretical_minimum': 'physics-special-relativity',
+    'core--statistical_mechanics--2013_spring_theoretical_minimum': 'physics-statistical-mechanics',
+    'supplementary--advanced_quantum_mechanics--2013_fall': 'physics-advanced-quantum-mechanics',
+    'supplementary--cosmology_and_black_holes--2011_winter_topics_in_string_theory': 'physics-cosmology-and-black-holes',
+    'supplementary--higgs_boson--2012_summer': 'physics-higgs-boson',
+    'supplementary--particle_physics_1_basic_concepts--2009_fall': 'physics-particle-physics-1',
+    'supplementary--particle_physics_2_standard_model--2010_winter': 'physics-particle-physics-2',
+    'supplementary--particle_physics_3_supersymmetry_and_grand_unification--2010_spring': 'physics-particle-physics-3',
+    'supplementary--quantum_entanglement--2006_fall_part_1': 'physics-quantum-entanglement-1',
+    'supplementary--quantum_entanglement--2006_fall_part_3': 'physics-quantum-entanglement-3',
+    'supplementary--string_theory--2010_fall_string_theory_and_m_theory': 'physics-string-theory-and-m-theory',
+}
 
 RELEASES = 'https://github.com/lachlanchen/leonardsusskind/releases'
 ZIP_VERSION = 'v1.2.0'
@@ -132,44 +153,44 @@ PDF_TEXT = {
     'en': EditionText('PDF Editions', 'Book', 'Read', 'In preparation', 'Edition notes',
         'All {books} books are available in {languages} languages, including English.',
         '{published}/{total} translated PDFs published.',
-        'Choose a language to read in your browser. The reader also has a direct PDF link.'),
+        'Open a linked title to compare languages in Bunko Web. Choose a language in the same row to read or download the PDF.'),
     'ja': EditionText('PDF版一覧', '書名', '読む', '準備中', '各版について',
         '全{books}冊を英語を含む{languages}言語で読めます。', '翻訳版PDFは全{total}点のうち{published}点を公開中です。',
-        '言語を選ぶとブラウザーで開きます。閲覧画面からPDFを直接ダウンロードすることもできます。'),
+        '書名のリンクから Bunko ウェブ版で複数の言語を読み比べられます。同じ行で言語を選ぶと、PDF を閲覧・ダウンロードできます。'),
     'zh-Hans': EditionText('PDF 版本', '书名', '阅读', '准备中', '版本说明',
         '全套 {books} 册均提供包括英语在内的 {languages} 种语言版本。', '已发布 {published}/{total} 份译本 PDF。',
-        '选择语言即可在浏览器中阅读，也可以在阅读器中直接下载 PDF。'),
+        '点书名可在 Bunko 网页版对照阅读。要阅读或下载 PDF，请在同一行选择语言。'),
     'zh-Hant': EditionText('PDF 版本', '書名', '閱讀', '準備中', '版本說明',
         '全套 {books} 冊均提供含英文在內的 {languages} 種語言版本。', '已發布 {published}/{total} 份譯本 PDF。',
-        '選擇語言即可在瀏覽器中閱讀，也可以在閱讀器中直接下載 PDF。'),
+        '點選書名可在 Bunko 網頁版對照閱讀。若要閱讀或下載 PDF，請在同一列選擇語言。'),
     'fr': EditionText('Éditions PDF', 'Livre', 'Lire', 'En préparation', 'Notes sur les éditions',
         'Les {books} livres sont disponibles en {languages} langues, dont l’anglais.',
         'Traductions publiées au format PDF : {published}/{total}.',
-        'Choisissez une langue pour lire dans votre navigateur. Le lecteur propose aussi un lien direct vers le PDF.'),
+        'Cliquez sur un titre pour comparer les langues dans Bunko Web. Sur la même ligne, choisissez une langue pour lire ou télécharger le PDF.'),
     'es': EditionText('Ediciones en PDF', 'Libro', 'Leer', 'En preparación', 'Notas sobre las ediciones',
         'Los {books} libros están disponibles en {languages} idiomas, incluido el inglés.',
         'Traducciones publicadas en PDF: {published}/{total}.',
-        'Elige un idioma para leer en el navegador. El lector también ofrece un enlace directo al PDF.'),
+        'Abre el título enlazado para leer en varios idiomas en Bunko Web. Elige un idioma en la misma fila para leer o descargar el PDF.'),
     'de': EditionText('PDF-Ausgaben', 'Buch', 'Lesen', 'In Vorbereitung', 'Hinweise zu den Ausgaben',
         'Alle {books} Bücher sind in {languages} Sprachen verfügbar, darunter Englisch.',
         'Veröffentlichte PDF-Übersetzungen: {published}/{total}.',
-        'Wählen Sie eine Sprache, um im Browser zu lesen. Dort finden Sie auch einen direkten Link zur PDF-Datei.'),
+        'Über den verlinkten Buchtitel können Sie in Bunko Web mehrere Sprachen vergleichen. Wählen Sie in derselben Zeile eine Sprache, um das PDF zu lesen oder herunterzuladen.'),
     'ko': EditionText('PDF판', '책 제목', '읽기', '준비 중', '판본 안내',
         '총 {books}권 모두 영어를 포함한 {languages}개 언어로 읽을 수 있습니다.',
         '번역본 PDF 공개 현황: {published}/{total}.',
-        '언어를 선택하면 브라우저에서 열립니다. 뷰어에서 PDF를 직접 내려받을 수도 있습니다.'),
+        '책 제목을 누르면 Bunko 웹에서 여러 언어로 대조해 읽을 수 있습니다. 같은 행에서 언어를 선택하면 PDF를 읽거나 내려받을 수 있습니다.'),
     'vi': EditionText('Các bản PDF', 'Tên sách', 'Đọc', 'Đang biên soạn', 'Thông tin về các ấn bản',
         'Cả {books} cuốn đều có bản PDF bằng {languages} ngôn ngữ, bao gồm tiếng Anh.',
         'Đã xuất bản {published}/{total} bản dịch PDF.',
-        'Chọn ngôn ngữ để đọc trên trình duyệt. Trình đọc cũng có liên kết trực tiếp đến tệp PDF.'),
+        'Chọn tên sách để đọc đối chiếu các ngôn ngữ trên Bunko Web. Chọn một ngôn ngữ ở cùng hàng để đọc hoặc tải tệp PDF.'),
     'ru': EditionText('Издания в PDF', 'Книга', 'Читать', 'Готовится', 'Об изданиях',
         'Все {books} книг доступны на {languages} языках, включая английский.',
         'Опубликовано переводов в формате PDF: {published}/{total}.',
-        'Выберите язык, чтобы читать в браузере. В окне чтения есть и прямая ссылка на PDF.'),
+        'Нажмите на название книги, чтобы сравнить тексты на разных языках в Bunko Web. Выберите язык в той же строке, чтобы прочитать или скачать PDF.'),
     'ar': EditionText('إصدارات PDF', 'الكتاب', 'اقرأ', 'قيد الإعداد', 'ملاحظات على الإصدارات',
         'تتوفر الكتب الـ{books} جميعها بـ{languages} لغة، منها الإنجليزية.',
         'الترجمات المنشورة بصيغة PDF: {published}/{total}.',
-        'اختر لغة للقراءة في المتصفح. ستجد في القارئ أيضاً رابطاً مباشراً لملف PDF.'),
+        'اختر عنوان الكتاب لمقارنة النصوص بلغات مختلفة على Bunko Web. اختر لغة في الصف نفسه لقراءة ملف PDF أو تنزيله.'),
 }
 
 
@@ -177,8 +198,14 @@ def catalog():
     return pipeline.reading_catalog(pipeline.read(pipeline.MANIFEST)['books'], pipeline.status())
 
 
+def bunko_link(edition_id):
+    book = BUNKO_EDITIONS.get(edition_id)
+    return BUNKO + '?' + urlencode({'book': book}) if book else None
+
+
 def language_notice(locale):
     heading, description, app_heading, app_description = NOTICES[locale]
+    example = bunko_link('core--classical_mechanics--2011_fall_theoretical_minimum')
     shelf, reader = SCREENSHOT_LABELS[locale]
     prefix = '' if locale == 'en' else '../'
     table = '#final-polished-translations'
@@ -193,7 +220,7 @@ def language_notice(locale):
         + ' · '.join(downloads) + '\n\n'
         + f'## {app_heading}\n\n'
         + f'<a href="{BUNKO}"><img src="{assets}icon.png" alt="Bunko" width="72"></a>\n\n'
-        + app_description + '\n\n'
+        + app_description.format(example=example) + '\n\n'
         + f'**[App Store]({APP_STORE})** · **[Google Play]({PLAY_STORE})** · [Bunko Web]({BUNKO})\n\n'
         + '<p align="center">\n'
         + f'<a href="{APP_STORE}"><img src="{assets}physics-library.png" alt="{html.escape(shelf)}" width="49%"></a> '
@@ -221,7 +248,11 @@ def pdf_editions_block(data, locale):
         title = row['titles'].get(title_lang, row['titles']['en']).replace('|', r'\|')
         term = '_'.join(row['id'].split('--')[-1].split('_')[:2])
         session = term.replace('_', ' ') if locale == 'en' else pipeline.localized_track(term, title_lang)
-        table.append(f'| {title} ({session}) | ' + ' | '.join(cells) + ' |')
+        label = f'{title} ({session})'
+        reader = bunko_link(row['id'])
+        if reader:
+            label = f'[{label}]({reader})'
+        table.append(f'| {label} | ' + ' | '.join(cells) + ' |')
     total = len(books) * len(pipeline.LANGS)
     summary = (words.complete if total and published == total else words.partial).format(
         books=len(books), languages=len(EDITION_LABELS), published=published, total=total)

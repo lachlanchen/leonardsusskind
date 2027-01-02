@@ -69,6 +69,9 @@ class CoverTableTests(unittest.TestCase):
         root = catalog.ROOT / 'README.md'
         data = json.loads((catalog.ROOT / 'references/reading_editions.json').read_text())
         expected = [(slug, lang) for slug, book in data['books'].items() for lang in book['editions']]
+        reader_urls = [catalog.bunko_link(book['id']) for book in data['books'].values()]
+        self.assertNotIn(None, reader_urls)
+        self.assertEqual(len(set(reader_urls)), len(reader_urls))
         self.assertEqual(set(catalog.NOTICES), set(catalog.PDF_TEXT))
         for locale in catalog.NOTICES:
             with self.subTest(locale=locale):
@@ -80,6 +83,9 @@ class CoverTableTests(unittest.TestCase):
                 self.assertEqual(text.count('name="final-polished-translations"'), 1)
                 self.assertIn(catalog.pdf_editions_block(data, locale), text)
                 covers, table = text.split('<!-- polished-translations:start -->')
+                self.assertIn(catalog.BUNKO + '?book=physics-classical-mechanics)', notice)
+                self.assertEqual(re.findall(r'\]\((https://lachlan\.lazying\.art/Bunko/\?book=[\w-]+)\)', table),
+                                 reader_urls)
                 for section, separator in ((covers, '&amp;'), (table, '&')):
                     pattern = re.escape(catalog.READER) + r'\?book=([\w-]+)' + separator + r'lang=([\w-]+)'
                     self.assertCountEqual(re.findall(pattern, section), expected)
@@ -106,6 +112,19 @@ class CoverTableTests(unittest.TestCase):
                 self.assertEqual(re.findall(r'\]\((https://[^)]+\.zip)\)', notice), [
                     f'{catalog.RELEASES}/download/{version}/leonardsusskind-{version}-{code}.zip'
                     for code in codes])
+
+    def test_same_title_different_courses_and_unmapped_editions(self):
+        row = {'titles': {'en': 'Cosmology'}, 'editions': {'en': {}}}
+        data = {'books': {
+            'old': dict(row, id='core--cosmology--2009_winter_legacy_cosmology'),
+            'new': dict(row, id='core--cosmology--2013_winter_theoretical_minimum'),
+            'other': dict(row, id='core--cosmology--2014_fall_other'),
+        }}
+        table = catalog.pdf_editions_block(data, 'en')
+        self.assertIn('[Cosmology (2009 winter)](' + catalog.BUNKO + '?book=physics-cosmology-legacy)', table)
+        self.assertIn('[Cosmology (2013 winter)](' + catalog.BUNKO + '?book=physics-cosmology)', table)
+        self.assertIn('| Cosmology (2014 fall) | [Read](' + catalog.READER + '?book=other&lang=en)', table)
+        self.assertEqual(table.count(catalog.BUNKO), 2)
 
     def test_pdf_table_shows_only_verified_reader_links_and_can_mark_completion(self):
         editions = self.data['books']['sample']['editions']
